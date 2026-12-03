@@ -104,3 +104,4 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-03 06:03,1796277805581,55,Rough,risk_off,40,56946.01,1589.62,68.02,542.37,All four coins down 4.5-6% in a day
 2026-12-03 07:05,1796281531592,62,Rough,risk_off,40,56566.65,1589.08,67.1,540.54,"All four coins down 4-7% in 24 hours, no news cause"
 2026-12-03 08:08,1796285327406,72,Rough,risk_off,40,56210.84,1580.62,66.93,536.75,All four coins down 6-9% in 24 hours
+2026-12-03 09:13,1796289182272,78,Rough,risk_off,60,55816.72,1567.04,66.87,532.61,All four coins down 6-8% with heavy long liquidations
