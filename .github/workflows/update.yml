@@ -1,0 +1,23 @@
+name: Update the index data
+on:
+  schedule:
+    - cron: '20 0 * * *' # every day at 00:20 UTC, after the last hourly read of the day
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the latest CSV files from rungwise.xyz
+        run: |
+          curl -fsS https://rungwise.xyz/index/hourly.csv -o data/hourly.csv
+          curl -fsS https://rungwise.xyz/index/daily.csv -o data/daily.csv
+      - name: Commit if anything changed
+        run: |
+          git config user.name "rungwise-data"
+          git config user.email "data@rungwise.xyz"
+          git add data
+          git diff --cached --quiet || git commit -m "Index data for $(date -u +%F)"
+          git push

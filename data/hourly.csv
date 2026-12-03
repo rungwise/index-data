@@ -1,0 +1,106 @@
+time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,reason
+2026-11-28 09:55,1795859727817,22,Calm,calm,40,59569.86,1651.55,71.01,551.58,"Weekend, event chatter only; coins slightly down"
+2026-11-28 10:58,1795863503313,20,Calm,calm,40,59270.54,1646.8,70.75,549.31,"Weekend, event chatter only; coins down modestly"
+2026-11-28 12:00,1795867201008,22,Calm,calm,40,59235.7,1648.53,70.95,549.47,Weekend; feeds mostly conference chatter despite a mild dip.
+2026-11-28 13:00,1795870800365,19,Calm,calm,40,59204.37,1647.05,70.88,550.8,"Weekend, conference chatter only, mild market dip"
+2026-11-28 14:03,1795874588815,22,Calm,calm,40,59140.06,1642.29,70.33,550.08,"Weekend, mostly conference chatter, no fresh market-moving events."
+2026-11-28 15:07,1795878450329,23,Calm,calm,40,59337.95,1648.14,70.52,552.12,"Weekend, moves small, mostly event chatter and promos."
+2026-11-28 16:11,1795882281459,22,Calm,calm,40,59508.45,1650.16,70.64,552.15,"Weekend, mostly event chatter, small moves, one exchange notice."
+2026-11-28 17:16,1795886181320,22,Calm,calm,40,59612.85,1654.34,70.63,554.02,"Weekend, conference chatter, no market-wide shocks; small moves."
+2026-11-28 18:17,1795889862170,22,Calm,calm,40,59434.78,1645.86,70.42,552.03,"Weekend, conference chatter, small price moves, no major events"
+2026-11-28 21:22,1795900972224,22,Calm,calm,40,59299.44,1644.8,70.29,550.65,"Weekend, mostly event chatter; small dips across coins"
+2026-11-28 22:27,1795904873141,25,Calm,calm,40,59351.91,1645.34,70.49,551.72,"Weekend, small moves, mostly event chatter and promo posts"
+2026-11-29 01:32,1795915972707,22,Calm,calm,40,59219.85,1641.73,70.48,551.07,"Weekend, mild dips, mostly event chatter and promos"
+2026-11-29 02:42,1795920173213,23,Calm,calm,40,59275.83,1642.63,70.37,550.22,"Weekend, mostly event chatter, small moves across coins."
+2026-11-29 03:42,1795923773808,23,Calm,calm,40,59262.86,1642.28,70.35,550.71,"Weekend, mostly event chatter; small dips across coins."
+2026-11-29 04:47,1795927672724,23,Calm,calm,40,59316.32,1644.16,70.38,551.04,"Weekend, mostly conference chatter, small market drifts lower."
+2026-11-29 05:52,1795931572905,23,Calm,calm,40,59596.12,1652.78,70.92,552.89,"Weekend, small moves, mostly conference chatter and promos."
+2026-11-29 06:52,1795935172762,25,Calm,calm,40,59466.78,1649.92,70.8,551.82,"Weekend, small moves, mostly conference and promo chatter."
+2026-11-29 07:56,1795939018312,23,Calm,calm,40,59347.51,1647.79,70.7,551.17,"Weekend, small moves, mostly conference chatter"
+2026-11-29 09:01,1795942861030,23,Calm,calm,40,58743.07,1626.49,69.84,546.27,"Sunday, conference chatter only, mild small dip"
+2026-11-29 10:01,1795946473430,25,Calm,calm,40,58644.56,1621.12,69.62,543.97,"Weekend, conference chatter only, mild dip across coins"
+2026-11-29 11:01,1795950078867,25,Calm,calm,40,58772.36,1625,69.82,544.53,"Weekend, conference chatter only, markets slightly down"
+2026-11-29 12:06,1795953970691,25,Calm,calm,40,59056.59,1637.89,70.43,547.2,"Weekend, small moves, mostly conference chatter from Blockchain Week."
+2026-11-29 13:06,1795957576382,25,Calm,calm,40,58953.23,1634.65,70.62,547.53,"Quiet weekend, small dips, only conference chatter."
+2026-11-29 14:11,1795961471367,6,Calm,calm,40,59716.44,1655.96,71.75,553.18,"Weekend, small moves, only conference chatter and promos."
+2026-11-29 15:12,1795965140570,25,Calm,calm,40,59895.95,1657.54,71.94,552,"Weekend, conference chatter only, no fresh market events"
+2026-11-29 16:14,1795968895796,6,Calm,calm,40,59885.57,1656.61,71.94,551.2,"Weekend, small moves, only conference chatter from BNB feeds"
+2026-11-29 17:17,1795972625528,4,Calm,calm,40,60050.57,1660.07,72.04,554.08,"Weekend, only conference chatter and promos; coins barely moved"
+2026-11-29 18:18,1795976339034,5,Calm,calm,40,60450.32,1667.98,72.32,558.45,"Weekend, only conference chatter and promos; all four coins slightly up"
+2026-11-29 21:21,1795987296421,4,Calm,calm,40,59896.88,1653.82,71.34,553.91,"Weekend, only conference chatter and promos; all four coins slightly up"
+2026-11-30 00:11,1795997494598,5,Calm,calm,40,60116.66,1659.4,71.55,556.75,Only conference chatter and promos; no fresh events
+2026-11-30 02:21,1796005289249,6,Calm,calm,40,60020.05,1656.37,71.38,555.26,Only conference chatter and promos; all four coins up slightly
+2026-11-30 03:26,1796009187666,6,Calm,calm,40,60480.04,1673.04,72.02,559.26,Only conference chatter and promos; all four coins up about 1.5-2%
+2026-11-30 05:16,1796015787661,6,Calm,calm,40,60368.01,1680.98,71.97,557.03,Only conference chatter and promos; all four coins slightly up
+2026-11-30 06:21,1796019687362,6,Calm,calm,40,60090.22,1669.99,71.73,555.31,Only conference chatter and promos; coins up about 1%
+2026-11-30 07:22,1796023327704,6,Calm,calm,40,59898,1669.3,71.98,555.45,Only conference chatter and promos; all four coins slightly up
+2026-11-30 08:25,1796027112149,8,Calm,calm,40,59496.12,1659.79,71.48,553.15,Only conference chatter and promos; all four coins drifting slightly up
+2026-11-30 09:27,1796030878921,8,Calm,calm,40,59274.31,1652.74,71.42,551.42,Only conference chatter and promos; all four coins up slightly
+2026-11-30 10:31,1796034679635,9,Calm,calm,40,59623.24,1662.11,71.54,553.55,Only conference chatter and promos; all four coins up modestly
+2026-11-30 11:31,1796038279438,8,Calm,calm,40,59681.97,1663.1,71.49,552.99,Mild gains across all four coins; mostly conference chatter and promos
+2026-11-30 12:36,1796042179110,8,Calm,calm,40,59428.63,1656.39,71.25,551.73,Mostly conference chatter and promos; all four coins up about 1%
+2026-11-30 13:36,1796045778928,7,Calm,calm,40,59446.46,1653.55,71.09,551.5,Mostly conference wrap-up chatter; small dip across all four coins
+2026-11-30 14:36,1796049380857,9,Calm,calm,40,59433.69,1650.14,71.1,553.92,"Mostly promo chatter; small dip across BTC, ETH, SOL"
+2026-11-30 15:36,1796052980159,12,Calm,calm,40,58766.91,1632.99,70.65,550.28,Mostly promos; all four coins dipped a little together.
+2026-11-30 16:41,1796056880107,11,Calm,calm,40,58904.95,1634.34,70.83,551.26,Small dip across all four coins; only promos and chatter
+2026-11-30 17:44,1796060669830,12,Calm,calm,40,59027.14,1644.26,71.03,552.8,"Mild dip across all four coins, no real news"
+2026-11-30 18:44,1796064293432,11,Calm,calm,40,58423.43,1634.18,70.58,549.08,All four coins dipped together; no real news behind it
+2026-11-30 19:47,1796068070339,13,Calm,calm,40,58082.01,1622.84,70.26,545.92,All four coins dipped together; no real news behind it
+2026-11-30 20:48,1796071738483,11,Calm,calm,40,58354.65,1632.73,70.91,547.98,Mostly chatter and promos; small dip across all four coins
+2026-11-30 21:48,1796075339777,6,Calm,calm,40,58891.89,1644.01,71.22,550.56,Mostly conference chatter and promos; no market-wide events
+2026-11-30 22:53,1796079239005,8,Calm,calm,40,59209.64,1658.84,71.89,553.69,Mostly conference chatter and promos; no market-wide events
+2026-11-30 23:58,1796083138330,6,Calm,calm,40,59600,1664.55,72.56,554.65,Mostly promos and event chatter; no market-wide shock
+2026-12-01 00:58,1796086739141,8,Calm,calm,40,59517.74,1662.36,72.26,554.34,"Asia session, mostly promos; BTC and BNB slightly lower"
+2026-12-01 02:03,1796090638598,8,Calm,calm,40,59455,1660.78,72.29,553.69,"Mostly promo chatter; BTC slightly down, no market-wide event"
+2026-12-01 03:03,1796094238794,9,Calm,calm,40,60294.97,1690.87,73.81,562,"Asia session, mostly promos and event chatter, no market-wide shock"
+2026-12-01 04:04,1796097845056,8,Calm,calm,40,60532.64,1704.35,73.92,565.67,Mostly promos and chatter; all four coins slightly up
+2026-12-01 05:08,1796101738802,8,Calm,calm,40,60532.26,1699.03,73.46,563.46,Mostly promos and chatter; no market-wide event today
+2026-12-01 06:13,1796105638876,10,Calm,calm,40,60380.01,1697.83,73.25,561.78,Mostly promos and chatter; all four coins up slightly
+2026-12-01 07:18,1796109520650,8,Calm,calm,40,60544.15,1699.32,73.04,562.16,Mostly promos and chatter; all four coins up slightly
+2026-12-01 08:19,1796113193771,11,Calm,calm,40,60687.93,1700.76,73.13,562.74,Mostly promos and chatter; all four coins up about 2%
+2026-12-01 09:24,1796117094957,11,Calm,calm,40,60811.63,1700.59,73.26,564.21,Mostly promos and chatter; all four coins up about 2-3%
+2026-12-01 10:29,1796120970489,8,Calm,calm,40,61082.37,1706.19,73.31,564.72,Only promos and chatter; all four coins up about 2-2.6%
+2026-12-01 11:29,1796124570438,9,Calm,calm,40,61316.54,1711.8,73.74,565.4,Mostly promos and chatter; all four coins up about 2-3%
+2026-12-01 12:32,1796128375452,11,Calm,calm,40,61224.51,1711.25,73.79,564.21,Only promos and chatter; all four coins up about 2-4%
+2026-12-01 13:33,1796131991212,9,Calm,calm,40,60871.16,1707.7,73.45,562.18,No fresh events; all four coins up 2-3% together
+2026-12-01 14:35,1796135755061,35,Watch,news,40,60612.3,1698.65,73.16,560.39,withdrawal glitch; US jobs report due Friday
+2026-12-01 15:35,1796139356450,55,Rough,risk_off,40,60938.01,1698.31,73.25,562.08,withdrawal glitch and pauses while all four coins are up
+2026-12-01 16:39,1796143143854,45,Watch,news,40,60641.2,1684.75,73.24,561.77,"withdrawal glitch, resolved; jobs report Friday"
+2026-12-01 17:39,1796146786008,35,Watch,news,40,60705.75,1689.39,73.36,562.55,withdrawal glitch resolved; Friday jobs report ahead; markets up
+2026-12-01 18:40,1796150440847,45,Watch,news,40,60738,1689.44,73.67,563.3,withdrawal glitch resolved; US jobs report Friday; coins up
+2026-12-01 19:45,1796154337890,35,Watch,news,40,60742.52,1691.07,73.74,563.38,withdrawal glitch fixed; coins up 3-5% together
+2026-12-01 20:50,1796158237465,45,Watch,news,40,60625.19,1689.04,73.8,572.53,withdrawal glitch resolved; all four coins up 3-4%
+2026-12-01 21:50,1796161838172,35,Watch,news,40,60349.69,1678.26,73.14,568.8,withdrawal glitch resolved; all four coins up 2-3%
+2026-12-01 22:51,1796165509751,35,Watch,news,40,59739.47,1657.42,72.36,565.02,withdrawal glitch resolved; Friday jobs report ahead; otherwise quiet
+2026-12-01 23:51,1796169109540,35,Watch,news,40,59620.14,1662.88,72.53,565.2,withdrawal glitch resolved; otherwise routine chatter and NVIDIA event news
+2026-12-02 00:56,1796173010248,35,Watch,news,40,59827.95,1663.89,72.56,566.31,"withdrawal glitch resolved; jobs report Friday, otherwise quiet"
+2026-12-02 02:01,1796176908905,35,Watch,news,40,59798.46,1663.38,72.29,565.99,withdrawal glitch and jobs report ahead; markets mostly flat
+2026-12-02 03:01,1796180510512,13,Calm,calm,40,59803.83,1664.55,72.35,567.05,"No scheduled events; small dip in BTC, ETH, SOL"
+2026-12-02 04:06,1796184409556,13,Calm,calm,40,59945.88,1668.11,72.59,565.53,Small dip across all four coins; no market-moving event
+2026-12-02 05:06,1796188008823,13,Calm,calm,40,60126.01,1673.26,72.76,567.56,"Small dip in BTC, ETH, SOL; no fresh market events"
+2026-12-02 06:11,1796191909728,13,Calm,calm,40,59906.01,1670.1,72.4,568,"Small dip in BTC, ETH, SOL; withdrawal glitch already fixed"
+2026-12-02 07:16,1796195809325,13,Calm,calm,40,59834.19,1665.94,72.45,566.02,"Small dip in BTC, ETH, SOL; no real news event"
+2026-12-02 08:21,1796199691799,11,Calm,calm,40,60373.11,1687.48,73.24,570.6,"Quiet Europe session; mostly promos, no scheduled market events"
+2026-12-02 09:21,1796203292575,13,Calm,calm,40,59929.21,1676.61,72.7,566.35,"Mild dip in BTC, ETH, SOL; no major scheduled event"
+2026-12-02 10:25,1796207147866,13,Calm,calm,40,59677.44,1668,72.42,564.91,"Mild dip in BTC, ETH, SOL; no real market-wide news"
+2026-12-02 11:26,1796210805742,13,Calm,calm,40,59846.45,1675.07,72.36,564.32,"Broad dip in BTC, ETH, SOL; no major scheduled news"
+2026-12-02 12:26,1796214409047,11,Calm,calm,40,60075.06,1683.48,72.53,564.92,"Small dip in BTC, ETH, SOL; no real news event"
+2026-12-02 13:27,1796218051284,13,Calm,calm,40,59947.77,1681.94,72.45,564.04,"No market-wide events; BTC, ETH, SOL dipped together about 1.5%."
+2026-12-02 14:30,1796221808280,13,Calm,calm,40,59517.56,1667.04,72.11,562.84,"Small dip across BTC, ETH, SOL; no major scheduled events"
+2026-12-02 15:30,1796225446671,40,Watch,news,40,59542.56,1667.27,71.98,562.66,"hack recovery and withdrawal glitch; BTC, ETH, SOL slightly down"
+2026-12-02 16:30,1796229045826,12,Calm,calm,40,59572,1665.39,71.97,562.5,"Small dip in BTC, ETH, SOL; no fresh market events"
+2026-12-02 17:35,1796232947069,40,Watch,news,40,59569.01,1669.88,72.34,564.28,"hack recovery and BNB new L1 talk; BTC, ETH, SOL slightly down"
+2026-12-02 18:38,1796236692400,11,Calm,calm,40,59362.08,1663.8,71.87,563.08,"Mostly promos and chatter; BTC, ETH, SOL dipped together"
+2026-12-02 19:38,1796240338942,11,Calm,calm,40,59771.01,1677.83,72.68,565.41,"Mostly promos and chatter; BTC, ETH, SOL dipped together"
+2026-12-02 20:43,1796244197251,12,Calm,calm,40,59692.49,1676.69,72.67,565.7,Small dip across all four coins; no market-moving news
+2026-12-02 21:43,1796247798146,11,Calm,calm,40,59233.42,1659.85,71.76,562.14,Small dip across all four coins; only chatter and promos
+2026-12-02 22:43,1796251396909,8,Calm,calm,40,59223.35,1659.09,71.4,561.62,"Mostly promos and chatter; BNB, BTC, SOL slightly down"
+2026-12-02 23:43,1796254998146,11,Calm,calm,40,59026.11,1648.77,70.65,559.81,Small dip across all four coins; only chatter and promos
+2026-12-03 00:43,1796258597402,8,Calm,calm,40,59210.09,1657.23,70.92,560.87,Mostly promos and chatter; small dip across all four coins
+2026-12-03 01:48,1796262497514,6,Calm,calm,40,59491.77,1666.7,71.34,563,Mostly promos and chatter; small dip in three coins
+2026-12-03 02:53,1796266397382,9,Calm,calm,40,59360.61,1661.63,71.1,562.01,Mostly promo chatter; small dip across all four coins
+2026-12-03 03:53,1796269998644,9,Calm,calm,40,59389.42,1664.6,71.31,563.01,"Quiet Asia session; small dip in BTC, SOL, BNB; no major events"
+2026-12-03 04:58,1796273897983,11,Calm,calm,40,58705.02,1647.68,70.64,557.7,Small dip across all four coins; only chatter and node releases
+2026-12-03 06:03,1796277805581,55,Rough,risk_off,40,56946.01,1589.62,68.02,542.37,All four coins down 4.5-6% in a day
+2026-12-03 07:05,1796281531592,62,Rough,risk_off,40,56566.65,1589.08,67.1,540.54,"All four coins down 4-7% in 24 hours, no news cause"
+2026-12-03 08:08,1796285327406,72,Rough,risk_off,40,56210.84,1580.62,66.93,536.75,All four coins down 6-9% in 24 hours
