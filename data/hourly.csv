@@ -132,3 +132,20 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-04 11:21,1796383314344,74,Rough,risk_off,60,51314.2,1569.5,67.17,499.77,"BTC hit $50K, record realized losses, ETF outflows"
 2026-12-04 12:22,1796386931476,78,Rough,risk_off,60,51971.54,1584.88,66.81,505.67,"BTC hit $50K, record realized losses, ETF outflows"
 2026-12-04 13:22,1796390531022,78,Rough,risk_off,60,51888.47,1576.38,65.73,506.65,"BTC hit $50K, record realized losses, ETF outflows"
+2026-12-04 14:27,1796394432600,74,Rough,risk_off,60,51820.74,1588.3,65.75,508.21,"BTC hit $50K; record realized losses, ETF outflows, quantum scare"
+2026-12-04 15:27,1796398034125,84,Rough,risk_off,60,50966.92,1556.61,64.38,498.76,"Broad sell-off: BTC tested $50K, record realized losses, ETF outflows"
+2026-12-04 16:27,1796401633433,91,Rough,risk_off,60,51054.08,1561.43,64.43,499.34,"Broad sell-off: all four coins down, record BTC capitulation"
+2026-12-04 17:32,1796405542216,84,Rough,risk_off,60,50551.24,1553.43,64.43,493.1,All four coins down 3-5%; record BTC capitulation
+2026-12-04 18:37,1796409435600,84,Rough,risk_off,60,49702.79,1550.72,63.16,486.58,BTC fell below $50K on quantum fears; all four coins down
+2026-12-04 19:42,1796413332627,84,Rough,risk_off,60,49198.77,1549.83,62.66,484.5,All four coins down; BTC under $50K on quantum fears
+2026-12-04 20:42,1796416934624,94,Rough,risk_off,60,48323.43,1529.24,61.52,475.7,All four coins down 5-9% on quantum fears and outflows
+2026-12-04 21:47,1796420834806,96,Rough,risk_off,60,48099.9,1508.17,61.11,473.45,"All four coins down 8-13% on quantum fears, BTC under $50k"
+2026-12-04 22:47,1796424434285,96,Rough,risk_off,60,46010,1405,57.02,442.91,"All four coins down 13-17% in 24h; quantum fears, record outflows"
+2026-12-04 23:47,1796428033400,95,Rough,risk_off,60,45606.99,1427.89,58.03,432.37,Broad sell-off: all four coins down 11-17% in 24h
+2026-12-05 00:52,1796431933325,99,Rough,risk_off,60,44571,1406.19,56.72,429.91,Broad crash: all four coins down 13-18% in 24 hours
+2026-12-05 01:57,1796435832636,100,Rough,risk_off,60,43201.78,1361.4,54.93,420.6,Broad crash: all four coins down 15-20% in a day
+2026-12-05 02:57,1796439432420,99,Rough,risk_off,60,43871.08,1379.88,55.91,426.9,"Broad crypto crash, flash drop, heavy liquidations across all four coins"
+2026-12-05 04:02,1796443333446,99,Rough,risk_off,60,44074.81,1388.76,56.16,429.16,"Record-scale selloff, all four coins down 12-17% in a day"
+2026-12-05 05:02,1796446931838,99,Rough,risk_off,60,44878.49,1410.4,57.45,439.48,"Broad crypto crash, record volatility, liquidations across all four coins"
+2026-12-05 06:07,1796450830853,96,Rough,risk_off,60,44600,1405.71,57.42,439.26,"Broad crypto crash, record volatility, heavy liquidations, ETF outflows"
+2026-12-05 07:07,1796454432219,96,Rough,risk_off,60,44944.07,1404.29,57.61,441.11,"Record selloff, flash crash and liquidations across all four coins"
