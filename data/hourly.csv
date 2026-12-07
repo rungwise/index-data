@@ -172,3 +172,26 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-06 05:14,1796534041047,64,Rough,risk_off,60,43895.85,1384.61,58.68,437.72,Record bitcoin losses and forced selling across crypto
 2026-12-06 06:14,1796537640337,59,Rough,risk_off,60,43994.22,1390.53,58.86,438.12,"Record bitcoin losses; BTC, ETH, BNB dipping together on weekend"
 2026-12-06 07:18,1796541532862,76,Rough,risk_off,60,43691.91,1391.68,58.68,435.99,"Broad crypto sell-off, record BTC realized losses, panic in options"
+2026-12-06 08:21,1796545303457,82,Rough,risk_off,60,43892.54,1397.41,59.02,438.14,"Broad crypto sell-off, record BTC realized losses, quantum-security worries"
+2026-12-06 09:26,1796549204081,76,Rough,risk_off,60,44067.3,1397.88,58.97,439.29,"Broad crypto sell-off, record BTC losses, fear spreading"
+2026-12-06 10:31,1796553064215,59,Rough,risk_off,60,44815.09,1412.14,59.88,443.36,Crash aftermath and quantum-crypto worries; prices bouncing today
+2026-12-06 11:30,1796556655756,54,Rough,risk_off,60,45106.26,1408.53,60.2,443.7,Bouncing after crash; capitulation and ETF outflows linger
+2026-12-06 12:35,1796560525474,58,Rough,risk_off,60,46328.94,1434.29,61.19,455,Bouncing 8-11% after crash; capitulation data and ETF outflows linger.
+2026-12-06 13:40,1796564412848,58,Rough,risk_off,60,45951.77,1415.8,60.44,449.99,Sharp bounce after crash; outflows and losses linger
+2026-12-06 14:44,1796568242703,65,Rough,risk_off,60,46323.48,1435.39,61.04,455.28,Bouncing 7-9% after crash; losses and ETF outflows linger
+2026-12-06 15:43,1796571835821,65,Rough,risk_off,60,46753.19,1440.19,61.81,458.12,Sharp rebound of 10-12% after record capitulation; aftermath still fragile
+2026-12-06 16:45,1796575547750,66,Rough,risk_off,60,46732.05,1454.88,62.67,461.17,"Sharp rebound after record capitulation; still fragile, ETF outflows"
+2026-12-06 17:45,1796579148267,66,Rough,risk_off,60,46401.43,1441.55,61.82,458.42,"Rebound day after record crash; all four up, still fragile"
+2026-12-06 18:46,1796582766844,66,Rough,risk_off,60,46079.74,1443.34,61.47,457.82,Rebound after record capitulation; ETF outflows and quantum fears linger
+2026-12-06 19:47,1796586456748,66,Rough,risk_off,60,46388.21,1444.3,61.69,459.52,Bouncing 8-10% after crash; losses and security fears linger
+2026-12-06 20:51,1796590286567,61,Rough,risk_off,60,46692.64,1451.89,62.09,463.26,Bouncing after record crash; all four up 8-10% in 24h
+2026-12-06 21:53,1796594006995,66,Rough,risk_off,60,46598.31,1442.79,61.9,462.01,Bouncing after crash; losses and quantum fears linger
+2026-12-06 22:58,1796597894918,59,Rough,risk_off,60,45796.62,1427.17,60.59,455.37,Steadying bounce after crash; all four up 6-7% together
+2026-12-07 00:03,1796601797175,66,Rough,risk_off,60,46404.63,1429.22,61.1,458.24,"Bouncing about 7% after a crash; ETF outflows, quantum fears linger"
+2026-12-07 01:03,1796605396535,76,Rough,risk_off,60,45965.68,1422.67,60.47,455.98,All four coins bouncing ~6% after a crash; BTC down 22.6% on the week
+2026-12-07 02:08,1796609296135,66,Rough,risk_off,60,46724.48,1448.2,61.21,460.87,"Rebounding after crash; BTC 9th weekly loss, ETF outflows continue"
+2026-12-07 03:08,1796612898978,63,Rough,risk_off,60,47123.55,1468.98,61.85,461.72,"Rebound of 4-7% after crash; still fragile, outflows and security worries"
+2026-12-07 04:13,1796616804460,71,Rough,risk_off,60,47131.95,1466.89,61.25,458.45,Bouncing after crash; outflows and security fears linger
+2026-12-07 05:18,1796620694543,67,Rough,risk_off,60,47721.33,1490.53,62.03,464.62,"Bounce after crash; BTC up 8.8%, quantum fears and ETF outflows linger"
+2026-12-07 06:18,1796624294448,67,Rough,risk_off,60,48194.15,1493.08,62,464.06,Steadying bounce after crash; quantum fears and ETF outflows linger
+2026-12-07 07:18,1796627894792,67,Rough,risk_off,60,48038.6,1489.76,61.96,463.81,"Sharp bounce after crash; BTC still deep in losses, quantum fears"
