@@ -195,3 +195,29 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-07 05:18,1796620694543,67,Rough,risk_off,60,47721.33,1490.53,62.03,464.62,"Bounce after crash; BTC up 8.8%, quantum fears and ETF outflows linger"
 2026-12-07 06:18,1796624294448,67,Rough,risk_off,60,48194.15,1493.08,62,464.06,Steadying bounce after crash; quantum fears and ETF outflows linger
 2026-12-07 07:18,1796627894792,67,Rough,risk_off,60,48038.6,1489.76,61.96,463.81,"Sharp bounce after crash; BTC still deep in losses, quantum fears"
+2026-12-07 08:22,1796631755573,63,Rough,risk_off,60,48165.61,1497.84,62.23,464.44,"Rebound after crash; all four up, BTC 9.7%, pain lingers"
+2026-12-07 09:22,1796635355654,77,Rough,risk_off,59,48518.32,1512.36,62.74,467.33,Rebound after crash; quantum fears and ETF outflows linger
+2026-12-07 10:22,1796638957089,67,Rough,risk_off,60,48065.32,1498.63,62.75,463.5,Rebound after crash; quantum fears and ETF outflows linger
+2026-12-07 11:22,1796642555966,60,Rough,risk_off,60,47630.34,1479.39,61.96,456.32,"All four up after crash; BTC +5.7%, quantum fears linger"
+2026-12-07 12:27,1796646466861,60,Rough,risk_off,60,47211.4,1468.15,61.74,453.88,"Bouncing after crash; quantum fears, ETF outflows linger"
+2026-12-07 13:32,1796650356840,60,Rough,risk_off,60,46727.94,1459.99,61.25,449.57,"Aftermath of quantum-scare crash: rebounding, ETF outflows and losses linger"
+2026-12-07 14:37,1796654265128,61,Rough,news,60,46383.58,1447.38,60.29,447.07,Bouncing after crash; quantum fears and ETF outflows linger
+2026-12-07 15:43,1796658183526,60,Rough,risk_off,60,47686.3,1475.04,61.86,455.38,"Bouncing after quantum-scare crash; ETF outflows, Nvidia slump"
+2026-12-07 16:45,1796661910297,60,Rough,risk_off,60,47511.87,1453.73,60.31,450.34,Bounce after quantum-scare crash; holders still sending coins
+2026-12-07 17:47,1796665628353,63,Rough,risk_off,60,47484.75,1456.74,60.31,451.2,"Aftermath of crash: bounce steadying, quantum fears and ETF outflows linger"
+2026-12-07 18:51,1796669493846,60,Rough,news,60,47716.81,1462.92,60.02,452.38,"BTC bouncing after crash; quantum worries, CPI week ahead"
+2026-12-07 19:56,1796673376191,60,Rough,news,60,47725.05,1455.89,59.7,451.62,Quantum-security headlines and post-crash aftermath; US CPI/PPI due this week
+2026-12-07 21:00,1796677209987,67,Rough,risk_off,60,47648.43,1456.66,59.53,451.8,"Post-crash aftermath: quantum fears, BTC bounced from lows, SOL down"
+2026-12-07 22:05,1796681108263,63,Rough,news,60,47794.18,1451.99,59.34,451.49,"Fed decision ahead, record ETF outflows, quantum-security news dominates"
+2026-12-07 23:10,1796685008121,67,Rough,risk_off,60,47752.03,1456.5,59.46,452.21,"Aftermath of record BTC liquidation; ETF outflows, quantum worries, Fed ahead"
+2026-12-08 00:10,1796688621737,61,Rough,news,60,47548.18,1445.89,59.19,451.28,"Quantum scare aftermath, Fed decision and CPI ahead"
+2026-12-08 01:15,1796692520315,65,Rough,news,60,47002.39,1436.64,59.06,446.18,Post-crash bounce; Fed decision and CPI still ahead
+2026-12-08 02:20,1796696421742,61,Rough,news,60,47125.62,1435.76,59.34,447.8,"Quantum scare aftermath, ETF outflows, Fed decision and CPI ahead"
+2026-12-08 03:25,1796700308939,61,Rough,risk_off,60,46868.57,1433.71,59.32,447.34,"Aftermath of quantum selloff; ETF outflows, Fed decision ahead, coins mostly lower"
+2026-12-08 04:25,1796703921877,53,Rough,risk_off,60,47114.64,1441.41,59.5,449.47,"Aftermath of crash: coins slipping, Fed decision looming."
+2026-12-08 05:30,1796707809319,16,Calm,calm,60,47283.83,1445.99,59.68,450.4,Coins down 1-3.5% together; no major scheduled events
+2026-12-08 06:34,1796711693418,16,Calm,calm,60,47658.65,1455.63,60.02,453.01,"Mild dip across all four coins, no major news event"
+2026-12-08 07:37,1796715450066,16,Calm,calm,60,47537.62,1438.9,59.43,449.9,All four coins down 1-4% together; no major news event.
+2026-12-08 08:38,1796719102466,48,Watch,risk_off,60,47483.53,1438.26,59.35,449.51,"All four coins down together; SOL down most, no fresh shock"
+2026-12-08 09:40,1796722850660,16,Calm,calm,60,47827.05,1451.7,60.18,449.71,Alts dipped 3-4% together; no major news event behind it.
+2026-12-08 10:40,1796726451255,14,Calm,calm,60,47527.1,1445,59.86,449,"Mild dip in ETH, SOL, BNB; no major fresh events"
