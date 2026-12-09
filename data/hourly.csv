@@ -221,3 +221,26 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-08 08:38,1796719102466,48,Watch,risk_off,60,47483.53,1438.26,59.35,449.51,"All four coins down together; SOL down most, no fresh shock"
 2026-12-08 09:40,1796722850660,16,Calm,calm,60,47827.05,1451.7,60.18,449.71,Alts dipped 3-4% together; no major news event behind it.
 2026-12-08 10:40,1796726451255,14,Calm,calm,60,47527.1,1445,59.86,449,"Mild dip in ETH, SOL, BNB; no major fresh events"
+2026-12-08 11:41,1796730065905,14,Calm,calm,60,47883.58,1461.98,60.43,449.98,"Mostly chatter and ETF flow notes; SOL down 3.1%, others mild"
+2026-12-08 12:45,1796733937131,14,Calm,calm,60,47740.9,1453.12,60.07,448.29,"No big events; BTC ETFs took in money, SOL slightly down."
+2026-12-08 13:46,1796737571265,41,Watch,news,60,47687.89,1446.95,60,446.18,BTC ETF paper losses and BN254 warning; prices mixed
+2026-12-08 14:51,1796741472303,41,Watch,news,60,46902.09,1422.91,59.3,442.26,"Quantum worries and bitcoin ETF losses; coins mixed, no shock"
+2026-12-08 15:56,1796745370124,58,Rough,risk_off,60,46623.97,1417.61,59.07,438.96,All four coins down 2-4% together; quantum fears and SEC news
+2026-12-08 16:58,1796749112770,65,Rough,risk_off,60,46296.49,1410.1,58.88,439.13,"All four coins down about 2% after capitulation; steadying, chop expected"
+2026-12-08 18:01,1796752885987,61,Rough,news,60,46909.24,1427.12,60.17,443.44,"Aftermath of crash; Fed decision pending, thin liquidity, quantum worries"
+2026-12-08 19:06,1796756789337,65,Rough,news,60,47581.2,1440.61,60.53,447.52,Fed rate decision pending; BTC still shaky after quantum-scare crash
+2026-12-08 20:09,1796760541567,61,Rough,news,60,47780.26,1437.55,60.19,447.77,Fed decision pending after last week's crash; prices steady
+2026-12-08 21:11,1796764312324,58,Rough,news,60,47462.67,1432.76,59.92,446.67,"Post-crash chop, leverage high, Fed decision awaited"
+2026-12-08 22:15,1796768107484,58,Rough,news,60,47456.4,1434.21,59.93,448.25,Fed decision looms; Bitcoin still near post-crash lows
+2026-12-08 23:15,1796771709596,58,Rough,news,60,47536.63,1434.86,60.04,448.15,"Fed decision ahead; post-crash chop, leverage still elevated"
+2026-12-09 00:19,1796775599508,48,Watch,news,60,47427.13,1432.45,59.94,447.49,"Post-crash chop, Fed decision ahead, GameStop exit, quantum fears"
+2026-12-09 01:19,1796779195537,14,Calm,calm,60,47469.61,1428.07,59.87,446.4,Quiet Asia session; small ETF outflows and post-crash chatter only
+2026-12-09 02:24,1796783098275,14,Calm,calm,60,47410.09,1426.3,59.63,445.26,"Quiet Asia session; small moves, mostly ETF flow chatter and quantum talk."
+2026-12-09 03:24,1796786699643,14,Calm,calm,60,46996.5,1412.05,59.06,441.92,"Quiet Asia session; small moves, ETF flows tiny, GameStop BTC exit."
+2026-12-09 04:29,1796790580204,45,Watch,news,0,47366.37,1417.17,59.43,444.14,"Rate-hike odds, GameStop BTC sale, Solana server breach, aftermath of crash."
+2026-12-09 05:35,1796794504059,16,Calm,calm,60,47611.72,1423.52,59.67,446.43,Small moves; Fed hike odds and a GameStop BTC sale
+2026-12-09 06:35,1796798100933,43,Watch,news,60,47571.41,1419.17,59.56,446.37,"Mild dip, hacks and a Fed hike bet, no scheduled event"
+2026-12-09 07:38,1796801938063,14,Calm,calm,60,48244.75,1437.81,60.27,449.92,"Quiet Wednesday, coins flat to slightly up, no market-wide shock."
+2026-12-09 08:38,1796805537299,14,Calm,calm,60,48268.23,1441.57,60.36,450.5,"Coins up slightly; ETF inflows returned, only minor incidents"
+2026-12-09 09:40,1796809250157,11,Calm,calm,60,48253.2,1438.45,60.21,447.84,"Quiet Europe session; ETF inflows return, only small coin moves."
+2026-12-09 10:44,1796813069354,12,Calm,calm,60,48576.28,1444.98,60.44,449.88,BTC ETF inflows return; no fresh market-wide shock
