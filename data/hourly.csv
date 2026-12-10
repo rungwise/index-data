@@ -244,3 +244,29 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-09 08:38,1796805537299,14,Calm,calm,60,48268.23,1441.57,60.36,450.5,"Coins up slightly; ETF inflows returned, only minor incidents"
 2026-12-09 09:40,1796809250157,11,Calm,calm,60,48253.2,1438.45,60.21,447.84,"Quiet Europe session; ETF inflows return, only small coin moves."
 2026-12-09 10:44,1796813069354,12,Calm,calm,60,48576.28,1444.98,60.44,449.88,BTC ETF inflows return; no fresh market-wide shock
+2026-12-09 11:45,1796816727825,14,Calm,calm,60,48547.89,1444.22,60.79,449.46,"Moves small, BTC ETFs back in; only chain-specific items"
+2026-12-09 12:45,1796820328121,14,Calm,calm,60,49509.29,1467.32,61.95,455.62,No fresh market-wide event; ETF inflows and rebound after crash.
+2026-12-09 13:48,1796824089675,14,Calm,calm,60,49722.58,1478.2,62.3,457.54,"All four coins up; ETF inflows return, no fresh scheduled events"
+2026-12-09 14:48,1796827724780,58,Rough,news,60,50376.6,1518.79,62.98,464.63,All four coins up 5-7% after crash; ETF inflows return
+2026-12-09 15:53,1796831623172,58,Rough,news,59,50618.58,1529.66,62.91,464.89,"Sharp rebound after crash; ETF inflows, quantum-security news"
+2026-12-09 16:53,1796835226191,65,Rough,news,60,50745.77,1508.77,62.16,462.93,"Sharp rebound after crash; Fed decision pending, ETF inflows"
+2026-12-09 17:55,1796838923216,61,Rough,news,60,50778.49,1503.57,61.82,458.76,Sharp rebound across all four coins before Fed decision
+2026-12-09 18:55,1796842517808,58,Rough,news,60,51020.12,1516.61,62.55,461.34,Fed rate decision pending; coins bouncing after weekend crash
+2026-12-09 19:55,1796846129871,71,Rough,news,60,49938.55,1493.34,61.57,454.8,"Fed hiked 25bp, more hikes projected; Bitcoin rebounding"
+2026-12-09 20:59,1796849957841,71,Rough,news,60,50149.7,1504.11,61.94,456.25,"Fed hiked rates; Bitcoin dipped under $50,000 after rebound"
+2026-12-09 22:04,1796853840728,65,Rough,news,60,50019.39,1503.78,61.88,454.3,Fed hiked rates; coins bouncing after last week's quantum-fear crash
+2026-12-09 23:04,1796857449253,58,Rough,news,60,50307.98,1508.2,62.17,456.87,Fed hiked; coins rebounding after last week's quantum panic
+2026-12-10 00:04,1796861041045,65,Rough,news,60,50225.32,1505.66,62.22,457,Fed hiked 25bp; BTC rebounding after quantum-fear sell-off
+2026-12-10 01:04,1796864650768,58,Rough,news,60,49708.37,1494.93,61.32,452.02,Fed hiked and signalled more; Bitcoin bouncing after quantum panic
+2026-12-10 02:08,1796868539907,58,Rough,news,60,48926.37,1477.95,60.78,448.31,Fed hike and quantum fears linger; prices bouncing
+2026-12-10 03:09,1796872141445,58,Rough,news,60,49063.47,1483.85,61.11,451.2,Fed hike and quantum fears linger; coins bouncing 2-5%
+2026-12-10 04:09,1796875741291,38,Watch,news,59,48837.46,1479.07,60.77,451.06,"Weak aftermath of a quantum-fear panic; coins rebounding, flows mixed"
+2026-12-10 05:14,1796879640718,12,Calm,calm,60,48771.33,1479.45,60.89,450.64,"Coins up 1-4%, ETF inflows, no major fresh events."
+2026-12-10 06:18,1796883539472,11,Calm,calm,60,48767.46,1485.04,60.89,450.13,"Gains across all four coins, ETF inflows, no major events"
+2026-12-10 07:19,1796887140029,14,Calm,calm,60,48532.92,1483.99,60.69,450.08,"No major scheduled events; ETF flows mixed, quantum talk is chatter."
+2026-12-10 08:19,1796890740791,11,Calm,calm,60,48302.72,1476.59,60.33,448.32,"Quiet Thursday, ETF inflows, only quantum talk and routine posts"
+2026-12-10 09:24,1796894640779,12,Calm,calm,60,47800.8,1460.76,59.69,444.98,"Small mixed moves; no fresh market-wide events, only quantum chatter"
+2026-12-10 10:24,1796898271646,14,Calm,calm,60,47868.59,1464.04,59.73,445.25,"BTC, BNB, SOL down about 2%, no fresh events"
+2026-12-10 11:24,1796901885814,11,Calm,calm,60,48276.27,1473.81,60.04,446.7,"Quiet Europe session, small moves, only chatter and routine flows"
+2026-12-10 12:27,1796905627434,48,Watch,news,60,48226.45,1473.13,59.91,447.18,"Hawkish Fed, BTC under $50K, hot wallet incident aftermath"
+2026-12-10 13:32,1796909526190,56,Rough,risk_off,60,48125.22,1469.52,59.99,447.39,All four coins down; BTC under $50K after hawkish Fed
