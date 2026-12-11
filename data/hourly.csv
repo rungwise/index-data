@@ -270,3 +270,16 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-10 11:24,1796901885814,11,Calm,calm,60,48276.27,1473.81,60.04,446.7,"Quiet Europe session, small moves, only chatter and routine flows"
 2026-12-10 12:27,1796905627434,48,Watch,news,60,48226.45,1473.13,59.91,447.18,"Hawkish Fed, BTC under $50K, hot wallet incident aftermath"
 2026-12-10 13:32,1796909526190,56,Rough,risk_off,60,48125.22,1469.52,59.99,447.39,All four coins down; BTC under $50K after hawkish Fed
+2026-12-10 14:36,1796913393372,56,Rough,risk_off,60,48204.76,1470.44,60.26,448.93,All four coins down; BTC below $48K after hawkish Fed
+2026-12-10 15:37,1796917061204,73,Rough,risk_off,60,47616.66,1457.62,59.27,443.73,All four coins down 5-6% after hawkish Fed meeting
+2026-12-10 16:37,1796920661290,71,Rough,risk_off,60,47548.88,1466.83,59.18,444.72,All four coins down 3-6%; hawkish Fed weighs
+2026-12-10 17:37,1796924261339,63,Rough,risk_off,60,47542.21,1471.22,59.12,444.56,"BTC down 6%, hawkish Fed, broad risk-asset sell-off"
+2026-12-10 18:37,1796927853646,79,Rough,risk_off,60,47440.73,1463.32,59.06,443.11,"All four coins down; BTC -6.6% after hawkish Fed, stocks falling"
+2026-12-10 19:42,1796931755234,73,Rough,risk_off,60,47424.83,1470.43,59.31,443.65,"All four coins down; BTC off 4.6%, stocks down over 2.5%"
+2026-12-10 20:47,1796935653182,81,Rough,risk_off,60,47417.95,1468.65,58.98,443.25,Stocks and crypto sinking together after Fed hike and inflation data
+2026-12-10 21:47,1796939256449,65,Rough,risk_off,60,47360.6,1459.39,58.75,442.44,"All four coins down; BTC -5.4% after Fed hike, inflation data"
+2026-12-10 22:52,1796943155920,75,Rough,risk_off,60,47016.53,1450.32,58.23,440.2,"All four coins down 4-7% after Fed hike, dollar jump"
+2026-12-10 23:52,1796946755867,75,Rough,risk_off,60,46992.27,1449.4,57.91,441.11,"All four coins down 4-7% after Fed hike, ETF outflows"
+2026-12-11 12:17,1796991453259,48,Watch,news,60,46909.21,1457.45,57.51,442.64,All four coins down; Ledger Taproot exploit and Kraken withdrawal issue
+2026-12-11 13:17,1796995055879,58,Rough,risk_off,60,46775.34,1452.8,57.41,441.61,"All four coins down; BTC -3.4%, SOL -4.7%, Taproot scare"
+2026-12-11 14:17,1796998657063,61,Rough,risk_off,60,46637.86,1443.89,57.19,441.4,"All four coins down; S&P fell 2.9%, BTC lost 3.4%"
