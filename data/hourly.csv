@@ -283,3 +283,26 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-11 12:17,1796991453259,48,Watch,news,60,46909.21,1457.45,57.51,442.64,All four coins down; Ledger Taproot exploit and Kraken withdrawal issue
 2026-12-11 13:17,1796995055879,58,Rough,risk_off,60,46775.34,1452.8,57.41,441.61,"All four coins down; BTC -3.4%, SOL -4.7%, Taproot scare"
 2026-12-11 14:17,1796998657063,61,Rough,risk_off,60,46637.86,1443.89,57.19,441.4,"All four coins down; S&P fell 2.9%, BTC lost 3.4%"
+2026-12-11 15:22,1797002555936,61,Rough,risk_off,60,46160.89,1426.72,56.39,437.61,All four coins down together after Wall Street's worst day since November
+2026-12-11 16:22,1797006158261,65,Rough,risk_off,60,46812.76,1445.58,57.22,442.4,Stocks fell 2.9%; all four coins down; Ledger flaw adds worry
+2026-12-11 17:22,1797009767491,65,Rough,risk_off,60,46738.53,1439.58,56.7,442.71,"US stocks fell 2.9%; all four coins down, SOL 4.2%"
+2026-12-11 18:22,1797013365941,55,Rough,risk_off,60,46815.23,1441.07,56.68,444.32,All four coins down after Wall Street's worst day since November
+2026-12-11 19:27,1797017257858,61,Rough,risk_off,60,46671.25,1442.03,56.19,443.53,"Stocks had worst day since November; SOL down 5.2%, all four coins lower"
+2026-12-11 20:32,1797021158095,58,Rough,risk_off,60,46574.38,1440,56.13,443.29,"Stocks sold off; all four coins down, SOL -5%"
+2026-12-11 21:37,1797025039506,48,Watch,risk_off,0,46758.01,1444.27,56.75,444.06,"S&P fell 2.9%; BTC under $47K, SOL down 3.8%"
+2026-12-11 22:42,1797028960145,45,Watch,news,60,46764.93,1443.87,57.03,443.54,Quantum-security news and a Ledger flaw; prices only slightly down
+2026-12-11 23:47,1797032858770,43,Watch,news,60,46979.3,1448.1,57.27,445.53,Quantum security and Ledger flaw news; prices roughly flat
+2026-12-12 00:47,1797036458620,11,Calm,calm,60,47227.06,1453.17,57.54,447.68,"Weekend, coins roughly flat, no scheduled events; only chatter"
+2026-12-12 01:47,1797040056726,11,Calm,calm,60,47391.24,1455.77,57.49,447.5,"Quiet weekend, small moves, only minor ETF outflows"
+2026-12-12 02:47,1797043658244,12,Calm,calm,60,47444.41,1456.57,57.5,447.42,"Weekend, small moves, mostly ETF flow chatter and promos"
+2026-12-12 03:52,1797047557311,9,Calm,calm,60,47431.37,1456.68,57.64,447.59,"Weekend, quiet session, only chatter and small ETF outflows"
+2026-12-12 04:52,1797051157729,11,Calm,calm,60,47676.18,1462.65,58.12,449.04,"Weekend, prices up slightly, no fresh market-moving events"
+2026-12-12 05:52,1797054759810,10,Calm,calm,60,47519.07,1458.92,57.82,448.76,"Weekend, coins slightly up, small ETF outflows, no fresh shocks."
+2026-12-12 06:57,1797058668371,12,Calm,calm,60,47576.78,1461.75,57.87,449.09,"Weekend, coins slightly up, mild Bitcoin ETF outflows"
+2026-12-12 07:57,1797062264687,13,Calm,calm,60,47507.56,1459.73,57.86,448.66,"Weekend, coins up about 2%, small ETF outflows"
+2026-12-12 09:02,1797066165293,13,Calm,calm,60,47578.78,1463.9,57.8,449.46,"Weekend, coins up about 2%, small BTC ETF outflows"
+2026-12-12 10:07,1797070067196,10,Calm,calm,60,47684.47,1463.09,57.88,449.68,"Weekend, coins slightly up, only minor flow and exploit news"
+2026-12-12 11:07,1797073656799,10,Calm,calm,60,47722.24,1463.13,58.03,450.38,"Weekend, all four coins up slightly, no fresh market events."
+2026-12-12 12:10,1797077437779,10,Calm,calm,60,47661.61,1464.69,57.97,449.98,"Weekend, coins up slightly, mostly chatter and ETF flow data."
+2026-12-12 13:10,1797081037213,11,Calm,calm,60,47755.53,1466.88,57.93,451.07,"Weekend, coins up 1-2%, mostly chatter and routine flows"
+2026-12-12 14:10,1797084639042,12,Calm,calm,60,47969.48,1472.22,58.28,451.31,"Weekend, all four coins up 2-3%, only chatter and small flows"
