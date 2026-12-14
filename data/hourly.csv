@@ -327,3 +327,27 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-13 10:19,1797157175177,9,Calm,calm,60,48042.59,1484.33,57.99,451.86,"Weekend, small moves, no scheduled market events."
 2026-12-13 11:21,1797160871945,12,Calm,calm,60,47746.61,1477.14,57.6,451.92,"Weekend, coins flat; only a small Solana exploit and chatter"
 2026-12-13 12:26,1797164770868,9,Calm,calm,60,47652.98,1469.1,57.25,449.71,"Weekend, flat prices, only chatter and small incidents"
+2026-12-13 13:31,1797168682328,16,Calm,calm,60,47759.25,1474.92,57.4,450.48,"Weekend, small moves; BTC testing long-term holder cost basis"
+2026-12-13 14:34,1797172443575,10,Calm,calm,60,47845.74,1479.92,57.46,450.31,"Weekend, small moves, only chatter and a few side stories"
+2026-12-13 15:37,1797176244204,10,Calm,calm,60,47933.34,1484.38,57.6,452.13,"Weekend, coins flat, mostly chatter; scattered incidents off-chain"
+2026-12-13 16:41,1797180081735,12,Calm,calm,60,47476.28,1464.59,57.19,447.92,"Weekend, small dip in all four coins, no market-wide event"
+2026-12-13 17:46,1797183973615,10,Calm,calm,60,47915,1476.51,57.65,450.54,"Weekend, coins flat after crash; mostly chatter and promo"
+2026-12-13 18:50,1797187858620,12,Calm,calm,60,48042.08,1479.12,57.76,450.81,"Weekend, coins up slightly, crash aftermath steadying, no fresh events"
+2026-12-13 19:51,1797191470286,14,Calm,calm,60,47950.65,1477.16,57.86,449.98,Weekend steadying after crash; all four coins roughly flat
+2026-12-13 20:56,1797195370776,14,Calm,calm,60,48000,1479.03,58.01,449.94,"Quiet weekend, flat prices, still shaky after last week's crash"
+2026-12-13 22:01,1797199268608,12,Calm,calm,60,47959.76,1478.29,57.79,451.37,"Weekend, coins flat, steadying after the big BTC crash"
+2026-12-13 23:01,1797202863418,12,Calm,calm,60,47775.4,1473.01,57.59,450.04,"Weekend, tiny moves; BTC still near post-crash lows"
+2026-12-14 00:01,1797206468376,14,Calm,calm,60,47576.77,1468.59,57.4,448.84,Prices flat after the crash; no fresh market-wide event
+2026-12-14 01:01,1797210060644,36,Watch,news,60,47751.11,1476.44,57.61,450.91,"Quiet Asia session; BTC rebound after crash, Solana exploit aftermath"
+2026-12-14 02:01,1797213660978,36,Watch,risk_off,60,47172.12,1458.92,56.99,446.52,All four coins slightly down after crash; BTC snapped losing streak
+2026-12-14 03:05,1797217559683,12,Calm,calm,60,47526.3,1475.79,57.61,448.61,"Asia session, small moves, only chatter and old crash recaps"
+2026-12-14 04:10,1797221459755,12,Calm,calm,60,47333.58,1472.1,57.74,445.95,"Asia Monday, no scheduled events; BTC and BNB down about 1%"
+2026-12-14 05:15,1797225359175,14,Calm,calm,60,47365.61,1475.7,57.96,446.31,"BTC and BNB down about 2%, no fresh crypto event"
+2026-12-14 06:16,1797228960800,14,Calm,calm,60,47604.56,1486.7,58.25,448,"Quiet Asia Monday; BTC and BNB down about 1.8%, aftermath of crash"
+2026-12-14 07:19,1797232763712,14,Calm,calm,60,47505.91,1485.82,58.04,447.43,"Monday Europe session; BTC and BNB down about 2%, aftermath steadying"
+2026-12-14 08:19,1797236365109,39,Watch,news,60,47288.69,1484.24,57.68,447.18,Mild dip after crash; Etherscan breach and WBTC delisting
+2026-12-14 09:22,1797240174511,51,Rough,news,60,47017.1,1468.58,57.39,445.52,All four coins slip after crash; rate hikes due this week
+2026-12-14 10:27,1797244066170,51,Rough,news,60,46905.75,1456.93,57.36,445.36,"Post-crash, coins slipping 1-2%, central bank hikes due"
+2026-12-14 11:32,1797247954738,51,Rough,news,60,46908.39,1456.22,57.38,445.77,Post-crash steadying; central bank hikes expected this week
+2026-12-14 12:32,1797251572565,56,Rough,news,60,46794.02,1450.34,57.21,446.24,Rate hikes due this week; all four coins slightly down
+2026-12-14 13:32,1797255178127,46,Watch,news,60,46934.21,1453.23,57.48,446.99,"Rate-hike week after crash; BTC slipping below $47,000"
