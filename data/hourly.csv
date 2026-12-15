@@ -351,3 +351,32 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-14 11:32,1797247954738,51,Rough,news,60,46908.39,1456.22,57.38,445.77,Post-crash steadying; central bank hikes expected this week
 2026-12-14 12:32,1797251572565,56,Rough,news,60,46794.02,1450.34,57.21,446.24,Rate hikes due this week; all four coins slightly down
 2026-12-14 13:32,1797255178127,46,Watch,news,60,46934.21,1453.23,57.48,446.99,"Rate-hike week after crash; BTC slipping below $47,000"
+2026-12-14 14:33,1797258838615,46,Watch,news,60,46797.44,1455.56,57.51,446.35,Steadying after crash; central bank hikes due this week
+2026-12-14 15:33,1797262432581,46,Watch,news,60,47114.55,1466.13,57.72,447.76,"Post-crash steadying, rate hikes expected this week, stocks open"
+2026-12-14 16:35,1797266137244,49,Watch,risk_off,60,46888.09,1451.08,57.3,445.39,"Steadying after crash; Fed hike talk, December losses over 20%"
+2026-12-14 17:38,1797269926836,46,Watch,news,60,46832.09,1447.63,57.17,445.3,Coins edging lower; rate hikes expected this week
+2026-12-14 18:38,1797273519272,51,Rough,news,60,46752.75,1447.14,57.02,444.23,"All four coins down together; Fed hike talk, $177M liquidations"
+2026-12-14 19:40,1797277219862,46,Watch,news,60,46756.57,1447.77,57.01,444.04,"Steadying after crash; all four down, Fed hike talk"
+2026-12-14 20:41,1797280919108,46,Watch,risk_off,60,46598.68,1436.14,56.52,441.4,All four coins down 2-3% as Fed hike talk weighs
+2026-12-14 21:43,1797284623302,41,Watch,news,60,46355.08,1423.45,56.37,439.89,"All four down 2.5-3.8%, hawkish Fed, steadying after crash"
+2026-12-14 22:48,1797288518839,63,Rough,risk_off,60,45253.17,1375.1,54.93,431.03,All four coins fell 4-7% in a day; ETH weakest
+2026-12-14 23:48,1797292118361,59,Rough,risk_off,60,45760.25,1386.02,55.79,435.37,"All four coins down; ETH -5.8%, BTC -4%"
+2026-12-15 00:48,1797295712803,67,Rough,risk_off,60,45756.17,1389.05,55.73,435.71,"All four coins down 3-6%, BTC near $45,000, stocks weak"
+2026-12-15 01:53,1797299610539,63,Rough,risk_off,60,45628.02,1391.43,55.6,434.38,"All four coins down; stocks sold off, ETF outflows continue"
+2026-12-15 02:53,1797303209395,69,Rough,risk_off,60,45318.17,1384.64,55.42,434.34,"All four coins down 4-7%, stocks sell-off, ETF outflows"
+2026-12-15 03:53,1797306811639,65,Rough,risk_off,60,45206.26,1380.37,55.27,433.63,All four coins down 3-6% after stock-led Monday sell-off
+2026-12-15 04:53,1797310411923,65,Rough,risk_off,60,44720.79,1376.8,55.39,428.58,All four coins down 4-7% as US stocks fell
+2026-12-15 05:55,1797314133986,71,Rough,risk_off,60,44476.08,1376.24,55.12,426.89,All four coins down 4-7% with ETF outflows
+2026-12-15 06:58,1797317939530,81,Rough,risk_off,60,43722.96,1357.63,54.83,418.95,All four coins down 5-9%; stocks and ETF outflows
+2026-12-15 08:00,1797321630265,81,Rough,risk_off,60,44115.82,1364.09,55.04,420.49,"All four coins down 5-8% on tech sell-off, ETF outflows"
+2026-12-15 09:04,1797325453909,73,Rough,risk_off,60,44676.33,1372.1,55.6,424.2,"All four coins down 3-7% on tech sell-off, ETF outflows"
+2026-12-15 10:07,1797329231913,65,Rough,risk_off,60,44998.73,1377.1,55.47,426.38,"All four coins down 3-6%; tech sell-off, ETF outflows"
+2026-12-15 11:09,1797332958755,65,Rough,risk_off,60,45444.36,1387.69,55.89,430.44,"All four coins down 2.5-4.8%, tech sell-off, ETF outflows"
+2026-12-15 12:11,1797336708192,69,Rough,risk_off,60,45509.02,1392.05,55.89,430.93,"All four coins down; tech sell-off, ETF outflows, spot selling"
+2026-12-15 13:12,1797340320138,69,Rough,risk_off,60,45836.28,1403.39,56.33,434.02,"Stock sell-off spreads; all four coins down, BTC ETFs bleed"
+2026-12-15 14:11,1797343919914,61,Rough,risk_off,60,45340.97,1390.93,56,433.96,"All four coins down 3-4%, BTC ETF outflows, tech sell-off"
+2026-12-15 15:12,1797347520633,69,Rough,risk_off,60,44772.28,1377.6,55.13,429.25,All four coins down 4-6% as tech stocks fall and ETFs bleed
+2026-12-15 16:13,1797351203330,65,Rough,risk_off,60,45012,1383.69,55.27,431.72,"All four coins down 4-5% as tech sell-off spreads, ETF outflows"
+2026-12-15 17:14,1797354886551,61,Rough,risk_off,60,45039.61,1389.84,55.61,432.83,"All four coins down; tech sell-off, BTC ETF outflows"
+2026-12-15 18:19,1797358750748,61,Rough,risk_off,60,45607.41,1411.06,56.17,437.28,Stock sell-off and ETF outflows pull all four coins lower
+2026-12-15 19:22,1797362539180,59,Rough,risk_off,60,45585.47,1412.28,56.18,438.61,"All four coins down; BTC ETF outflows, hot producer prices"
