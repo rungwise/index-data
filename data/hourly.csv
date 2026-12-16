@@ -380,3 +380,19 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-15 17:14,1797354886551,61,Rough,risk_off,60,45039.61,1389.84,55.61,432.83,"All four coins down; tech sell-off, BTC ETF outflows"
 2026-12-15 18:19,1797358750748,61,Rough,risk_off,60,45607.41,1411.06,56.17,437.28,Stock sell-off and ETF outflows pull all four coins lower
 2026-12-15 19:22,1797362539180,59,Rough,risk_off,60,45585.47,1412.28,56.18,438.61,"All four coins down; BTC ETF outflows, hot producer prices"
+2026-12-15 20:23,1797366191426,63,Rough,risk_off,60,45448.11,1410.14,56.22,438.8,"BTC slides on Fed hike worries, ETF outflows, stocks weak"
+2026-12-15 21:26,1797369987346,61,Rough,risk_off,60,45290.93,1405.87,55.91,437.8,BTC fell on hot inflation data and Fed hike worries
+2026-12-15 22:26,1797373588231,53,Rough,risk_off,60,45317.89,1405.6,55.75,437.75,"Fed hike worries, stocks weak, BTC slid; no crypto-specific crash"
+2026-12-15 23:26,1797377190060,51,Rough,news,60,44503.7,1387.79,55.11,432.85,BTC fell on a hot producer-price print; Fed hike talk
+2026-12-16 00:26,1797380789138,48,Watch,news,60,44461.19,1387.45,55.18,431.55,BTC slid on hot producer prices; Fed hike talk
+2026-12-16 01:26,1797384388815,48,Watch,news,60,44567.93,1389.44,55.11,430.65,"BTC down 2.3%, PPI and Fed hike worries; ETF flows flat"
+2026-12-16 02:26,1797387991088,16,Calm,calm,60,44666.75,1388.39,55.23,432,"Asia session, BTC down 2%, no fresh market-wide event"
+2026-12-16 03:31,1797391891547,12,Calm,calm,60,44711.54,1399.71,55.74,433.81,"Quiet Asia session; flows and chatter only, no fresh events"
+2026-12-16 04:31,1797395491306,14,Calm,calm,60,45101.9,1409.03,55.99,434.8,"Asia session, no fresh events; coins up 0.7-2.3%"
+2026-12-16 05:31,1797399095707,14,Calm,calm,60,45006.87,1409.97,56.04,435.61,"Asia session, all four coins up 1-2.5%, BTC ETF outflows modest"
+2026-12-16 06:33,1797402804681,14,Calm,calm,60,44405.99,1393.48,55.41,431.2,"Asia session, coins up slightly, only ETF flows and chatter"
+2026-12-16 07:33,1797406408257,14,Calm,calm,60,44126.01,1390.35,55.29,430.08,"Europe session, no fresh events; BTC ETF outflows small"
+2026-12-16 08:33,1797410005763,12,Calm,calm,60,44531.22,1386.78,55.8,430.68,"Coins up 0.5-2.2%, BTC ETF outflows modest, no fresh events"
+2026-12-16 09:33,1797413614376,43,Watch,news,60,43891,1367.14,55.24,427.33,"Fear index at record low, BTC ETF outflows, BTC down 2%"
+2026-12-16 10:33,1797417219873,53,Rough,risk_off,60,43708.07,1366.8,55.17,425.9,"BTC down 3.7%, ETF outflows, Fear & Greed at record low"
+2026-12-16 11:38,1797421119912,45,Watch,risk_off,60,44007.54,1376.94,55.59,428.2,"BTC down 3.1%, ETF outflows, fear index at record low"
