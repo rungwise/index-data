@@ -396,3 +396,20 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-16 09:33,1797413614376,43,Watch,news,60,43891,1367.14,55.24,427.33,"Fear index at record low, BTC ETF outflows, BTC down 2%"
 2026-12-16 10:33,1797417219873,53,Rough,risk_off,60,43708.07,1366.8,55.17,425.9,"BTC down 3.7%, ETF outflows, Fear & Greed at record low"
 2026-12-16 11:38,1797421119912,45,Watch,risk_off,60,44007.54,1376.94,55.59,428.2,"BTC down 3.1%, ETF outflows, fear index at record low"
+2026-12-16 12:38,1797424720887,55,Rough,risk_off,60,44233.52,1376.43,55.49,428.39,"BTC down 3.3%, ETF outflows, Fear & Greed at record low"
+2026-12-16 13:38,1797428326365,61,Rough,risk_off,60,43863.5,1370.71,55.09,426,"BTC down 4.1%, record-low fear, ETF outflows, all four coins lower"
+2026-12-16 14:38,1797431928424,63,Rough,risk_off,60,43477.9,1342.71,54.63,423.5,"All four coins down; BTC ETF outflows, record-low fear index"
+2026-12-16 15:43,1797435827350,71,Rough,risk_off,60,42861.52,1316.66,53.94,419.04,All four coins down together; BTC ETF outflows continue
+2026-12-16 16:43,1797439439211,71,Rough,risk_off,60,42756.74,1312.33,53.68,417.44,All four coins down 3-5%; BTC ETF outflows continue
+2026-12-16 17:48,1797443313862,71,Rough,risk_off,60,43041.51,1320.98,53.5,419.91,"BTC below $43K, ETF outflows continue, fear near record low"
+2026-12-16 18:48,1797446915423,71,Rough,risk_off,60,43171.36,1330.64,53.71,421.57,"All four coins down 3-5%; $780M ETF outflows, record-low fear"
+2026-12-16 19:53,1797450807437,69,Rough,risk_off,60,43776.15,1349.93,53.74,426.27,All four coins down 3-4% together; BTC ETF outflows continue
+2026-12-16 20:53,1797454419668,65,Rough,risk_off,60,43868,1355.11,54.01,427.39,"All four coins down 3-4%, BTC ETF outflows, record-low fear"
+2026-12-16 21:53,1797458022317,61,Rough,risk_off,60,44030.67,1352.43,54.17,428,"All four coins down together; BTC under $43K, ETF outflows continue"
+2026-12-16 22:53,1797461635572,61,Rough,risk_off,60,43823.42,1352.42,54.28,428.37,"All four coins down together; BTC ETF outflows, record fear"
+2026-12-16 23:53,1797465239765,43,Watch,news,60,43961.92,1356.8,54.24,429.91,"Small dip in all four coins; BTC ETF outflows, rate worries"
+2026-12-17 00:54,1797468842005,41,Watch,risk_off,60,44373.87,1369.45,54.42,431.47,BTC fell below $43K on $780M ETF outflows; rate worries
+2026-12-17 01:54,1797472444849,45,Watch,news,60,45039.92,1392.58,55.13,435.06,BTC ETF outflows and rate-hike worries; prices roughly flat
+2026-12-17 02:54,1797476045941,38,Watch,news,60,44727.07,1390.45,55.19,433.56,"Mild dip in all four coins; BTC ETF outflows, rate worries"
+2026-12-17 03:54,1797479651420,38,Watch,news,60,45149.61,1398.24,55.51,434.77,"BTC ETF outflows, rate-hike worries; coins roughly flat today"
+2026-12-17 04:54,1797483250517,38,Watch,news,60,45088.58,1398.87,55.6,434.33,BTC ETF outflows and rate-hike worries; 24h moves small
