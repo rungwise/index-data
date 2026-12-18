@@ -413,3 +413,27 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-17 02:54,1797476045941,38,Watch,news,60,44727.07,1390.45,55.19,433.56,"Mild dip in all four coins; BTC ETF outflows, rate worries"
 2026-12-17 03:54,1797479651420,38,Watch,news,60,45149.61,1398.24,55.51,434.77,"BTC ETF outflows, rate-hike worries; coins roughly flat today"
 2026-12-17 04:54,1797483250517,38,Watch,news,60,45088.58,1398.87,55.6,434.33,BTC ETF outflows and rate-hike worries; 24h moves small
+2026-12-17 05:54,1797486853326,35,Watch,news,60,45065.29,1403.13,55.62,434.2,BTC ETF outflows and a BNB fork spec; prices flat
+2026-12-17 06:59,1797490750566,16,Calm,calm,60,45119.72,1406.5,55.95,434.5,"Quiet Asia session; mild ETF outflows, coins up about 1%"
+2026-12-17 07:59,1797494352346,12,Calm,calm,60,45239.48,1408.41,56.14,435,"Coins up under 1.5%; BTC ETF outflows modest, no big event"
+2026-12-17 08:59,1797497975022,39,Watch,news,60,44840.63,1401.15,56.16,432.3,"ECB rate decision ahead; BTC ETF outflows, fear still extreme"
+2026-12-17 09:59,1797501570299,46,Watch,news,60,44968.12,1407.72,56.35,432.3,"ECB rate decision ahead; BTC ETFs saw outflows, fear persists"
+2026-12-17 10:59,1797505183597,43,Watch,news,60,45428.95,1424.01,56.83,434.8,Rebound of 2-4% ahead of ECB decision; ETF outflows
+2026-12-17 12:00,1797508851742,43,Watch,news,60,45758.15,1434.36,57.05,436.6,"All four coins bounced 2-4%, but ETF outflows continue"
+2026-12-17 13:03,1797512630982,46,Watch,news,60,45589.95,1442.46,57.07,436.4,"Coins bounced 2-5%, ECB decision, BTC ETF outflows continue"
+2026-12-17 14:03,1797516237761,51,Rough,news,60,45417.13,1444.28,56.9,436.9,Broad rebound after Wednesday's low; ECB decision and ETF outflows
+2026-12-17 15:04,1797519845722,56,Rough,news,60,46106.52,1487.85,57.72,442.9,Broad rebound after Wednesday's low; ECB decision and ETF outflows
+2026-12-17 16:04,1797523475884,59,Rough,news,60,45531.95,1466.7,57.13,440.5,All four coins bouncing 5-11% on chip rally; ETF outflows persist
+2026-12-17 17:04,1797527082025,69,Rough,news,60,45982.56,1487.85,57.83,443.1,"Sharp rebound after Wednesday's low; ECB hike, ETF outflows"
+2026-12-17 18:04,1797530674638,56,Rough,news,60,46294.74,1492.97,58.44,445.4,"Broad rebound after Wednesday's dip, with ECB rate hike"
+2026-12-17 19:07,1797534456708,59,Rough,news,60,46207.81,1487.77,57.92,445.3,"Broad rebound after Wednesday's low; ECB hike, ETF outflows"
+2026-12-17 20:07,1797538071414,59,Rough,news,60,45826.28,1489.04,57.77,444.9,"All four coins rebounding after Wednesday's low; ECB hike, ETF outflows"
+2026-12-17 21:08,1797541720318,46,Watch,news,59,46109.98,1491.38,58.03,447.1,Broad rebound after Wednesday's low; ECB hike and jobless data
+2026-12-17 22:08,1797545327756,56,Rough,news,59,45812.66,1488.53,57.78,445,"Broad rebound, ETH up 10%, ECB hike, post-quantum news"
+2026-12-17 23:09,1797548941633,51,Rough,news,60,45527.14,1466.67,57.13,441.4,"Broad rebound with ECB hike; ETH up 8%, BTC up 3.4%"
+2026-12-18 00:09,1797552572639,41,Watch,news,60,45155.1,1448.58,56.54,438.2,Broad rebound after Wednesday's low; ECB hike and ETF outflows
+2026-12-18 01:09,1797556174677,41,Watch,news,59,45295.56,1452.2,56.48,439,"Rebound after crash; ECB hike, ETF outflows, quantum roadmaps"
+2026-12-18 02:09,1797559782936,14,Calm,calm,59,45004.98,1443.79,55.91,436.7,"Rebound after Wednesday's dip, no fresh scheduled events"
+2026-12-18 03:09,1797563393585,12,Calm,calm,60,44494.45,1419.75,55.34,432.2,"Asia session, small moves, ETF flows near zero, no fresh events"
+2026-12-18 04:14,1797567289854,39,Watch,news,59,44818.65,1431.08,55.7,434.1,BOJ hike is the one macro event; coins steady
+2026-12-18 05:15,1797570901971,43,Watch,news,60,44609.08,1426.07,55.51,432,BOJ hike and BTC ETF outflows; prices mixed
