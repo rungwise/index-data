@@ -437,3 +437,26 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-18 03:09,1797563393585,12,Calm,calm,60,44494.45,1419.75,55.34,432.2,"Asia session, small moves, ETF flows near zero, no fresh events"
 2026-12-18 04:14,1797567289854,39,Watch,news,59,44818.65,1431.08,55.7,434.1,BOJ hike is the one macro event; coins steady
 2026-12-18 05:15,1797570901971,43,Watch,news,60,44609.08,1426.07,55.51,432,BOJ hike and BTC ETF outflows; prices mixed
+2026-12-18 06:15,1797574512261,39,Watch,news,59,44930.61,1433.57,55.71,433.3,Bank of Japan hike fresh; BTC ETFs saw outflows
+2026-12-18 07:17,1797578240077,36,Watch,news,60,44857.05,1430.91,55.74,432.9,BOJ rate hike and small BTC ETF outflows; prices steady
+2026-12-18 08:17,1797581858665,43,Watch,news,60,44804.17,1431.33,55.53,432.6,"BoJ hike, bridge hacks, BTC ETF outflows; coins move little"
+2026-12-18 09:17,1797585458859,43,Watch,news,60,44598.01,1430.4,55.3,432.2,"BoJ hike and bridge incidents, but coins move little"
+2026-12-18 10:22,1797589344470,14,Calm,calm,60,44247.96,1425.53,54.96,430.1,"No big event; BTC and SOL slightly down, ETH up"
+2026-12-18 11:22,1797592944821,14,Calm,calm,60,44631.02,1442.6,55.44,434.1,"BTC and SOL down about 2.6-2.8%, no major event"
+2026-12-18 12:22,1797596548944,39,Watch,news,60,44533.19,1440.34,55.37,434.9,"BTC and SOL down about 3%, small ETF outflows, no big event"
+2026-12-18 13:22,1797600163012,39,Watch,news,60,44038.19,1430,54.92,431.1,"BTC and SOL slipping; BTC ETFs out, no single shock"
+2026-12-18 14:22,1797603770745,51,Rough,risk_off,60,44173.79,1432.14,55.01,430.8,"BTC down 2.4%, SOL 3.2%; Japan rate hike, record bearish positioning"
+2026-12-18 15:27,1797607678199,43,Watch,news,59,45230.06,1479,56.03,439.3,"BoJ rate hike, BTC dipped under $44k, bearish positioning"
+2026-12-18 16:28,1797611283849,41,Watch,news,59,45677.39,1498.9,56.71,442.1,"BoJ rate hike, BTC dipped under $44k, record bearish positioning"
+2026-12-18 17:28,1797614895282,53,Rough,news,60,45365.58,1488.11,56.86,440.2,"Bank of Japan hike, BTC dip, ETH fork date set"
+2026-12-18 18:28,1797618532589,39,Watch,news,60,45890.83,1504.72,57.68,444.5,Japan rate hike and quantum chatter; coins roughly flat
+2026-12-18 19:29,1797622153097,39,Watch,news,60,45750.43,1498.33,57.72,443.9,"BoJ rate hike, BTC dipped under $44K then reclaimed $45K"
+2026-12-18 20:29,1797625757182,36,Watch,news,60,45675.58,1499.71,57.53,443.6,"BoJ rate hike, BTC dipped under $44K then reclaimed $45K"
+2026-12-18 21:33,1797629634880,36,Watch,news,60,45624.89,1500.55,57.37,442.4,"Japan rate hike digested; high BTC leverage, quantum worries"
+2026-12-18 22:33,1797633236125,43,Watch,news,59,45621.5,1512.68,57.68,442.5,"BoJ hike, high BTC leverage, quantum chatter; coins roughly flat"
+2026-12-18 23:34,1797636847870,43,Watch,news,60,45759.61,1517.44,57.81,443,"Japan rate hike, BTC rebound above 45K, high leverage"
+2026-12-19 00:34,1797640450549,14,Calm,calm,60,45995.59,1531.49,58.98,446.4,"Weekend, modest gains across coins, no major fresh events"
+2026-12-19 01:34,1797644055759,14,Calm,calm,59,46734.3,1552.92,59.27,450.5,"Weekend, all four coins up together, no major crypto event"
+2026-12-19 02:34,1797647670399,46,Watch,news,60,46927.66,1566.06,59.47,452.3,"Weekend rebound: all four up 4-10%, Japan hiked rates"
+2026-12-19 03:34,1797651287785,46,Watch,news,60,46917.88,1557.51,59.52,451.1,All four coins up 4-9% on a weekend; no clear cause
+2026-12-19 04:34,1797654891926,46,Watch,news,59,47000.01,1558.03,59.92,452.8,"All four coins up 4-9% in a day, no clear catalyst"
