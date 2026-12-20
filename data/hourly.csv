@@ -460,3 +460,24 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-19 02:34,1797647670399,46,Watch,news,60,46927.66,1566.06,59.47,452.3,"Weekend rebound: all four up 4-10%, Japan hiked rates"
 2026-12-19 03:34,1797651287785,46,Watch,news,60,46917.88,1557.51,59.52,451.1,All four coins up 4-9% on a weekend; no clear cause
 2026-12-19 04:34,1797654891926,46,Watch,news,59,47000.01,1558.03,59.92,452.8,"All four coins up 4-9% in a day, no clear catalyst"
+2026-12-19 05:35,1797658505056,41,Watch,news,60,47017.62,1559.14,60.13,453.2,"Broad rebound: ETH +9.3%, SOL +8.4%, BTC +5.2%, BNB +4.7% in 24h"
+2026-12-19 06:35,1797662127881,17,Calm,calm,60,46956.59,1564.82,60.18,453.1,"Weekend, no fresh events; all four coins bounced 5-9% in 24h"
+2026-12-19 07:39,1797665980462,14,Calm,calm,60,47193.56,1570.97,60.17,455.6,"Weekend chatter, but all four coins rebounded 5-10% in 24h"
+2026-12-19 08:42,1797669774388,46,Watch,news,60,47127.58,1577.68,60.5,456.1,"Weekend, but all four coins jumped 5-10% in 24h"
+2026-12-19 09:42,1797673373363,46,Watch,news,60,47024.48,1568.01,60.23,455.9,All four coins bounced 5-10% on a weekend; weekly BTC ETF outflows
+2026-12-19 10:47,1797677273665,46,Watch,news,60,47027.35,1566.07,60.01,455.8,All four coins up 5-9% today; weekly BTC ETF outflows
+2026-12-19 11:51,1797681096945,46,Watch,news,60,47257.99,1566.14,60.44,455.7,All four coins up 5-9% on a weekend; ETF flows mixed
+2026-12-19 12:51,1797684697380,51,Rough,news,60,47219.99,1562.87,60.29,454.9,All four coins up 5-9% on a weekend; weekly BTC ETF outflows
+2026-12-19 13:51,1797688298755,51,Rough,news,60,47297.14,1563.31,60.28,455.2,All four coins up 6-10% in 24h; weekly BTC ETF outflows
+2026-12-19 14:51,1797691912142,36,Watch,news,60,47351.05,1562.48,60.41,456.5,All four up 4-8% today; weekly BTC ETF outflows
+2026-12-19 15:53,1797695632423,14,Calm,calm,60,47385.95,1565.66,60.39,456.5,Weekend; coins up 4-8% but no market-wide news event
+2026-12-19 16:54,1797699256602,12,Calm,calm,60,47218.03,1563.6,60.24,455.6,"Weekend, all four coins up 3-6%, no major news event"
+2026-12-19 17:54,1797702858889,12,Calm,calm,60,46818,1544.47,59.53,450.9,"Weekend, all four coins up 2-4%, no fresh events"
+2026-12-19 20:52,1797713544687,12,Calm,calm,60,47042.95,1550.15,59.94,453.2,"Weekend, all four coins up 2-5%, no fresh market events"
+2026-12-19 21:57,1797717423521,10,Calm,calm,59,47223.28,1562.06,60.39,454.9,"Weekend, all four coins up 2-3%, no fresh market events"
+2026-12-19 22:57,1797721022180,12,Calm,calm,59,47182.27,1562.15,60.2,454.8,"Weekend, no fresh events; all four coins up 2.6-4.1%"
+2026-12-19 23:57,1797724623782,12,Calm,calm,60,47103.63,1565.41,60.31,454.4,"Weekend, mostly chatter; all four coins up 2.5-4.5%"
+2026-12-20 01:02,1797728524792,10,Calm,calm,60,47028.36,1565.68,60.28,453.9,"Weekend, modest gains, no fresh market-moving events"
+2026-12-20 02:02,1797732125445,9,Calm,calm,60,46942.63,1561.46,59.99,452.7,"Weekend, coins flat, only chatter and minor incidents elsewhere"
+2026-12-20 03:02,1797735725134,11,Calm,calm,59,46606.92,1549.12,59.45,449.7,"Weekend, small moves, no fresh market-wide events"
+2026-12-20 04:02,1797739325557,11,Calm,calm,60,46467.51,1546.89,59.42,450,"Quiet Sunday, coins slightly down, only chatter and proposals"
