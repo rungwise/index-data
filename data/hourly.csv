@@ -505,3 +505,28 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-21 02:48,1797821285974,14,Calm,calm,59,45782.95,1504.72,58.86,445.4,"Asia session Monday; all four coins slightly down, no major event"
 2026-12-21 03:48,1797824924743,14,Calm,calm,60,45557.14,1503.4,59,444.7,"Small dip in all four; bridge hacks, weekly ETF outflows"
 2026-12-21 04:51,1797828718773,14,Calm,calm,60,45677.69,1509.36,59.22,445.9,"Mild dip in all four coins, no big market event"
+2026-12-21 05:56,1797832605200,11,Calm,calm,60,45759.4,1514.06,59.3,445.8,"Small dip in BTC, ETH, BNB; no real news"
+2026-12-21 06:56,1797836197788,9,Calm,calm,59,45876.66,1518.99,59.24,447,"Monday Asia session, mild dip across coins, no fresh events"
+2026-12-21 07:56,1797839798222,10,Calm,calm,60,45977.15,1523.98,59.18,447.4,"Small dip in all four coins, no big news event"
+2026-12-21 08:58,1797843484956,14,Calm,calm,60,45467.74,1497.81,58.12,442.1,All four coins down 2-3.5% together; no crypto-specific event
+2026-12-21 09:58,1797847119637,14,Calm,calm,60,45327.37,1496.67,58.07,443.4,All four coins down 2-3%; no crypto-specific event behind it
+2026-12-21 11:03,1797851019794,49,Watch,news,60,45097.62,1491.1,57.82,441,"All four coins down 2-4%; ETF outflows, inflation data and options expiry ahead"
+2026-12-21 12:03,1797854618622,43,Watch,news,60,45133.5,1496.7,57.9,441.5,"All four coins down 2-3.5%; ETF outflows, inflation data ahead"
+2026-12-21 13:03,1797858220696,46,Watch,news,60,45119.23,1489.77,57.73,439.6,All four coins down 2.5-4.4% on ETF outflows; data ahead
+2026-12-21 14:04,1797861852996,41,Watch,news,60,45302.39,1492.63,57.89,439.9,"All four coins down 2.6-4.3%; ETF outflows, inflation data ahead"
+2026-12-21 15:05,1797865522920,49,Watch,news,60,45031.14,1477.88,57.63,438.7,All four coins down 2-4% as weekend rally fades
+2026-12-21 16:06,1797869175307,51,Rough,news,59,45160.01,1479.06,57.68,440.4,"All four coins down 2-4%; BTC under $45k, ETF outflows"
+2026-12-21 17:06,1797872777273,46,Watch,risk_off,60,45147.65,1483.28,57.62,440.5,"All four coins down 2.5-4.3%; BTC under $45k, ETF outflows return"
+2026-12-21 18:06,1797876380691,59,Rough,risk_off,60,44884,1480.76,57.25,439,All four coins down 3-5% on rate fears and Iran tensions
+2026-12-21 19:11,1797880278858,59,Rough,risk_off,60,44831.33,1480.19,57.41,438.9,All four coins down 3-5%; BTC near $45K on rate-hike fears
+2026-12-21 20:12,1797883964505,59,Rough,risk_off,60,44809.08,1477.51,57.17,438.7,"All four coins down 3-6% on Iran tension, rate-hike worries"
+2026-12-21 21:12,1797887556627,51,Rough,risk_off,60,44934.74,1476.44,57.38,438.9,All four coins down 2.7-4.6%; BTC near $45K on rate fears
+2026-12-21 22:12,1797891167077,46,Watch,risk_off,60,44977.48,1478.52,57.72,440.1,All four down 2-4% on Iran tensions and rate-hike worries
+2026-12-21 23:16,1797894973691,46,Watch,risk_off,59,45088.33,1482.63,58.03,441.4,"All four coins down 2-3.5% on Iran tension, rate-hike fears"
+2026-12-22 00:16,1797898567550,48,Watch,risk_off,59,44995.98,1484.12,58.07,441.3,"All four coins down 2-3%; Iran tensions, rate hike worries"
+2026-12-22 01:16,1797902168686,45,Watch,risk_off,60,44965.23,1483.35,57.68,440.6,"All four coins down 1-2%; Iran tensions, rate hike worries"
+2026-12-22 02:21,1797906068799,16,Calm,calm,60,45113.07,1488.49,57.5,441.7,"All four coins down 1.6-2.8%, within typical moves; no big event"
+2026-12-22 03:26,1797909967282,11,Calm,calm,60,45641.35,1506.23,58.02,446,"Quiet Asia session, small moves, only routine ETF flows and chatter"
+2026-12-22 04:26,1797913567693,11,Calm,calm,59,45787.51,1504.17,58.07,446.1,"Quiet Asia session, small moves, only routine flows and chatter"
+2026-12-22 05:31,1797917465945,39,Watch,news,60,44899.5,1465.36,56.94,439.1,All four coins slightly down; BTC ETF outflows of $216.6M
+2026-12-22 06:31,1797921068182,43,Watch,news,60,44864.6,1459.94,56.87,438.8,"All four coins down 2-4%, BTC ETF outflows, no crypto event"
