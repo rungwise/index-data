@@ -552,3 +552,27 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-23 03:17,1797995827755,41,Watch,news,60,47259.99,1523.91,58.74,450.5,BTC up 3.4%; ETH fork date set; quantum chatter
 2026-12-23 04:17,1797999428118,12,Calm,calm,60,47057.04,1517.58,58.48,449,Quiet Asia session; BTC up 2.6% on quantum-notes chatter
 2026-12-23 05:17,1798003028755,39,Watch,news,60,47185.48,1523.31,58.51,450.3,"BTC up 3.5%, ETF outflows, Ethereum fork date set"
+2026-12-23 06:22,1798006928773,53,Rough,news,60,47244.22,1525.74,58.59,450.6,"All four coins up; BTC rebound after AI post-quantum notes, ETF outflows"
+2026-12-23 07:22,1798010529193,53,Rough,news,60,47479.06,1529.83,59.01,452.4,"All four coins up 3-6%; Anthropic BTC post-quantum notes, ETH fork set"
+2026-12-23 08:22,1798014174764,46,Watch,news,60,47261.6,1521.01,59.16,450.7,"All four up 2.5-5%; BTC rallied on post-quantum news, ETH fork set"
+2026-12-23 09:27,1798018026053,43,Watch,news,60,47236.86,1520.99,58.94,451.8,"All four coins up; ETH fork date set, BTC rallied on quantum note"
+2026-12-23 10:31,1798021900301,46,Watch,news,60,47280.07,1519.35,59.19,450.6,BTC up 4% on quantum review; ETF outflows small
+2026-12-23 11:35,1798025737399,41,Watch,news,60,47196.57,1517.68,59.06,450.7,"BTC rallied toward $49K on quantum review, then pared; ETF flows slightly negative"
+2026-12-23 12:38,1798029507620,43,Watch,news,60,47357.39,1524.31,59.36,452.5,"Quantum-upgrade headlines lifted BTC; all four up, ETFs slightly out"
+2026-12-23 13:41,1798033286749,39,Watch,news,60,46987.83,1509.52,58.65,449.5,"All four coins up; BTC spiked on quantum review, then pared"
+2026-12-23 14:41,1798036885746,43,Watch,news,60,46405.04,1489.8,58.31,446.6,BTC up 2% on quantum review; inflation data fresh
+2026-12-23 15:43,1798040610466,43,Watch,news,60,46339.71,1489.27,58.19,447,"BTC spiked to $49K on quantum news, then pared; ETF outflows"
+2026-12-23 16:44,1798044285427,43,Watch,news,60,46815.02,1504.68,58.71,449.5,"All four coins up; BTC jumped on quantum review, hot inflation"
+2026-12-23 17:48,1798048082806,63,Rough,news,60,47052.51,1515.05,59.07,451.5,"Hot PCE, rate hike odds, BTC swung from $49K to $46K"
+2026-12-23 18:48,1798051681306,59,Rough,news,60,46964.49,1512.67,59.62,453,"Hot PCE inflation, hike bets; coins up 2-4% after quantum rally"
+2026-12-23 19:48,1798055324116,49,Watch,news,60,47103.31,1515.27,59.34,453.7,"Hot PCE, rate hike bets and ETF outflows; coins still up"
+2026-12-23 20:52,1798059173250,53,Rough,news,60,47070.55,1519.57,59.25,453.8,"Hot PCE, 85% January hike odds, ETF outflows; coins flat"
+2026-12-23 21:54,1798062871321,53,Rough,risk_off,60,46961.77,1517.52,58.81,453.3,All four coins down 2-4% after hot PCE and ETF outflows
+2026-12-23 22:54,1798066473462,53,Rough,risk_off,60,46950.03,1515.56,58.75,452.9,"All four coins down 3-5% after hot inflation, rate hike bets"
+2026-12-23 23:59,1798070371923,53,Rough,news,60,47051.79,1525.91,59.2,453.9,All four coins down 1-2%; hot inflation lifts rate hike bets
+2026-12-24 00:59,1798073984551,38,Watch,news,60,47028.78,1525.56,58.95,452.9,"Hot inflation, rate-hike bets; coins slightly down together"
+2026-12-24 01:59,1798077572809,45,Watch,news,60,47093.67,1530.49,59.07,453.4,"Rate-hike bets and ETF outflows, but coins move little"
+2026-12-24 02:59,1798081172650,41,Watch,news,60,47163.59,1534.38,59.12,453.9,"Rate-hike odds and ETF outflows, but coins barely moved"
+2026-12-24 03:59,1798084773813,39,Watch,news,60,47172.94,1529.99,59.11,453.2,"Hot inflation, rate-hike bets and ETF outflows; coins only slightly up"
+2026-12-24 04:59,1798088378848,39,Watch,news,60,47212.62,1532.07,59.15,453.8,"Rate-hike odds and ETF outflows, but coins flat today"
+2026-12-24 06:04,1798092275971,36,Watch,news,60,47684.58,1543.14,59.56,457.5,Rate-hike odds and December ETF outflows; coins up about 1-2%
