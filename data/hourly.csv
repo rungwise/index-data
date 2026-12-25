@@ -576,3 +576,26 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-24 03:59,1798084773813,39,Watch,news,60,47172.94,1529.99,59.11,453.2,"Hot inflation, rate-hike bets and ETF outflows; coins only slightly up"
 2026-12-24 04:59,1798088378848,39,Watch,news,60,47212.62,1532.07,59.15,453.8,"Rate-hike odds and ETF outflows, but coins flat today"
 2026-12-24 06:04,1798092275971,36,Watch,news,60,47684.58,1543.14,59.56,457.5,Rate-hike odds and December ETF outflows; coins up about 1-2%
+2026-12-24 07:04,1798095878245,7,Calm,calm,60,47687.8,1542.07,59.61,457.1,"Quiet Europe session, small gains, no major events"
+2026-12-24 08:04,1798099478818,9,Calm,calm,60,47964.89,1557.92,59.97,460.5,"Quiet Europe session, coins up 1-2%, no fresh market events"
+2026-12-24 09:09,1798103341319,10,Calm,calm,60,48089.86,1567.83,60.15,462.6,"Thursday Europe session, all four coins mildly up, no major events"
+2026-12-24 10:10,1798107031301,9,Calm,calm,60,48233.33,1571.26,60.52,462.7,"Coins up 2-3%, trade truce extended, no crypto-specific shocks"
+2026-12-24 11:11,1798110678604,12,Calm,calm,60,48218.91,1563.11,60.49,461.4,All four coins up 2-3%; trade truce eased tariff fears.
+2026-12-24 12:12,1798114361691,9,Calm,calm,60,48304.92,1562.74,60.58,462.8,Quiet Christmas Eve; all four coins up about 2-2.6%
+2026-12-24 13:12,1798117962163,10,Calm,calm,60,48592.19,1569.49,60.58,463.9,All four coins up 2.5-3.1% on trade truce; no crypto event
+2026-12-24 14:14,1798121696091,12,Calm,calm,60,48577.87,1571.88,60.66,464.4,"All four coins up 3-4%, within normal daily range; holiday chatter"
+2026-12-24 15:16,1798125380022,46,Watch,news,60,49400.74,1583.33,61.67,468.3,"All four coins up 5-7% in 24h, rebound with trade truce"
+2026-12-24 16:16,1798128979409,20,Calm,calm,59,49779.95,1586.16,61.81,469.6,"All four coins up 4-6%; trade truce, no crypto shock"
+2026-12-24 17:16,1798132581567,43,Watch,news,60,49837.85,1582.58,61.42,468.6,All four coins up 4-6% on US-China trade truce; thin Christmas trading
+2026-12-24 18:21,1798136481072,12,Calm,calm,59,49033.45,1561.86,60.83,463.3,Christmas Eve chatter; all four coins up 2.7-4.5%
+2026-12-24 19:21,1798140083931,10,Calm,calm,59,48439.71,1537.67,60.01,458.9,Christmas Eve chatter; BTC up 3% on eased tensions
+2026-12-24 20:21,1798143685040,10,Calm,calm,60,48335.78,1535.58,59.87,457.5,"Christmas Eve chatter, coins up 1-2.5%, no major scheduled events"
+2026-12-24 21:21,1798147286031,9,Calm,calm,60,48443.16,1543.66,60.13,458.8,"Christmas Eve chatter; all four coins up 1-3%, no real events"
+2026-12-24 22:21,1798150886333,9,Calm,calm,60,49120.36,1562.67,61.03,463.2,Christmas Eve chatter; BTC up 3.9% on eased trade tensions
+2026-12-24 23:26,1798154786853,9,Calm,calm,60,49133.06,1559.29,61.07,462.8,"Christmas Eve lull; all four coins up 2-4%, no crypto event"
+2026-12-25 00:26,1798158385825,9,Calm,calm,60,49242.82,1559.68,61.2,463.3,"Christmas holiday chatter; coins up 2-4%, no market-wide event"
+2026-12-25 01:31,1798162283937,9,Calm,calm,60,49329.66,1562.48,61.23,463.3,"Christmas holiday, only chatter; all four coins up 2-5%"
+2026-12-25 02:31,1798165887625,10,Calm,calm,60,49563.9,1569.15,61.55,464.5,Christmas lull; all four coins up 2-5% on easing tensions
+2026-12-25 03:31,1798169486690,9,Calm,calm,60,49267.56,1561.85,61.28,464.3,"Christmas, Asia session, chatter only; all four coins up 2-5%"
+2026-12-25 04:31,1798173087898,12,Calm,calm,60,49382.25,1566.94,61.58,465.3,"Christmas chatter; all four coins up 2-4.5%, no real event"
+2026-12-25 05:36,1798176987029,9,Calm,calm,60,49773.13,1576.45,61.75,467.8,"Christmas Friday, Asia session, only holiday chatter and routine ETF flows"
