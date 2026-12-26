@@ -1,601 +1,624 @@
-time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,reason
-2026-11-28 09:55,1795859727817,22,Calm,calm,40,59569.86,1651.55,71.01,551.58,"Weekend, event chatter only; coins slightly down"
-2026-11-28 10:58,1795863503313,20,Calm,calm,40,59270.54,1646.8,70.75,549.31,"Weekend, event chatter only; coins down modestly"
-2026-11-28 12:00,1795867201008,22,Calm,calm,40,59235.7,1648.53,70.95,549.47,Weekend; feeds mostly conference chatter despite a mild dip.
-2026-11-28 13:00,1795870800365,19,Calm,calm,40,59204.37,1647.05,70.88,550.8,"Weekend, conference chatter only, mild market dip"
-2026-11-28 14:03,1795874588815,22,Calm,calm,40,59140.06,1642.29,70.33,550.08,"Weekend, mostly conference chatter, no fresh market-moving events."
-2026-11-28 15:07,1795878450329,23,Calm,calm,40,59337.95,1648.14,70.52,552.12,"Weekend, moves small, mostly event chatter and promos."
-2026-11-28 16:11,1795882281459,22,Calm,calm,40,59508.45,1650.16,70.64,552.15,"Weekend, mostly event chatter, small moves, one exchange notice."
-2026-11-28 17:16,1795886181320,22,Calm,calm,40,59612.85,1654.34,70.63,554.02,"Weekend, conference chatter, no market-wide shocks; small moves."
-2026-11-28 18:17,1795889862170,22,Calm,calm,40,59434.78,1645.86,70.42,552.03,"Weekend, conference chatter, small price moves, no major events"
-2026-11-28 21:22,1795900972224,22,Calm,calm,40,59299.44,1644.8,70.29,550.65,"Weekend, mostly event chatter; small dips across coins"
-2026-11-28 22:27,1795904873141,25,Calm,calm,40,59351.91,1645.34,70.49,551.72,"Weekend, small moves, mostly event chatter and promo posts"
-2026-11-29 01:32,1795915972707,22,Calm,calm,40,59219.85,1641.73,70.48,551.07,"Weekend, mild dips, mostly event chatter and promos"
-2026-11-29 02:42,1795920173213,23,Calm,calm,40,59275.83,1642.63,70.37,550.22,"Weekend, mostly event chatter, small moves across coins."
-2026-11-29 03:42,1795923773808,23,Calm,calm,40,59262.86,1642.28,70.35,550.71,"Weekend, mostly event chatter; small dips across coins."
-2026-11-29 04:47,1795927672724,23,Calm,calm,40,59316.32,1644.16,70.38,551.04,"Weekend, mostly conference chatter, small market drifts lower."
-2026-11-29 05:52,1795931572905,23,Calm,calm,40,59596.12,1652.78,70.92,552.89,"Weekend, small moves, mostly conference chatter and promos."
-2026-11-29 06:52,1795935172762,25,Calm,calm,40,59466.78,1649.92,70.8,551.82,"Weekend, small moves, mostly conference and promo chatter."
-2026-11-29 07:56,1795939018312,23,Calm,calm,40,59347.51,1647.79,70.7,551.17,"Weekend, small moves, mostly conference chatter"
-2026-11-29 09:01,1795942861030,23,Calm,calm,40,58743.07,1626.49,69.84,546.27,"Sunday, conference chatter only, mild small dip"
-2026-11-29 10:01,1795946473430,25,Calm,calm,40,58644.56,1621.12,69.62,543.97,"Weekend, conference chatter only, mild dip across coins"
-2026-11-29 11:01,1795950078867,25,Calm,calm,40,58772.36,1625,69.82,544.53,"Weekend, conference chatter only, markets slightly down"
-2026-11-29 12:06,1795953970691,25,Calm,calm,40,59056.59,1637.89,70.43,547.2,"Weekend, small moves, mostly conference chatter from Blockchain Week."
-2026-11-29 13:06,1795957576382,25,Calm,calm,40,58953.23,1634.65,70.62,547.53,"Quiet weekend, small dips, only conference chatter."
-2026-11-29 14:11,1795961471367,6,Calm,calm,40,59716.44,1655.96,71.75,553.18,"Weekend, small moves, only conference chatter and promos."
-2026-11-29 15:12,1795965140570,25,Calm,calm,40,59895.95,1657.54,71.94,552,"Weekend, conference chatter only, no fresh market events"
-2026-11-29 16:14,1795968895796,6,Calm,calm,40,59885.57,1656.61,71.94,551.2,"Weekend, small moves, only conference chatter from BNB feeds"
-2026-11-29 17:17,1795972625528,4,Calm,calm,40,60050.57,1660.07,72.04,554.08,"Weekend, only conference chatter and promos; coins barely moved"
-2026-11-29 18:18,1795976339034,5,Calm,calm,40,60450.32,1667.98,72.32,558.45,"Weekend, only conference chatter and promos; all four coins slightly up"
-2026-11-29 21:21,1795987296421,4,Calm,calm,40,59896.88,1653.82,71.34,553.91,"Weekend, only conference chatter and promos; all four coins slightly up"
-2026-11-30 00:11,1795997494598,5,Calm,calm,40,60116.66,1659.4,71.55,556.75,Only conference chatter and promos; no fresh events
-2026-11-30 02:21,1796005289249,6,Calm,calm,40,60020.05,1656.37,71.38,555.26,Only conference chatter and promos; all four coins up slightly
-2026-11-30 03:26,1796009187666,6,Calm,calm,40,60480.04,1673.04,72.02,559.26,Only conference chatter and promos; all four coins up about 1.5-2%
-2026-11-30 05:16,1796015787661,6,Calm,calm,40,60368.01,1680.98,71.97,557.03,Only conference chatter and promos; all four coins slightly up
-2026-11-30 06:21,1796019687362,6,Calm,calm,40,60090.22,1669.99,71.73,555.31,Only conference chatter and promos; coins up about 1%
-2026-11-30 07:22,1796023327704,6,Calm,calm,40,59898,1669.3,71.98,555.45,Only conference chatter and promos; all four coins slightly up
-2026-11-30 08:25,1796027112149,8,Calm,calm,40,59496.12,1659.79,71.48,553.15,Only conference chatter and promos; all four coins drifting slightly up
-2026-11-30 09:27,1796030878921,8,Calm,calm,40,59274.31,1652.74,71.42,551.42,Only conference chatter and promos; all four coins up slightly
-2026-11-30 10:31,1796034679635,9,Calm,calm,40,59623.24,1662.11,71.54,553.55,Only conference chatter and promos; all four coins up modestly
-2026-11-30 11:31,1796038279438,8,Calm,calm,40,59681.97,1663.1,71.49,552.99,Mild gains across all four coins; mostly conference chatter and promos
-2026-11-30 12:36,1796042179110,8,Calm,calm,40,59428.63,1656.39,71.25,551.73,Mostly conference chatter and promos; all four coins up about 1%
-2026-11-30 13:36,1796045778928,7,Calm,calm,40,59446.46,1653.55,71.09,551.5,Mostly conference wrap-up chatter; small dip across all four coins
-2026-11-30 14:36,1796049380857,9,Calm,calm,40,59433.69,1650.14,71.1,553.92,"Mostly promo chatter; small dip across BTC, ETH, SOL"
-2026-11-30 15:36,1796052980159,12,Calm,calm,40,58766.91,1632.99,70.65,550.28,Mostly promos; all four coins dipped a little together.
-2026-11-30 16:41,1796056880107,11,Calm,calm,40,58904.95,1634.34,70.83,551.26,Small dip across all four coins; only promos and chatter
-2026-11-30 17:44,1796060669830,12,Calm,calm,40,59027.14,1644.26,71.03,552.8,"Mild dip across all four coins, no real news"
-2026-11-30 18:44,1796064293432,11,Calm,calm,40,58423.43,1634.18,70.58,549.08,All four coins dipped together; no real news behind it
-2026-11-30 19:47,1796068070339,13,Calm,calm,40,58082.01,1622.84,70.26,545.92,All four coins dipped together; no real news behind it
-2026-11-30 20:48,1796071738483,11,Calm,calm,40,58354.65,1632.73,70.91,547.98,Mostly chatter and promos; small dip across all four coins
-2026-11-30 21:48,1796075339777,6,Calm,calm,40,58891.89,1644.01,71.22,550.56,Mostly conference chatter and promos; no market-wide events
-2026-11-30 22:53,1796079239005,8,Calm,calm,40,59209.64,1658.84,71.89,553.69,Mostly conference chatter and promos; no market-wide events
-2026-11-30 23:58,1796083138330,6,Calm,calm,40,59600,1664.55,72.56,554.65,Mostly promos and event chatter; no market-wide shock
-2026-12-01 00:58,1796086739141,8,Calm,calm,40,59517.74,1662.36,72.26,554.34,"Asia session, mostly promos; BTC and BNB slightly lower"
-2026-12-01 02:03,1796090638598,8,Calm,calm,40,59455,1660.78,72.29,553.69,"Mostly promo chatter; BTC slightly down, no market-wide event"
-2026-12-01 03:03,1796094238794,9,Calm,calm,40,60294.97,1690.87,73.81,562,"Asia session, mostly promos and event chatter, no market-wide shock"
-2026-12-01 04:04,1796097845056,8,Calm,calm,40,60532.64,1704.35,73.92,565.67,Mostly promos and chatter; all four coins slightly up
-2026-12-01 05:08,1796101738802,8,Calm,calm,40,60532.26,1699.03,73.46,563.46,Mostly promos and chatter; no market-wide event today
-2026-12-01 06:13,1796105638876,10,Calm,calm,40,60380.01,1697.83,73.25,561.78,Mostly promos and chatter; all four coins up slightly
-2026-12-01 07:18,1796109520650,8,Calm,calm,40,60544.15,1699.32,73.04,562.16,Mostly promos and chatter; all four coins up slightly
-2026-12-01 08:19,1796113193771,11,Calm,calm,40,60687.93,1700.76,73.13,562.74,Mostly promos and chatter; all four coins up about 2%
-2026-12-01 09:24,1796117094957,11,Calm,calm,40,60811.63,1700.59,73.26,564.21,Mostly promos and chatter; all four coins up about 2-3%
-2026-12-01 10:29,1796120970489,8,Calm,calm,40,61082.37,1706.19,73.31,564.72,Only promos and chatter; all four coins up about 2-2.6%
-2026-12-01 11:29,1796124570438,9,Calm,calm,40,61316.54,1711.8,73.74,565.4,Mostly promos and chatter; all four coins up about 2-3%
-2026-12-01 12:32,1796128375452,11,Calm,calm,40,61224.51,1711.25,73.79,564.21,Only promos and chatter; all four coins up about 2-4%
-2026-12-01 13:33,1796131991212,9,Calm,calm,40,60871.16,1707.7,73.45,562.18,No fresh events; all four coins up 2-3% together
-2026-12-01 14:35,1796135755061,35,Watch,news,40,60612.3,1698.65,73.16,560.39,withdrawal glitch; US jobs report due Friday
-2026-12-01 15:35,1796139356450,55,Rough,risk_off,40,60938.01,1698.31,73.25,562.08,withdrawal glitch and pauses while all four coins are up
-2026-12-01 16:39,1796143143854,45,Watch,news,40,60641.2,1684.75,73.24,561.77,"withdrawal glitch, resolved; jobs report Friday"
-2026-12-01 17:39,1796146786008,35,Watch,news,40,60705.75,1689.39,73.36,562.55,withdrawal glitch resolved; Friday jobs report ahead; markets up
-2026-12-01 18:40,1796150440847,45,Watch,news,40,60738,1689.44,73.67,563.3,withdrawal glitch resolved; US jobs report Friday; coins up
-2026-12-01 19:45,1796154337890,35,Watch,news,40,60742.52,1691.07,73.74,563.38,withdrawal glitch fixed; coins up 3-5% together
-2026-12-01 20:50,1796158237465,45,Watch,news,40,60625.19,1689.04,73.8,572.53,withdrawal glitch resolved; all four coins up 3-4%
-2026-12-01 21:50,1796161838172,35,Watch,news,40,60349.69,1678.26,73.14,568.8,withdrawal glitch resolved; all four coins up 2-3%
-2026-12-01 22:51,1796165509751,35,Watch,news,40,59739.47,1657.42,72.36,565.02,withdrawal glitch resolved; Friday jobs report ahead; otherwise quiet
-2026-12-01 23:51,1796169109540,35,Watch,news,40,59620.14,1662.88,72.53,565.2,withdrawal glitch resolved; otherwise routine chatter and NVIDIA event news
-2026-12-02 00:56,1796173010248,35,Watch,news,40,59827.95,1663.89,72.56,566.31,"withdrawal glitch resolved; jobs report Friday, otherwise quiet"
-2026-12-02 02:01,1796176908905,35,Watch,news,40,59798.46,1663.38,72.29,565.99,withdrawal glitch and jobs report ahead; markets mostly flat
-2026-12-02 03:01,1796180510512,13,Calm,calm,40,59803.83,1664.55,72.35,567.05,"No scheduled events; small dip in BTC, ETH, SOL"
-2026-12-02 04:06,1796184409556,13,Calm,calm,40,59945.88,1668.11,72.59,565.53,Small dip across all four coins; no market-moving event
-2026-12-02 05:06,1796188008823,13,Calm,calm,40,60126.01,1673.26,72.76,567.56,"Small dip in BTC, ETH, SOL; no fresh market events"
-2026-12-02 06:11,1796191909728,13,Calm,calm,40,59906.01,1670.1,72.4,568,"Small dip in BTC, ETH, SOL; withdrawal glitch already fixed"
-2026-12-02 07:16,1796195809325,13,Calm,calm,40,59834.19,1665.94,72.45,566.02,"Small dip in BTC, ETH, SOL; no real news event"
-2026-12-02 08:21,1796199691799,11,Calm,calm,40,60373.11,1687.48,73.24,570.6,"Quiet Europe session; mostly promos, no scheduled market events"
-2026-12-02 09:21,1796203292575,13,Calm,calm,40,59929.21,1676.61,72.7,566.35,"Mild dip in BTC, ETH, SOL; no major scheduled event"
-2026-12-02 10:25,1796207147866,13,Calm,calm,40,59677.44,1668,72.42,564.91,"Mild dip in BTC, ETH, SOL; no real market-wide news"
-2026-12-02 11:26,1796210805742,13,Calm,calm,40,59846.45,1675.07,72.36,564.32,"Broad dip in BTC, ETH, SOL; no major scheduled news"
-2026-12-02 12:26,1796214409047,11,Calm,calm,40,60075.06,1683.48,72.53,564.92,"Small dip in BTC, ETH, SOL; no real news event"
-2026-12-02 13:27,1796218051284,13,Calm,calm,40,59947.77,1681.94,72.45,564.04,"No market-wide events; BTC, ETH, SOL dipped together about 1.5%."
-2026-12-02 14:30,1796221808280,13,Calm,calm,40,59517.56,1667.04,72.11,562.84,"Small dip across BTC, ETH, SOL; no major scheduled events"
-2026-12-02 15:30,1796225446671,40,Watch,news,40,59542.56,1667.27,71.98,562.66,"hack recovery and withdrawal glitch; BTC, ETH, SOL slightly down"
-2026-12-02 16:30,1796229045826,12,Calm,calm,40,59572,1665.39,71.97,562.5,"Small dip in BTC, ETH, SOL; no fresh market events"
-2026-12-02 17:35,1796232947069,40,Watch,news,40,59569.01,1669.88,72.34,564.28,"hack recovery and BNB new L1 talk; BTC, ETH, SOL slightly down"
-2026-12-02 18:38,1796236692400,11,Calm,calm,40,59362.08,1663.8,71.87,563.08,"Mostly promos and chatter; BTC, ETH, SOL dipped together"
-2026-12-02 19:38,1796240338942,11,Calm,calm,40,59771.01,1677.83,72.68,565.41,"Mostly promos and chatter; BTC, ETH, SOL dipped together"
-2026-12-02 20:43,1796244197251,12,Calm,calm,40,59692.49,1676.69,72.67,565.7,Small dip across all four coins; no market-moving news
-2026-12-02 21:43,1796247798146,11,Calm,calm,40,59233.42,1659.85,71.76,562.14,Small dip across all four coins; only chatter and promos
-2026-12-02 22:43,1796251396909,8,Calm,calm,40,59223.35,1659.09,71.4,561.62,"Mostly promos and chatter; BNB, BTC, SOL slightly down"
-2026-12-02 23:43,1796254998146,11,Calm,calm,40,59026.11,1648.77,70.65,559.81,Small dip across all four coins; only chatter and promos
-2026-12-03 00:43,1796258597402,8,Calm,calm,40,59210.09,1657.23,70.92,560.87,Mostly promos and chatter; small dip across all four coins
-2026-12-03 01:48,1796262497514,6,Calm,calm,40,59491.77,1666.7,71.34,563,Mostly promos and chatter; small dip in three coins
-2026-12-03 02:53,1796266397382,9,Calm,calm,40,59360.61,1661.63,71.1,562.01,Mostly promo chatter; small dip across all four coins
-2026-12-03 03:53,1796269998644,9,Calm,calm,40,59389.42,1664.6,71.31,563.01,"Quiet Asia session; small dip in BTC, SOL, BNB; no major events"
-2026-12-03 04:58,1796273897983,11,Calm,calm,40,58705.02,1647.68,70.64,557.7,Small dip across all four coins; only chatter and node releases
-2026-12-03 06:03,1796277805581,55,Rough,risk_off,40,56946.01,1589.62,68.02,542.37,All four coins down 4.5-6% in a day
-2026-12-03 07:05,1796281531592,62,Rough,risk_off,40,56566.65,1589.08,67.1,540.54,"All four coins down 4-7% in 24 hours, no news cause"
-2026-12-03 08:08,1796285327406,72,Rough,risk_off,40,56210.84,1580.62,66.93,536.75,All four coins down 6-9% in 24 hours
-2026-12-03 09:13,1796289182272,78,Rough,risk_off,60,55816.72,1567.04,66.87,532.61,All four coins down 6-8% with heavy long liquidations
-2026-12-03 10:16,1796292961298,85,Rough,risk_off,60,53605.63,1532,65.51,518.66,"All four coins down 8-10% in 24 hours, liquidations, quantum fears"
-2026-12-03 11:20,1796296858220,85,Rough,risk_off,60,53085.1,1529.27,64.59,514.13,All four coins down 8-11% on quantum encryption fears
-2026-12-03 12:22,1796300526605,92,Rough,risk_off,60,51938.85,1512.77,63.34,507.07,All four coins down 10-14% on quantum fears
-2026-12-03 13:24,1796304275459,92,Rough,risk_off,60,51925.06,1526.05,63.78,506.92,Broad crypto sell-off on quantum fears; all four coins down 9-13%
-2026-12-03 14:26,1796307999244,92,Rough,risk_off,60,52826.67,1565.85,65.91,514.53,"Broad sell-off: all four coins down, bitcoin's largest liquidations in five years"
-2026-12-03 15:30,1796311856653,92,Rough,risk_off,60,53913.6,1600.33,67.21,522,"Broad crypto sell-off on quantum fears, record liquidations"
-2026-12-03 16:32,1796315529777,88,Rough,risk_off,60,54462.12,1621.08,68.99,526.47,"Broad sell-off on quantum fears, record liquidations, BTC at 28-month low"
-2026-12-03 17:35,1796319343709,88,Rough,risk_off,60,53376.52,1606.9,68.12,517.94,Broad sell-off on quantum fears; BTC at 28-month low
-2026-12-03 18:35,1796322953478,88,Rough,risk_off,60,51907,1578.87,66.86,507.89,Broad sell-off on AI and quantum security fears
-2026-12-03 19:36,1796326612416,88,Rough,risk_off,60,51456.01,1570.49,66.4,505.25,Broad sell-off on quantum and AI security fears
-2026-12-03 20:37,1796330276224,92,Rough,risk_off,60,52306,1605.34,67.57,512.42,"Broad sell-off on quantum security fears, record liquidations"
-2026-12-03 21:40,1796334004141,89,Rough,risk_off,60,53572.08,1635.77,69.15,520.83,"Sharp crypto sell-off on quantum fears, record liquidations"
-2026-12-03 22:44,1796337895764,89,Rough,risk_off,60,53968.7,1643.1,70.3,526.24,"BTC two-year low, record liquidations, quantum scare hits crypto stocks"
-2026-12-03 23:49,1796341793123,86,Rough,risk_off,60,53172.32,1619.84,69.15,521.19,Broad crypto sell-off on quantum fears; BTC at multi-year low
-2026-12-04 00:54,1796345694474,76,Rough,risk_off,60,52996.98,1614.27,69.38,521.31,"Quantum-fear sell-off: BTC down 10.6%, crypto stocks sinking"
-2026-12-04 01:54,1796349291558,86,Rough,risk_off,60,52704.57,1606.04,68.93,520.51,"Broad sell-off, BTC down 11%, quantum fears hit crypto stocks"
-2026-12-04 02:59,1796353193039,88,Rough,risk_off,60,52037.44,1591.06,68.21,513.86,Broad crypto sell-off on quantum fears; BTC down 12%
-2026-12-04 03:59,1796356792391,91,Rough,risk_off,60,52045.72,1589.51,68.1,512.56,Broad sell-off on quantum fears; BTC down 12%
-2026-12-04 05:05,1796360701285,84,Rough,risk_off,60,51669.66,1573.86,67.43,506.64,Broad sell-off on quantum fears and big ETF outflows
-2026-12-04 06:04,1796364293602,78,Rough,risk_off,60,51819.98,1556.41,67.12,508.49,"BTC down over 9%; quantum fears hit crypto stocks, ETF outflows"
-2026-12-04 07:09,1796368140747,78,Rough,risk_off,60,51291.95,1552.18,67.72,506.9,BTC down 9.6% on quantum fears and ETF outflows
-2026-12-04 08:14,1796372047789,78,Rough,risk_off,60,50597.13,1545.58,66.77,502.28,"BTC and BNB sharply down, big ETF outflows"
-2026-12-04 09:19,1796375941947,78,Rough,risk_off,60,51043.06,1548.31,67.02,497.49,"BTC down 8.5%, record realized losses, heavy ETF outflows"
-2026-12-04 10:19,1796379597915,71,Rough,risk_off,60,50641.61,1553.84,67.02,496.2,"BTC record losses, big ETF outflows, BTC and BNB down"
-2026-12-04 11:21,1796383314344,74,Rough,risk_off,60,51314.2,1569.5,67.17,499.77,"BTC hit $50K, record realized losses, ETF outflows"
-2026-12-04 12:22,1796386931476,78,Rough,risk_off,60,51971.54,1584.88,66.81,505.67,"BTC hit $50K, record realized losses, ETF outflows"
-2026-12-04 13:22,1796390531022,78,Rough,risk_off,60,51888.47,1576.38,65.73,506.65,"BTC hit $50K, record realized losses, ETF outflows"
-2026-12-04 14:27,1796394432600,74,Rough,risk_off,60,51820.74,1588.3,65.75,508.21,"BTC hit $50K; record realized losses, ETF outflows, quantum scare"
-2026-12-04 15:27,1796398034125,84,Rough,risk_off,60,50966.92,1556.61,64.38,498.76,"Broad sell-off: BTC tested $50K, record realized losses, ETF outflows"
-2026-12-04 16:27,1796401633433,91,Rough,risk_off,60,51054.08,1561.43,64.43,499.34,"Broad sell-off: all four coins down, record BTC capitulation"
-2026-12-04 17:32,1796405542216,84,Rough,risk_off,60,50551.24,1553.43,64.43,493.1,All four coins down 3-5%; record BTC capitulation
-2026-12-04 18:37,1796409435600,84,Rough,risk_off,60,49702.79,1550.72,63.16,486.58,BTC fell below $50K on quantum fears; all four coins down
-2026-12-04 19:42,1796413332627,84,Rough,risk_off,60,49198.77,1549.83,62.66,484.5,All four coins down; BTC under $50K on quantum fears
-2026-12-04 20:42,1796416934624,94,Rough,risk_off,60,48323.43,1529.24,61.52,475.7,All four coins down 5-9% on quantum fears and outflows
-2026-12-04 21:47,1796420834806,96,Rough,risk_off,60,48099.9,1508.17,61.11,473.45,"All four coins down 8-13% on quantum fears, BTC under $50k"
-2026-12-04 22:47,1796424434285,96,Rough,risk_off,60,46010,1405,57.02,442.91,"All four coins down 13-17% in 24h; quantum fears, record outflows"
-2026-12-04 23:47,1796428033400,95,Rough,risk_off,60,45606.99,1427.89,58.03,432.37,Broad sell-off: all four coins down 11-17% in 24h
-2026-12-05 00:52,1796431933325,99,Rough,risk_off,60,44571,1406.19,56.72,429.91,Broad crash: all four coins down 13-18% in 24 hours
-2026-12-05 01:57,1796435832636,100,Rough,risk_off,60,43201.78,1361.4,54.93,420.6,Broad crash: all four coins down 15-20% in a day
-2026-12-05 02:57,1796439432420,99,Rough,risk_off,60,43871.08,1379.88,55.91,426.9,"Broad crypto crash, flash drop, heavy liquidations across all four coins"
-2026-12-05 04:02,1796443333446,99,Rough,risk_off,60,44074.81,1388.76,56.16,429.16,"Record-scale selloff, all four coins down 12-17% in a day"
-2026-12-05 05:02,1796446931838,99,Rough,risk_off,60,44878.49,1410.4,57.45,439.48,"Broad crypto crash, record volatility, liquidations across all four coins"
-2026-12-05 06:07,1796450830853,96,Rough,risk_off,60,44600,1405.71,57.42,439.26,"Broad crypto crash, record volatility, heavy liquidations, ETF outflows"
-2026-12-05 07:07,1796454432219,96,Rough,risk_off,60,44944.07,1404.29,57.61,441.11,"Record selloff, flash crash and liquidations across all four coins"
-2026-12-05 08:12,1796458331210,96,Rough,risk_off,60,44881.5,1406.42,57.5,443.84,"Broad crypto sell-off, record volatility, large liquidations, all four coins down"
-2026-12-05 09:12,1796461939930,92,Rough,risk_off,60,45097.55,1407.61,57.23,445.05,"Broad sell-off: flash crash, huge liquidations, all four coins down"
-2026-12-05 10:17,1796465832430,96,Rough,risk_off,60,44694.11,1409.21,57.16,443.11,"Broad sell-off: all four coins down 9-14%, heavy liquidations"
-2026-12-05 11:18,1796469539765,92,Rough,risk_off,60,43942.79,1400.89,56.67,435.35,"Broad sell-off, record liquidations, all four coins down 10-15%"
-2026-12-05 12:23,1796473430762,94,Rough,risk_off,60,42327.35,1336.27,55.51,424.94,"Broad sell-off, huge liquidations, all four coins down 16-19%"
-2026-12-05 13:24,1796477041511,94,Rough,risk_off,60,41615.31,1276.5,53.95,412.43,All four coins down about 18-20% in 24 hours
-2026-12-05 14:28,1796480932675,96,Rough,risk_off,60,43571.62,1336.26,56.34,428.03,All four coins down about 15% in 24 hours
-2026-12-05 15:33,1796484838474,96,Rough,risk_off,60,42636.98,1306.07,55.02,417.38,All four coins down about 15% in a day
-2026-12-05 16:33,1796488431443,99,Rough,risk_off,60,42227.51,1276.2,54.12,411.64,"All four coins down about 16% in 24 hours, record fear"
-2026-12-05 17:38,1796492332351,96,Rough,risk_off,60,44397.42,1361.21,56.84,431.19,All four coins down about 12% in 24 hours; heavy sell-off
-2026-12-05 18:38,1796495932292,96,Rough,risk_off,60,43425.38,1324.68,56.17,425.1,"Broad sell-off, all four coins down 11-15% in 24 hours"
-2026-12-05 19:44,1796499842225,94,Rough,risk_off,60,42999.98,1308.6,55.77,421.16,All four coins down 11-16% in a day after flash crash
-2026-12-05 20:43,1796503432280,94,Rough,risk_off,60,43194.41,1317,56.26,424.09,Broad sell-off: all four coins down 8-14% in 24h
-2026-12-05 21:43,1796507033694,92,Rough,risk_off,60,43780.05,1341.24,57.37,429.72,Broad sell-off: all four coins down 7-11% in 24h
-2026-12-05 22:48,1796510933347,82,Rough,risk_off,60,43266.37,1328.33,56.52,425.13,"Broad sell-off: BTC flash crash, record realized losses, ETF outflows"
-2026-12-05 23:53,1796514833801,89,Rough,risk_off,60,43014.4,1328.07,56.49,424.39,"Broad crypto crash, record realized losses, ETF outflows, quantum worries"
-2026-12-06 00:58,1796518733224,89,Rough,risk_off,60,43113.08,1333.33,57.36,427.27,"Broad crypto sell-off, record BTC losses, ETH down 4.5%"
-2026-12-06 01:58,1796522333405,86,Rough,risk_off,60,43528.1,1351.52,58.78,435.06,"Record BTC losses, flash crash, heavy ETF outflows, quantum fears"
-2026-12-06 03:04,1796526243015,76,Rough,risk_off,60,43690.47,1373.24,58.98,435.52,Record bitcoin losses and flash crash dominate the news
-2026-12-06 04:08,1796530134356,82,Rough,risk_off,60,44244.44,1394.59,59.09,440,"Record bitcoin losses, broad crash, quantum worries, ETF outflows"
-2026-12-06 05:14,1796534041047,64,Rough,risk_off,60,43895.85,1384.61,58.68,437.72,Record bitcoin losses and forced selling across crypto
-2026-12-06 06:14,1796537640337,59,Rough,risk_off,60,43994.22,1390.53,58.86,438.12,"Record bitcoin losses; BTC, ETH, BNB dipping together on weekend"
-2026-12-06 07:18,1796541532862,76,Rough,risk_off,60,43691.91,1391.68,58.68,435.99,"Broad crypto sell-off, record BTC realized losses, panic in options"
-2026-12-06 08:21,1796545303457,82,Rough,risk_off,60,43892.54,1397.41,59.02,438.14,"Broad crypto sell-off, record BTC realized losses, quantum-security worries"
-2026-12-06 09:26,1796549204081,76,Rough,risk_off,60,44067.3,1397.88,58.97,439.29,"Broad crypto sell-off, record BTC losses, fear spreading"
-2026-12-06 10:31,1796553064215,59,Rough,risk_off,60,44815.09,1412.14,59.88,443.36,Crash aftermath and quantum-crypto worries; prices bouncing today
-2026-12-06 11:30,1796556655756,54,Rough,risk_off,60,45106.26,1408.53,60.2,443.7,Bouncing after crash; capitulation and ETF outflows linger
-2026-12-06 12:35,1796560525474,58,Rough,risk_off,60,46328.94,1434.29,61.19,455,Bouncing 8-11% after crash; capitulation data and ETF outflows linger.
-2026-12-06 13:40,1796564412848,58,Rough,risk_off,60,45951.77,1415.8,60.44,449.99,Sharp bounce after crash; outflows and losses linger
-2026-12-06 14:44,1796568242703,65,Rough,risk_off,60,46323.48,1435.39,61.04,455.28,Bouncing 7-9% after crash; losses and ETF outflows linger
-2026-12-06 15:43,1796571835821,65,Rough,risk_off,60,46753.19,1440.19,61.81,458.12,Sharp rebound of 10-12% after record capitulation; aftermath still fragile
-2026-12-06 16:45,1796575547750,66,Rough,risk_off,60,46732.05,1454.88,62.67,461.17,"Sharp rebound after record capitulation; still fragile, ETF outflows"
-2026-12-06 17:45,1796579148267,66,Rough,risk_off,60,46401.43,1441.55,61.82,458.42,"Rebound day after record crash; all four up, still fragile"
-2026-12-06 18:46,1796582766844,66,Rough,risk_off,60,46079.74,1443.34,61.47,457.82,Rebound after record capitulation; ETF outflows and quantum fears linger
-2026-12-06 19:47,1796586456748,66,Rough,risk_off,60,46388.21,1444.3,61.69,459.52,Bouncing 8-10% after crash; losses and security fears linger
-2026-12-06 20:51,1796590286567,61,Rough,risk_off,60,46692.64,1451.89,62.09,463.26,Bouncing after record crash; all four up 8-10% in 24h
-2026-12-06 21:53,1796594006995,66,Rough,risk_off,60,46598.31,1442.79,61.9,462.01,Bouncing after crash; losses and quantum fears linger
-2026-12-06 22:58,1796597894918,59,Rough,risk_off,60,45796.62,1427.17,60.59,455.37,Steadying bounce after crash; all four up 6-7% together
-2026-12-07 00:03,1796601797175,66,Rough,risk_off,60,46404.63,1429.22,61.1,458.24,"Bouncing about 7% after a crash; ETF outflows, quantum fears linger"
-2026-12-07 01:03,1796605396535,76,Rough,risk_off,60,45965.68,1422.67,60.47,455.98,All four coins bouncing ~6% after a crash; BTC down 22.6% on the week
-2026-12-07 02:08,1796609296135,66,Rough,risk_off,60,46724.48,1448.2,61.21,460.87,"Rebounding after crash; BTC 9th weekly loss, ETF outflows continue"
-2026-12-07 03:08,1796612898978,63,Rough,risk_off,60,47123.55,1468.98,61.85,461.72,"Rebound of 4-7% after crash; still fragile, outflows and security worries"
-2026-12-07 04:13,1796616804460,71,Rough,risk_off,60,47131.95,1466.89,61.25,458.45,Bouncing after crash; outflows and security fears linger
-2026-12-07 05:18,1796620694543,67,Rough,risk_off,60,47721.33,1490.53,62.03,464.62,"Bounce after crash; BTC up 8.8%, quantum fears and ETF outflows linger"
-2026-12-07 06:18,1796624294448,67,Rough,risk_off,60,48194.15,1493.08,62,464.06,Steadying bounce after crash; quantum fears and ETF outflows linger
-2026-12-07 07:18,1796627894792,67,Rough,risk_off,60,48038.6,1489.76,61.96,463.81,"Sharp bounce after crash; BTC still deep in losses, quantum fears"
-2026-12-07 08:22,1796631755573,63,Rough,risk_off,60,48165.61,1497.84,62.23,464.44,"Rebound after crash; all four up, BTC 9.7%, pain lingers"
-2026-12-07 09:22,1796635355654,77,Rough,risk_off,59,48518.32,1512.36,62.74,467.33,Rebound after crash; quantum fears and ETF outflows linger
-2026-12-07 10:22,1796638957089,67,Rough,risk_off,60,48065.32,1498.63,62.75,463.5,Rebound after crash; quantum fears and ETF outflows linger
-2026-12-07 11:22,1796642555966,60,Rough,risk_off,60,47630.34,1479.39,61.96,456.32,"All four up after crash; BTC +5.7%, quantum fears linger"
-2026-12-07 12:27,1796646466861,60,Rough,risk_off,60,47211.4,1468.15,61.74,453.88,"Bouncing after crash; quantum fears, ETF outflows linger"
-2026-12-07 13:32,1796650356840,60,Rough,risk_off,60,46727.94,1459.99,61.25,449.57,"Aftermath of quantum-scare crash: rebounding, ETF outflows and losses linger"
-2026-12-07 14:37,1796654265128,61,Rough,news,60,46383.58,1447.38,60.29,447.07,Bouncing after crash; quantum fears and ETF outflows linger
-2026-12-07 15:43,1796658183526,60,Rough,risk_off,60,47686.3,1475.04,61.86,455.38,"Bouncing after quantum-scare crash; ETF outflows, Nvidia slump"
-2026-12-07 16:45,1796661910297,60,Rough,risk_off,60,47511.87,1453.73,60.31,450.34,Bounce after quantum-scare crash; holders still sending coins
-2026-12-07 17:47,1796665628353,63,Rough,risk_off,60,47484.75,1456.74,60.31,451.2,"Aftermath of crash: bounce steadying, quantum fears and ETF outflows linger"
-2026-12-07 18:51,1796669493846,60,Rough,news,60,47716.81,1462.92,60.02,452.38,"BTC bouncing after crash; quantum worries, CPI week ahead"
-2026-12-07 19:56,1796673376191,60,Rough,news,60,47725.05,1455.89,59.7,451.62,Quantum-security headlines and post-crash aftermath; US CPI/PPI due this week
-2026-12-07 21:00,1796677209987,67,Rough,risk_off,60,47648.43,1456.66,59.53,451.8,"Post-crash aftermath: quantum fears, BTC bounced from lows, SOL down"
-2026-12-07 22:05,1796681108263,63,Rough,news,60,47794.18,1451.99,59.34,451.49,"Fed decision ahead, record ETF outflows, quantum-security news dominates"
-2026-12-07 23:10,1796685008121,67,Rough,risk_off,60,47752.03,1456.5,59.46,452.21,"Aftermath of record BTC liquidation; ETF outflows, quantum worries, Fed ahead"
-2026-12-08 00:10,1796688621737,61,Rough,news,60,47548.18,1445.89,59.19,451.28,"Quantum scare aftermath, Fed decision and CPI ahead"
-2026-12-08 01:15,1796692520315,65,Rough,news,60,47002.39,1436.64,59.06,446.18,Post-crash bounce; Fed decision and CPI still ahead
-2026-12-08 02:20,1796696421742,61,Rough,news,60,47125.62,1435.76,59.34,447.8,"Quantum scare aftermath, ETF outflows, Fed decision and CPI ahead"
-2026-12-08 03:25,1796700308939,61,Rough,risk_off,60,46868.57,1433.71,59.32,447.34,"Aftermath of quantum selloff; ETF outflows, Fed decision ahead, coins mostly lower"
-2026-12-08 04:25,1796703921877,53,Rough,risk_off,60,47114.64,1441.41,59.5,449.47,"Aftermath of crash: coins slipping, Fed decision looming."
-2026-12-08 05:30,1796707809319,16,Calm,calm,60,47283.83,1445.99,59.68,450.4,Coins down 1-3.5% together; no major scheduled events
-2026-12-08 06:34,1796711693418,16,Calm,calm,60,47658.65,1455.63,60.02,453.01,"Mild dip across all four coins, no major news event"
-2026-12-08 07:37,1796715450066,16,Calm,calm,60,47537.62,1438.9,59.43,449.9,All four coins down 1-4% together; no major news event.
-2026-12-08 08:38,1796719102466,48,Watch,risk_off,60,47483.53,1438.26,59.35,449.51,"All four coins down together; SOL down most, no fresh shock"
-2026-12-08 09:40,1796722850660,16,Calm,calm,60,47827.05,1451.7,60.18,449.71,Alts dipped 3-4% together; no major news event behind it.
-2026-12-08 10:40,1796726451255,14,Calm,calm,60,47527.1,1445,59.86,449,"Mild dip in ETH, SOL, BNB; no major fresh events"
-2026-12-08 11:41,1796730065905,14,Calm,calm,60,47883.58,1461.98,60.43,449.98,"Mostly chatter and ETF flow notes; SOL down 3.1%, others mild"
-2026-12-08 12:45,1796733937131,14,Calm,calm,60,47740.9,1453.12,60.07,448.29,"No big events; BTC ETFs took in money, SOL slightly down."
-2026-12-08 13:46,1796737571265,41,Watch,news,60,47687.89,1446.95,60,446.18,BTC ETF paper losses and BN254 warning; prices mixed
-2026-12-08 14:51,1796741472303,41,Watch,news,60,46902.09,1422.91,59.3,442.26,"Quantum worries and bitcoin ETF losses; coins mixed, no shock"
-2026-12-08 15:56,1796745370124,58,Rough,risk_off,60,46623.97,1417.61,59.07,438.96,All four coins down 2-4% together; quantum fears and SEC news
-2026-12-08 16:58,1796749112770,65,Rough,risk_off,60,46296.49,1410.1,58.88,439.13,"All four coins down about 2% after capitulation; steadying, chop expected"
-2026-12-08 18:01,1796752885987,61,Rough,news,60,46909.24,1427.12,60.17,443.44,"Aftermath of crash; Fed decision pending, thin liquidity, quantum worries"
-2026-12-08 19:06,1796756789337,65,Rough,news,60,47581.2,1440.61,60.53,447.52,Fed rate decision pending; BTC still shaky after quantum-scare crash
-2026-12-08 20:09,1796760541567,61,Rough,news,60,47780.26,1437.55,60.19,447.77,Fed decision pending after last week's crash; prices steady
-2026-12-08 21:11,1796764312324,58,Rough,news,60,47462.67,1432.76,59.92,446.67,"Post-crash chop, leverage high, Fed decision awaited"
-2026-12-08 22:15,1796768107484,58,Rough,news,60,47456.4,1434.21,59.93,448.25,Fed decision looms; Bitcoin still near post-crash lows
-2026-12-08 23:15,1796771709596,58,Rough,news,60,47536.63,1434.86,60.04,448.15,"Fed decision ahead; post-crash chop, leverage still elevated"
-2026-12-09 00:19,1796775599508,48,Watch,news,60,47427.13,1432.45,59.94,447.49,"Post-crash chop, Fed decision ahead, GameStop exit, quantum fears"
-2026-12-09 01:19,1796779195537,14,Calm,calm,60,47469.61,1428.07,59.87,446.4,Quiet Asia session; small ETF outflows and post-crash chatter only
-2026-12-09 02:24,1796783098275,14,Calm,calm,60,47410.09,1426.3,59.63,445.26,"Quiet Asia session; small moves, mostly ETF flow chatter and quantum talk."
-2026-12-09 03:24,1796786699643,14,Calm,calm,60,46996.5,1412.05,59.06,441.92,"Quiet Asia session; small moves, ETF flows tiny, GameStop BTC exit."
-2026-12-09 04:29,1796790580204,45,Watch,news,0,47366.37,1417.17,59.43,444.14,"Rate-hike odds, GameStop BTC sale, Solana server breach, aftermath of crash."
-2026-12-09 05:35,1796794504059,16,Calm,calm,60,47611.72,1423.52,59.67,446.43,Small moves; Fed hike odds and a GameStop BTC sale
-2026-12-09 06:35,1796798100933,43,Watch,news,60,47571.41,1419.17,59.56,446.37,"Mild dip, hacks and a Fed hike bet, no scheduled event"
-2026-12-09 07:38,1796801938063,14,Calm,calm,60,48244.75,1437.81,60.27,449.92,"Quiet Wednesday, coins flat to slightly up, no market-wide shock."
-2026-12-09 08:38,1796805537299,14,Calm,calm,60,48268.23,1441.57,60.36,450.5,"Coins up slightly; ETF inflows returned, only minor incidents"
-2026-12-09 09:40,1796809250157,11,Calm,calm,60,48253.2,1438.45,60.21,447.84,"Quiet Europe session; ETF inflows return, only small coin moves."
-2026-12-09 10:44,1796813069354,12,Calm,calm,60,48576.28,1444.98,60.44,449.88,BTC ETF inflows return; no fresh market-wide shock
-2026-12-09 11:45,1796816727825,14,Calm,calm,60,48547.89,1444.22,60.79,449.46,"Moves small, BTC ETFs back in; only chain-specific items"
-2026-12-09 12:45,1796820328121,14,Calm,calm,60,49509.29,1467.32,61.95,455.62,No fresh market-wide event; ETF inflows and rebound after crash.
-2026-12-09 13:48,1796824089675,14,Calm,calm,60,49722.58,1478.2,62.3,457.54,"All four coins up; ETF inflows return, no fresh scheduled events"
-2026-12-09 14:48,1796827724780,58,Rough,news,60,50376.6,1518.79,62.98,464.63,All four coins up 5-7% after crash; ETF inflows return
-2026-12-09 15:53,1796831623172,58,Rough,news,59,50618.58,1529.66,62.91,464.89,"Sharp rebound after crash; ETF inflows, quantum-security news"
-2026-12-09 16:53,1796835226191,65,Rough,news,60,50745.77,1508.77,62.16,462.93,"Sharp rebound after crash; Fed decision pending, ETF inflows"
-2026-12-09 17:55,1796838923216,61,Rough,news,60,50778.49,1503.57,61.82,458.76,Sharp rebound across all four coins before Fed decision
-2026-12-09 18:55,1796842517808,58,Rough,news,60,51020.12,1516.61,62.55,461.34,Fed rate decision pending; coins bouncing after weekend crash
-2026-12-09 19:55,1796846129871,71,Rough,news,60,49938.55,1493.34,61.57,454.8,"Fed hiked 25bp, more hikes projected; Bitcoin rebounding"
-2026-12-09 20:59,1796849957841,71,Rough,news,60,50149.7,1504.11,61.94,456.25,"Fed hiked rates; Bitcoin dipped under $50,000 after rebound"
-2026-12-09 22:04,1796853840728,65,Rough,news,60,50019.39,1503.78,61.88,454.3,Fed hiked rates; coins bouncing after last week's quantum-fear crash
-2026-12-09 23:04,1796857449253,58,Rough,news,60,50307.98,1508.2,62.17,456.87,Fed hiked; coins rebounding after last week's quantum panic
-2026-12-10 00:04,1796861041045,65,Rough,news,60,50225.32,1505.66,62.22,457,Fed hiked 25bp; BTC rebounding after quantum-fear sell-off
-2026-12-10 01:04,1796864650768,58,Rough,news,60,49708.37,1494.93,61.32,452.02,Fed hiked and signalled more; Bitcoin bouncing after quantum panic
-2026-12-10 02:08,1796868539907,58,Rough,news,60,48926.37,1477.95,60.78,448.31,Fed hike and quantum fears linger; prices bouncing
-2026-12-10 03:09,1796872141445,58,Rough,news,60,49063.47,1483.85,61.11,451.2,Fed hike and quantum fears linger; coins bouncing 2-5%
-2026-12-10 04:09,1796875741291,38,Watch,news,59,48837.46,1479.07,60.77,451.06,"Weak aftermath of a quantum-fear panic; coins rebounding, flows mixed"
-2026-12-10 05:14,1796879640718,12,Calm,calm,60,48771.33,1479.45,60.89,450.64,"Coins up 1-4%, ETF inflows, no major fresh events."
-2026-12-10 06:18,1796883539472,11,Calm,calm,60,48767.46,1485.04,60.89,450.13,"Gains across all four coins, ETF inflows, no major events"
-2026-12-10 07:19,1796887140029,14,Calm,calm,60,48532.92,1483.99,60.69,450.08,"No major scheduled events; ETF flows mixed, quantum talk is chatter."
-2026-12-10 08:19,1796890740791,11,Calm,calm,60,48302.72,1476.59,60.33,448.32,"Quiet Thursday, ETF inflows, only quantum talk and routine posts"
-2026-12-10 09:24,1796894640779,12,Calm,calm,60,47800.8,1460.76,59.69,444.98,"Small mixed moves; no fresh market-wide events, only quantum chatter"
-2026-12-10 10:24,1796898271646,14,Calm,calm,60,47868.59,1464.04,59.73,445.25,"BTC, BNB, SOL down about 2%, no fresh events"
-2026-12-10 11:24,1796901885814,11,Calm,calm,60,48276.27,1473.81,60.04,446.7,"Quiet Europe session, small moves, only chatter and routine flows"
-2026-12-10 12:27,1796905627434,48,Watch,news,60,48226.45,1473.13,59.91,447.18,"Hawkish Fed, BTC under $50K, hot wallet incident aftermath"
-2026-12-10 13:32,1796909526190,56,Rough,risk_off,60,48125.22,1469.52,59.99,447.39,All four coins down; BTC under $50K after hawkish Fed
-2026-12-10 14:36,1796913393372,56,Rough,risk_off,60,48204.76,1470.44,60.26,448.93,All four coins down; BTC below $48K after hawkish Fed
-2026-12-10 15:37,1796917061204,73,Rough,risk_off,60,47616.66,1457.62,59.27,443.73,All four coins down 5-6% after hawkish Fed meeting
-2026-12-10 16:37,1796920661290,71,Rough,risk_off,60,47548.88,1466.83,59.18,444.72,All four coins down 3-6%; hawkish Fed weighs
-2026-12-10 17:37,1796924261339,63,Rough,risk_off,60,47542.21,1471.22,59.12,444.56,"BTC down 6%, hawkish Fed, broad risk-asset sell-off"
-2026-12-10 18:37,1796927853646,79,Rough,risk_off,60,47440.73,1463.32,59.06,443.11,"All four coins down; BTC -6.6% after hawkish Fed, stocks falling"
-2026-12-10 19:42,1796931755234,73,Rough,risk_off,60,47424.83,1470.43,59.31,443.65,"All four coins down; BTC off 4.6%, stocks down over 2.5%"
-2026-12-10 20:47,1796935653182,81,Rough,risk_off,60,47417.95,1468.65,58.98,443.25,Stocks and crypto sinking together after Fed hike and inflation data
-2026-12-10 21:47,1796939256449,65,Rough,risk_off,60,47360.6,1459.39,58.75,442.44,"All four coins down; BTC -5.4% after Fed hike, inflation data"
-2026-12-10 22:52,1796943155920,75,Rough,risk_off,60,47016.53,1450.32,58.23,440.2,"All four coins down 4-7% after Fed hike, dollar jump"
-2026-12-10 23:52,1796946755867,75,Rough,risk_off,60,46992.27,1449.4,57.91,441.11,"All four coins down 4-7% after Fed hike, ETF outflows"
-2026-12-11 12:17,1796991453259,48,Watch,news,60,46909.21,1457.45,57.51,442.64,All four coins down; Ledger Taproot exploit and Kraken withdrawal issue
-2026-12-11 13:17,1796995055879,58,Rough,risk_off,60,46775.34,1452.8,57.41,441.61,"All four coins down; BTC -3.4%, SOL -4.7%, Taproot scare"
-2026-12-11 14:17,1796998657063,61,Rough,risk_off,60,46637.86,1443.89,57.19,441.4,"All four coins down; S&P fell 2.9%, BTC lost 3.4%"
-2026-12-11 15:22,1797002555936,61,Rough,risk_off,60,46160.89,1426.72,56.39,437.61,All four coins down together after Wall Street's worst day since November
-2026-12-11 16:22,1797006158261,65,Rough,risk_off,60,46812.76,1445.58,57.22,442.4,Stocks fell 2.9%; all four coins down; Ledger flaw adds worry
-2026-12-11 17:22,1797009767491,65,Rough,risk_off,60,46738.53,1439.58,56.7,442.71,"US stocks fell 2.9%; all four coins down, SOL 4.2%"
-2026-12-11 18:22,1797013365941,55,Rough,risk_off,60,46815.23,1441.07,56.68,444.32,All four coins down after Wall Street's worst day since November
-2026-12-11 19:27,1797017257858,61,Rough,risk_off,60,46671.25,1442.03,56.19,443.53,"Stocks had worst day since November; SOL down 5.2%, all four coins lower"
-2026-12-11 20:32,1797021158095,58,Rough,risk_off,60,46574.38,1440,56.13,443.29,"Stocks sold off; all four coins down, SOL -5%"
-2026-12-11 21:37,1797025039506,48,Watch,risk_off,0,46758.01,1444.27,56.75,444.06,"S&P fell 2.9%; BTC under $47K, SOL down 3.8%"
-2026-12-11 22:42,1797028960145,45,Watch,news,60,46764.93,1443.87,57.03,443.54,Quantum-security news and a Ledger flaw; prices only slightly down
-2026-12-11 23:47,1797032858770,43,Watch,news,60,46979.3,1448.1,57.27,445.53,Quantum security and Ledger flaw news; prices roughly flat
-2026-12-12 00:47,1797036458620,11,Calm,calm,60,47227.06,1453.17,57.54,447.68,"Weekend, coins roughly flat, no scheduled events; only chatter"
-2026-12-12 01:47,1797040056726,11,Calm,calm,60,47391.24,1455.77,57.49,447.5,"Quiet weekend, small moves, only minor ETF outflows"
-2026-12-12 02:47,1797043658244,12,Calm,calm,60,47444.41,1456.57,57.5,447.42,"Weekend, small moves, mostly ETF flow chatter and promos"
-2026-12-12 03:52,1797047557311,9,Calm,calm,60,47431.37,1456.68,57.64,447.59,"Weekend, quiet session, only chatter and small ETF outflows"
-2026-12-12 04:52,1797051157729,11,Calm,calm,60,47676.18,1462.65,58.12,449.04,"Weekend, prices up slightly, no fresh market-moving events"
-2026-12-12 05:52,1797054759810,10,Calm,calm,60,47519.07,1458.92,57.82,448.76,"Weekend, coins slightly up, small ETF outflows, no fresh shocks."
-2026-12-12 06:57,1797058668371,12,Calm,calm,60,47576.78,1461.75,57.87,449.09,"Weekend, coins slightly up, mild Bitcoin ETF outflows"
-2026-12-12 07:57,1797062264687,13,Calm,calm,60,47507.56,1459.73,57.86,448.66,"Weekend, coins up about 2%, small ETF outflows"
-2026-12-12 09:02,1797066165293,13,Calm,calm,60,47578.78,1463.9,57.8,449.46,"Weekend, coins up about 2%, small BTC ETF outflows"
-2026-12-12 10:07,1797070067196,10,Calm,calm,60,47684.47,1463.09,57.88,449.68,"Weekend, coins slightly up, only minor flow and exploit news"
-2026-12-12 11:07,1797073656799,10,Calm,calm,60,47722.24,1463.13,58.03,450.38,"Weekend, all four coins up slightly, no fresh market events."
-2026-12-12 12:10,1797077437779,10,Calm,calm,60,47661.61,1464.69,57.97,449.98,"Weekend, coins up slightly, mostly chatter and ETF flow data."
-2026-12-12 13:10,1797081037213,11,Calm,calm,60,47755.53,1466.88,57.93,451.07,"Weekend, coins up 1-2%, mostly chatter and routine flows"
-2026-12-12 14:10,1797084639042,12,Calm,calm,60,47969.48,1472.22,58.28,451.31,"Weekend, all four coins up 2-3%, only chatter and small flows"
-2026-12-12 15:15,1797088541982,12,Calm,calm,60,48094.53,1473.43,58.01,451.79,"Weekend, no scheduled events; all four coins up about 3-5%"
-2026-12-12 16:20,1797092438596,10,Calm,calm,60,48190.85,1472.33,58.08,452.48,"Weekend, coins up 2-3%, only quantum chatter and routine posts"
-2026-12-12 17:20,1797096040325,12,Calm,calm,60,47865.69,1463.66,57.78,450.4,"Weekend, coins up about 2%, only quantum chatter and ETF flows"
-2026-12-12 18:20,1797099656704,9,Calm,calm,60,47728.21,1459.42,57.4,449.36,"Weekend, all four coins up 1-2%, only chatter and quantum talk"
-2026-12-12 19:25,1797103553965,9,Calm,calm,60,47740.3,1462.81,57.53,449.7,"Weekend, all four coins up 1-3%, only chatter and quantum talk."
-2026-12-12 20:30,1797107457784,12,Calm,calm,60,47821.47,1464.01,57.58,450.35,"Weekend, coins up 2-3%, mostly chatter and quantum talk"
-2026-12-12 21:35,1797111340840,9,Calm,calm,60,47899.17,1465.34,57.5,451.34,"Weekend, coins up 1-2%, only chatter and quantum talk"
-2026-12-12 22:40,1797115240245,10,Calm,calm,60,48079.47,1469.55,57.64,451.89,"Weekend, coins up 1-3%, only chatter and flow data."
-2026-12-12 23:40,1797118841357,10,Calm,calm,60,47614.38,1458.79,57.08,449.44,"Weekend, coins up slightly, no fresh market-moving events."
-2026-12-13 00:45,1797122739987,9,Calm,calm,60,47747.07,1463.85,57.42,451.58,"Weekend, small moves, mostly chatter and routine flow data"
-2026-12-13 01:45,1797126342163,9,Calm,calm,60,47819.55,1465.49,57.36,451.58,"Weekend, coins up slightly, only chatter and routine flow posts."
-2026-12-13 02:50,1797130243518,9,Calm,calm,60,47925.41,1469.5,57.65,453.17,"Weekend, coins up about 1%, only chatter and promos"
-2026-12-13 03:55,1797134141705,9,Calm,calm,60,47950.83,1470.52,57.52,453.21,"Weekend, mostly chatter; prices roughly flat, no fresh market events."
-2026-12-13 05:00,1797138041988,10,Calm,calm,60,48234,1478.04,57.98,455.67,"Weekend, mild gains, only chatter and quantum talk"
-2026-12-13 06:05,1797141943387,9,Calm,calm,60,48434.57,1488.89,58.08,456.56,"Weekend, mild gains across coins, mostly chatter and quantum talk."
-2026-12-13 07:10,1797145841193,9,Calm,calm,60,48457.48,1489.38,58.11,456.18,"Weekend, mild gains, mostly chatter and post-quantum talk"
-2026-12-13 08:15,1797149720738,9,Calm,calm,60,48556.8,1491.59,58.23,456.36,"Weekend, all four coins up slightly, only chatter and minor incidents"
-2026-12-13 09:18,1797153517062,12,Calm,calm,60,48241.41,1485.75,57.93,453.27,"Weekend, mild gains, only chatter plus a small Solana exploit."
-2026-12-13 10:19,1797157175177,9,Calm,calm,60,48042.59,1484.33,57.99,451.86,"Weekend, small moves, no scheduled market events."
-2026-12-13 11:21,1797160871945,12,Calm,calm,60,47746.61,1477.14,57.6,451.92,"Weekend, coins flat; only a small Solana exploit and chatter"
-2026-12-13 12:26,1797164770868,9,Calm,calm,60,47652.98,1469.1,57.25,449.71,"Weekend, flat prices, only chatter and small incidents"
-2026-12-13 13:31,1797168682328,16,Calm,calm,60,47759.25,1474.92,57.4,450.48,"Weekend, small moves; BTC testing long-term holder cost basis"
-2026-12-13 14:34,1797172443575,10,Calm,calm,60,47845.74,1479.92,57.46,450.31,"Weekend, small moves, only chatter and a few side stories"
-2026-12-13 15:37,1797176244204,10,Calm,calm,60,47933.34,1484.38,57.6,452.13,"Weekend, coins flat, mostly chatter; scattered incidents off-chain"
-2026-12-13 16:41,1797180081735,12,Calm,calm,60,47476.28,1464.59,57.19,447.92,"Weekend, small dip in all four coins, no market-wide event"
-2026-12-13 17:46,1797183973615,10,Calm,calm,60,47915,1476.51,57.65,450.54,"Weekend, coins flat after crash; mostly chatter and promo"
-2026-12-13 18:50,1797187858620,12,Calm,calm,60,48042.08,1479.12,57.76,450.81,"Weekend, coins up slightly, crash aftermath steadying, no fresh events"
-2026-12-13 19:51,1797191470286,14,Calm,calm,60,47950.65,1477.16,57.86,449.98,Weekend steadying after crash; all four coins roughly flat
-2026-12-13 20:56,1797195370776,14,Calm,calm,60,48000,1479.03,58.01,449.94,"Quiet weekend, flat prices, still shaky after last week's crash"
-2026-12-13 22:01,1797199268608,12,Calm,calm,60,47959.76,1478.29,57.79,451.37,"Weekend, coins flat, steadying after the big BTC crash"
-2026-12-13 23:01,1797202863418,12,Calm,calm,60,47775.4,1473.01,57.59,450.04,"Weekend, tiny moves; BTC still near post-crash lows"
-2026-12-14 00:01,1797206468376,14,Calm,calm,60,47576.77,1468.59,57.4,448.84,Prices flat after the crash; no fresh market-wide event
-2026-12-14 01:01,1797210060644,36,Watch,news,60,47751.11,1476.44,57.61,450.91,"Quiet Asia session; BTC rebound after crash, Solana exploit aftermath"
-2026-12-14 02:01,1797213660978,36,Watch,risk_off,60,47172.12,1458.92,56.99,446.52,All four coins slightly down after crash; BTC snapped losing streak
-2026-12-14 03:05,1797217559683,12,Calm,calm,60,47526.3,1475.79,57.61,448.61,"Asia session, small moves, only chatter and old crash recaps"
-2026-12-14 04:10,1797221459755,12,Calm,calm,60,47333.58,1472.1,57.74,445.95,"Asia Monday, no scheduled events; BTC and BNB down about 1%"
-2026-12-14 05:15,1797225359175,14,Calm,calm,60,47365.61,1475.7,57.96,446.31,"BTC and BNB down about 2%, no fresh crypto event"
-2026-12-14 06:16,1797228960800,14,Calm,calm,60,47604.56,1486.7,58.25,448,"Quiet Asia Monday; BTC and BNB down about 1.8%, aftermath of crash"
-2026-12-14 07:19,1797232763712,14,Calm,calm,60,47505.91,1485.82,58.04,447.43,"Monday Europe session; BTC and BNB down about 2%, aftermath steadying"
-2026-12-14 08:19,1797236365109,39,Watch,news,60,47288.69,1484.24,57.68,447.18,Mild dip after crash; Etherscan breach and WBTC delisting
-2026-12-14 09:22,1797240174511,51,Rough,news,60,47017.1,1468.58,57.39,445.52,All four coins slip after crash; rate hikes due this week
-2026-12-14 10:27,1797244066170,51,Rough,news,60,46905.75,1456.93,57.36,445.36,"Post-crash, coins slipping 1-2%, central bank hikes due"
-2026-12-14 11:32,1797247954738,51,Rough,news,60,46908.39,1456.22,57.38,445.77,Post-crash steadying; central bank hikes expected this week
-2026-12-14 12:32,1797251572565,56,Rough,news,60,46794.02,1450.34,57.21,446.24,Rate hikes due this week; all four coins slightly down
-2026-12-14 13:32,1797255178127,46,Watch,news,60,46934.21,1453.23,57.48,446.99,"Rate-hike week after crash; BTC slipping below $47,000"
-2026-12-14 14:33,1797258838615,46,Watch,news,60,46797.44,1455.56,57.51,446.35,Steadying after crash; central bank hikes due this week
-2026-12-14 15:33,1797262432581,46,Watch,news,60,47114.55,1466.13,57.72,447.76,"Post-crash steadying, rate hikes expected this week, stocks open"
-2026-12-14 16:35,1797266137244,49,Watch,risk_off,60,46888.09,1451.08,57.3,445.39,"Steadying after crash; Fed hike talk, December losses over 20%"
-2026-12-14 17:38,1797269926836,46,Watch,news,60,46832.09,1447.63,57.17,445.3,Coins edging lower; rate hikes expected this week
-2026-12-14 18:38,1797273519272,51,Rough,news,60,46752.75,1447.14,57.02,444.23,"All four coins down together; Fed hike talk, $177M liquidations"
-2026-12-14 19:40,1797277219862,46,Watch,news,60,46756.57,1447.77,57.01,444.04,"Steadying after crash; all four down, Fed hike talk"
-2026-12-14 20:41,1797280919108,46,Watch,risk_off,60,46598.68,1436.14,56.52,441.4,All four coins down 2-3% as Fed hike talk weighs
-2026-12-14 21:43,1797284623302,41,Watch,news,60,46355.08,1423.45,56.37,439.89,"All four down 2.5-3.8%, hawkish Fed, steadying after crash"
-2026-12-14 22:48,1797288518839,63,Rough,risk_off,60,45253.17,1375.1,54.93,431.03,All four coins fell 4-7% in a day; ETH weakest
-2026-12-14 23:48,1797292118361,59,Rough,risk_off,60,45760.25,1386.02,55.79,435.37,"All four coins down; ETH -5.8%, BTC -4%"
-2026-12-15 00:48,1797295712803,67,Rough,risk_off,60,45756.17,1389.05,55.73,435.71,"All four coins down 3-6%, BTC near $45,000, stocks weak"
-2026-12-15 01:53,1797299610539,63,Rough,risk_off,60,45628.02,1391.43,55.6,434.38,"All four coins down; stocks sold off, ETF outflows continue"
-2026-12-15 02:53,1797303209395,69,Rough,risk_off,60,45318.17,1384.64,55.42,434.34,"All four coins down 4-7%, stocks sell-off, ETF outflows"
-2026-12-15 03:53,1797306811639,65,Rough,risk_off,60,45206.26,1380.37,55.27,433.63,All four coins down 3-6% after stock-led Monday sell-off
-2026-12-15 04:53,1797310411923,65,Rough,risk_off,60,44720.79,1376.8,55.39,428.58,All four coins down 4-7% as US stocks fell
-2026-12-15 05:55,1797314133986,71,Rough,risk_off,60,44476.08,1376.24,55.12,426.89,All four coins down 4-7% with ETF outflows
-2026-12-15 06:58,1797317939530,81,Rough,risk_off,60,43722.96,1357.63,54.83,418.95,All four coins down 5-9%; stocks and ETF outflows
-2026-12-15 08:00,1797321630265,81,Rough,risk_off,60,44115.82,1364.09,55.04,420.49,"All four coins down 5-8% on tech sell-off, ETF outflows"
-2026-12-15 09:04,1797325453909,73,Rough,risk_off,60,44676.33,1372.1,55.6,424.2,"All four coins down 3-7% on tech sell-off, ETF outflows"
-2026-12-15 10:07,1797329231913,65,Rough,risk_off,60,44998.73,1377.1,55.47,426.38,"All four coins down 3-6%; tech sell-off, ETF outflows"
-2026-12-15 11:09,1797332958755,65,Rough,risk_off,60,45444.36,1387.69,55.89,430.44,"All four coins down 2.5-4.8%, tech sell-off, ETF outflows"
-2026-12-15 12:11,1797336708192,69,Rough,risk_off,60,45509.02,1392.05,55.89,430.93,"All four coins down; tech sell-off, ETF outflows, spot selling"
-2026-12-15 13:12,1797340320138,69,Rough,risk_off,60,45836.28,1403.39,56.33,434.02,"Stock sell-off spreads; all four coins down, BTC ETFs bleed"
-2026-12-15 14:11,1797343919914,61,Rough,risk_off,60,45340.97,1390.93,56,433.96,"All four coins down 3-4%, BTC ETF outflows, tech sell-off"
-2026-12-15 15:12,1797347520633,69,Rough,risk_off,60,44772.28,1377.6,55.13,429.25,All four coins down 4-6% as tech stocks fall and ETFs bleed
-2026-12-15 16:13,1797351203330,65,Rough,risk_off,60,45012,1383.69,55.27,431.72,"All four coins down 4-5% as tech sell-off spreads, ETF outflows"
-2026-12-15 17:14,1797354886551,61,Rough,risk_off,60,45039.61,1389.84,55.61,432.83,"All four coins down; tech sell-off, BTC ETF outflows"
-2026-12-15 18:19,1797358750748,61,Rough,risk_off,60,45607.41,1411.06,56.17,437.28,Stock sell-off and ETF outflows pull all four coins lower
-2026-12-15 19:22,1797362539180,59,Rough,risk_off,60,45585.47,1412.28,56.18,438.61,"All four coins down; BTC ETF outflows, hot producer prices"
-2026-12-15 20:23,1797366191426,63,Rough,risk_off,60,45448.11,1410.14,56.22,438.8,"BTC slides on Fed hike worries, ETF outflows, stocks weak"
-2026-12-15 21:26,1797369987346,61,Rough,risk_off,60,45290.93,1405.87,55.91,437.8,BTC fell on hot inflation data and Fed hike worries
-2026-12-15 22:26,1797373588231,53,Rough,risk_off,60,45317.89,1405.6,55.75,437.75,"Fed hike worries, stocks weak, BTC slid; no crypto-specific crash"
-2026-12-15 23:26,1797377190060,51,Rough,news,60,44503.7,1387.79,55.11,432.85,BTC fell on a hot producer-price print; Fed hike talk
-2026-12-16 00:26,1797380789138,48,Watch,news,60,44461.19,1387.45,55.18,431.55,BTC slid on hot producer prices; Fed hike talk
-2026-12-16 01:26,1797384388815,48,Watch,news,60,44567.93,1389.44,55.11,430.65,"BTC down 2.3%, PPI and Fed hike worries; ETF flows flat"
-2026-12-16 02:26,1797387991088,16,Calm,calm,60,44666.75,1388.39,55.23,432,"Asia session, BTC down 2%, no fresh market-wide event"
-2026-12-16 03:31,1797391891547,12,Calm,calm,60,44711.54,1399.71,55.74,433.81,"Quiet Asia session; flows and chatter only, no fresh events"
-2026-12-16 04:31,1797395491306,14,Calm,calm,60,45101.9,1409.03,55.99,434.8,"Asia session, no fresh events; coins up 0.7-2.3%"
-2026-12-16 05:31,1797399095707,14,Calm,calm,60,45006.87,1409.97,56.04,435.61,"Asia session, all four coins up 1-2.5%, BTC ETF outflows modest"
-2026-12-16 06:33,1797402804681,14,Calm,calm,60,44405.99,1393.48,55.41,431.2,"Asia session, coins up slightly, only ETF flows and chatter"
-2026-12-16 07:33,1797406408257,14,Calm,calm,60,44126.01,1390.35,55.29,430.08,"Europe session, no fresh events; BTC ETF outflows small"
-2026-12-16 08:33,1797410005763,12,Calm,calm,60,44531.22,1386.78,55.8,430.68,"Coins up 0.5-2.2%, BTC ETF outflows modest, no fresh events"
-2026-12-16 09:33,1797413614376,43,Watch,news,60,43891,1367.14,55.24,427.33,"Fear index at record low, BTC ETF outflows, BTC down 2%"
-2026-12-16 10:33,1797417219873,53,Rough,risk_off,60,43708.07,1366.8,55.17,425.9,"BTC down 3.7%, ETF outflows, Fear & Greed at record low"
-2026-12-16 11:38,1797421119912,45,Watch,risk_off,60,44007.54,1376.94,55.59,428.2,"BTC down 3.1%, ETF outflows, fear index at record low"
-2026-12-16 12:38,1797424720887,55,Rough,risk_off,60,44233.52,1376.43,55.49,428.39,"BTC down 3.3%, ETF outflows, Fear & Greed at record low"
-2026-12-16 13:38,1797428326365,61,Rough,risk_off,60,43863.5,1370.71,55.09,426,"BTC down 4.1%, record-low fear, ETF outflows, all four coins lower"
-2026-12-16 14:38,1797431928424,63,Rough,risk_off,60,43477.9,1342.71,54.63,423.5,"All four coins down; BTC ETF outflows, record-low fear index"
-2026-12-16 15:43,1797435827350,71,Rough,risk_off,60,42861.52,1316.66,53.94,419.04,All four coins down together; BTC ETF outflows continue
-2026-12-16 16:43,1797439439211,71,Rough,risk_off,60,42756.74,1312.33,53.68,417.44,All four coins down 3-5%; BTC ETF outflows continue
-2026-12-16 17:48,1797443313862,71,Rough,risk_off,60,43041.51,1320.98,53.5,419.91,"BTC below $43K, ETF outflows continue, fear near record low"
-2026-12-16 18:48,1797446915423,71,Rough,risk_off,60,43171.36,1330.64,53.71,421.57,"All four coins down 3-5%; $780M ETF outflows, record-low fear"
-2026-12-16 19:53,1797450807437,69,Rough,risk_off,60,43776.15,1349.93,53.74,426.27,All four coins down 3-4% together; BTC ETF outflows continue
-2026-12-16 20:53,1797454419668,65,Rough,risk_off,60,43868,1355.11,54.01,427.39,"All four coins down 3-4%, BTC ETF outflows, record-low fear"
-2026-12-16 21:53,1797458022317,61,Rough,risk_off,60,44030.67,1352.43,54.17,428,"All four coins down together; BTC under $43K, ETF outflows continue"
-2026-12-16 22:53,1797461635572,61,Rough,risk_off,60,43823.42,1352.42,54.28,428.37,"All four coins down together; BTC ETF outflows, record fear"
-2026-12-16 23:53,1797465239765,43,Watch,news,60,43961.92,1356.8,54.24,429.91,"Small dip in all four coins; BTC ETF outflows, rate worries"
-2026-12-17 00:54,1797468842005,41,Watch,risk_off,60,44373.87,1369.45,54.42,431.47,BTC fell below $43K on $780M ETF outflows; rate worries
-2026-12-17 01:54,1797472444849,45,Watch,news,60,45039.92,1392.58,55.13,435.06,BTC ETF outflows and rate-hike worries; prices roughly flat
-2026-12-17 02:54,1797476045941,38,Watch,news,60,44727.07,1390.45,55.19,433.56,"Mild dip in all four coins; BTC ETF outflows, rate worries"
-2026-12-17 03:54,1797479651420,38,Watch,news,60,45149.61,1398.24,55.51,434.77,"BTC ETF outflows, rate-hike worries; coins roughly flat today"
-2026-12-17 04:54,1797483250517,38,Watch,news,60,45088.58,1398.87,55.6,434.33,BTC ETF outflows and rate-hike worries; 24h moves small
-2026-12-17 05:54,1797486853326,35,Watch,news,60,45065.29,1403.13,55.62,434.2,BTC ETF outflows and a BNB fork spec; prices flat
-2026-12-17 06:59,1797490750566,16,Calm,calm,60,45119.72,1406.5,55.95,434.5,"Quiet Asia session; mild ETF outflows, coins up about 1%"
-2026-12-17 07:59,1797494352346,12,Calm,calm,60,45239.48,1408.41,56.14,435,"Coins up under 1.5%; BTC ETF outflows modest, no big event"
-2026-12-17 08:59,1797497975022,39,Watch,news,60,44840.63,1401.15,56.16,432.3,"ECB rate decision ahead; BTC ETF outflows, fear still extreme"
-2026-12-17 09:59,1797501570299,46,Watch,news,60,44968.12,1407.72,56.35,432.3,"ECB rate decision ahead; BTC ETFs saw outflows, fear persists"
-2026-12-17 10:59,1797505183597,43,Watch,news,60,45428.95,1424.01,56.83,434.8,Rebound of 2-4% ahead of ECB decision; ETF outflows
-2026-12-17 12:00,1797508851742,43,Watch,news,60,45758.15,1434.36,57.05,436.6,"All four coins bounced 2-4%, but ETF outflows continue"
-2026-12-17 13:03,1797512630982,46,Watch,news,60,45589.95,1442.46,57.07,436.4,"Coins bounced 2-5%, ECB decision, BTC ETF outflows continue"
-2026-12-17 14:03,1797516237761,51,Rough,news,60,45417.13,1444.28,56.9,436.9,Broad rebound after Wednesday's low; ECB decision and ETF outflows
-2026-12-17 15:04,1797519845722,56,Rough,news,60,46106.52,1487.85,57.72,442.9,Broad rebound after Wednesday's low; ECB decision and ETF outflows
-2026-12-17 16:04,1797523475884,59,Rough,news,60,45531.95,1466.7,57.13,440.5,All four coins bouncing 5-11% on chip rally; ETF outflows persist
-2026-12-17 17:04,1797527082025,69,Rough,news,60,45982.56,1487.85,57.83,443.1,"Sharp rebound after Wednesday's low; ECB hike, ETF outflows"
-2026-12-17 18:04,1797530674638,56,Rough,news,60,46294.74,1492.97,58.44,445.4,"Broad rebound after Wednesday's dip, with ECB rate hike"
-2026-12-17 19:07,1797534456708,59,Rough,news,60,46207.81,1487.77,57.92,445.3,"Broad rebound after Wednesday's low; ECB hike, ETF outflows"
-2026-12-17 20:07,1797538071414,59,Rough,news,60,45826.28,1489.04,57.77,444.9,"All four coins rebounding after Wednesday's low; ECB hike, ETF outflows"
-2026-12-17 21:08,1797541720318,46,Watch,news,59,46109.98,1491.38,58.03,447.1,Broad rebound after Wednesday's low; ECB hike and jobless data
-2026-12-17 22:08,1797545327756,56,Rough,news,59,45812.66,1488.53,57.78,445,"Broad rebound, ETH up 10%, ECB hike, post-quantum news"
-2026-12-17 23:09,1797548941633,51,Rough,news,60,45527.14,1466.67,57.13,441.4,"Broad rebound with ECB hike; ETH up 8%, BTC up 3.4%"
-2026-12-18 00:09,1797552572639,41,Watch,news,60,45155.1,1448.58,56.54,438.2,Broad rebound after Wednesday's low; ECB hike and ETF outflows
-2026-12-18 01:09,1797556174677,41,Watch,news,59,45295.56,1452.2,56.48,439,"Rebound after crash; ECB hike, ETF outflows, quantum roadmaps"
-2026-12-18 02:09,1797559782936,14,Calm,calm,59,45004.98,1443.79,55.91,436.7,"Rebound after Wednesday's dip, no fresh scheduled events"
-2026-12-18 03:09,1797563393585,12,Calm,calm,60,44494.45,1419.75,55.34,432.2,"Asia session, small moves, ETF flows near zero, no fresh events"
-2026-12-18 04:14,1797567289854,39,Watch,news,59,44818.65,1431.08,55.7,434.1,BOJ hike is the one macro event; coins steady
-2026-12-18 05:15,1797570901971,43,Watch,news,60,44609.08,1426.07,55.51,432,BOJ hike and BTC ETF outflows; prices mixed
-2026-12-18 06:15,1797574512261,39,Watch,news,59,44930.61,1433.57,55.71,433.3,Bank of Japan hike fresh; BTC ETFs saw outflows
-2026-12-18 07:17,1797578240077,36,Watch,news,60,44857.05,1430.91,55.74,432.9,BOJ rate hike and small BTC ETF outflows; prices steady
-2026-12-18 08:17,1797581858665,43,Watch,news,60,44804.17,1431.33,55.53,432.6,"BoJ hike, bridge hacks, BTC ETF outflows; coins move little"
-2026-12-18 09:17,1797585458859,43,Watch,news,60,44598.01,1430.4,55.3,432.2,"BoJ hike and bridge incidents, but coins move little"
-2026-12-18 10:22,1797589344470,14,Calm,calm,60,44247.96,1425.53,54.96,430.1,"No big event; BTC and SOL slightly down, ETH up"
-2026-12-18 11:22,1797592944821,14,Calm,calm,60,44631.02,1442.6,55.44,434.1,"BTC and SOL down about 2.6-2.8%, no major event"
-2026-12-18 12:22,1797596548944,39,Watch,news,60,44533.19,1440.34,55.37,434.9,"BTC and SOL down about 3%, small ETF outflows, no big event"
-2026-12-18 13:22,1797600163012,39,Watch,news,60,44038.19,1430,54.92,431.1,"BTC and SOL slipping; BTC ETFs out, no single shock"
-2026-12-18 14:22,1797603770745,51,Rough,risk_off,60,44173.79,1432.14,55.01,430.8,"BTC down 2.4%, SOL 3.2%; Japan rate hike, record bearish positioning"
-2026-12-18 15:27,1797607678199,43,Watch,news,59,45230.06,1479,56.03,439.3,"BoJ rate hike, BTC dipped under $44k, bearish positioning"
-2026-12-18 16:28,1797611283849,41,Watch,news,59,45677.39,1498.9,56.71,442.1,"BoJ rate hike, BTC dipped under $44k, record bearish positioning"
-2026-12-18 17:28,1797614895282,53,Rough,news,60,45365.58,1488.11,56.86,440.2,"Bank of Japan hike, BTC dip, ETH fork date set"
-2026-12-18 18:28,1797618532589,39,Watch,news,60,45890.83,1504.72,57.68,444.5,Japan rate hike and quantum chatter; coins roughly flat
-2026-12-18 19:29,1797622153097,39,Watch,news,60,45750.43,1498.33,57.72,443.9,"BoJ rate hike, BTC dipped under $44K then reclaimed $45K"
-2026-12-18 20:29,1797625757182,36,Watch,news,60,45675.58,1499.71,57.53,443.6,"BoJ rate hike, BTC dipped under $44K then reclaimed $45K"
-2026-12-18 21:33,1797629634880,36,Watch,news,60,45624.89,1500.55,57.37,442.4,"Japan rate hike digested; high BTC leverage, quantum worries"
-2026-12-18 22:33,1797633236125,43,Watch,news,59,45621.5,1512.68,57.68,442.5,"BoJ hike, high BTC leverage, quantum chatter; coins roughly flat"
-2026-12-18 23:34,1797636847870,43,Watch,news,60,45759.61,1517.44,57.81,443,"Japan rate hike, BTC rebound above 45K, high leverage"
-2026-12-19 00:34,1797640450549,14,Calm,calm,60,45995.59,1531.49,58.98,446.4,"Weekend, modest gains across coins, no major fresh events"
-2026-12-19 01:34,1797644055759,14,Calm,calm,59,46734.3,1552.92,59.27,450.5,"Weekend, all four coins up together, no major crypto event"
-2026-12-19 02:34,1797647670399,46,Watch,news,60,46927.66,1566.06,59.47,452.3,"Weekend rebound: all four up 4-10%, Japan hiked rates"
-2026-12-19 03:34,1797651287785,46,Watch,news,60,46917.88,1557.51,59.52,451.1,All four coins up 4-9% on a weekend; no clear cause
-2026-12-19 04:34,1797654891926,46,Watch,news,59,47000.01,1558.03,59.92,452.8,"All four coins up 4-9% in a day, no clear catalyst"
-2026-12-19 05:35,1797658505056,41,Watch,news,60,47017.62,1559.14,60.13,453.2,"Broad rebound: ETH +9.3%, SOL +8.4%, BTC +5.2%, BNB +4.7% in 24h"
-2026-12-19 06:35,1797662127881,17,Calm,calm,60,46956.59,1564.82,60.18,453.1,"Weekend, no fresh events; all four coins bounced 5-9% in 24h"
-2026-12-19 07:39,1797665980462,14,Calm,calm,60,47193.56,1570.97,60.17,455.6,"Weekend chatter, but all four coins rebounded 5-10% in 24h"
-2026-12-19 08:42,1797669774388,46,Watch,news,60,47127.58,1577.68,60.5,456.1,"Weekend, but all four coins jumped 5-10% in 24h"
-2026-12-19 09:42,1797673373363,46,Watch,news,60,47024.48,1568.01,60.23,455.9,All four coins bounced 5-10% on a weekend; weekly BTC ETF outflows
-2026-12-19 10:47,1797677273665,46,Watch,news,60,47027.35,1566.07,60.01,455.8,All four coins up 5-9% today; weekly BTC ETF outflows
-2026-12-19 11:51,1797681096945,46,Watch,news,60,47257.99,1566.14,60.44,455.7,All four coins up 5-9% on a weekend; ETF flows mixed
-2026-12-19 12:51,1797684697380,51,Rough,news,60,47219.99,1562.87,60.29,454.9,All four coins up 5-9% on a weekend; weekly BTC ETF outflows
-2026-12-19 13:51,1797688298755,51,Rough,news,60,47297.14,1563.31,60.28,455.2,All four coins up 6-10% in 24h; weekly BTC ETF outflows
-2026-12-19 14:51,1797691912142,36,Watch,news,60,47351.05,1562.48,60.41,456.5,All four up 4-8% today; weekly BTC ETF outflows
-2026-12-19 15:53,1797695632423,14,Calm,calm,60,47385.95,1565.66,60.39,456.5,Weekend; coins up 4-8% but no market-wide news event
-2026-12-19 16:54,1797699256602,12,Calm,calm,60,47218.03,1563.6,60.24,455.6,"Weekend, all four coins up 3-6%, no major news event"
-2026-12-19 17:54,1797702858889,12,Calm,calm,60,46818,1544.47,59.53,450.9,"Weekend, all four coins up 2-4%, no fresh events"
-2026-12-19 20:52,1797713544687,12,Calm,calm,60,47042.95,1550.15,59.94,453.2,"Weekend, all four coins up 2-5%, no fresh market events"
-2026-12-19 21:57,1797717423521,10,Calm,calm,59,47223.28,1562.06,60.39,454.9,"Weekend, all four coins up 2-3%, no fresh market events"
-2026-12-19 22:57,1797721022180,12,Calm,calm,59,47182.27,1562.15,60.2,454.8,"Weekend, no fresh events; all four coins up 2.6-4.1%"
-2026-12-19 23:57,1797724623782,12,Calm,calm,60,47103.63,1565.41,60.31,454.4,"Weekend, mostly chatter; all four coins up 2.5-4.5%"
-2026-12-20 01:02,1797728524792,10,Calm,calm,60,47028.36,1565.68,60.28,453.9,"Weekend, modest gains, no fresh market-moving events"
-2026-12-20 02:02,1797732125445,9,Calm,calm,60,46942.63,1561.46,59.99,452.7,"Weekend, coins flat, only chatter and minor incidents elsewhere"
-2026-12-20 03:02,1797735725134,11,Calm,calm,59,46606.92,1549.12,59.45,449.7,"Weekend, small moves, no fresh market-wide events"
-2026-12-20 04:02,1797739325557,11,Calm,calm,60,46467.51,1546.89,59.42,450,"Quiet Sunday, coins slightly down, only chatter and proposals"
-2026-12-20 05:07,1797743224305,12,Calm,calm,59,46378.41,1544.34,59.35,449.8,"Weekend, small dips, no fresh market-wide event"
-2026-12-20 06:07,1797746828198,14,Calm,calm,59,46533.72,1548.24,59.46,450.7,"Weekend, coins down about 1% together, no fresh market events"
-2026-12-20 07:07,1797750444242,16,Calm,calm,60,46469.68,1544.44,59.47,450.4,Weekend; all four down about 1%; weekly ETF outflows
-2026-12-20 08:07,1797754042307,14,Calm,calm,59,46547.74,1551.74,59.71,451.1,"Weekend, all four coins down 1-2%, no fresh market-wide event"
-2026-12-20 09:11,1797757860861,14,Calm,calm,59,46422.09,1547.4,59.59,451.2,"Weekend, coins down about 1%, no fresh market events"
-2026-12-20 10:11,1797761467092,12,Calm,calm,59,46442.14,1550.41,59.71,451.3,"Weekend, no fresh events; coins down about 1% together"
-2026-12-20 11:11,1797765071573,11,Calm,calm,60,46416.93,1547.05,59.71,450.9,"Sunday, coins down 0.4-1.6%, only chatter and proposals"
-2026-12-20 12:11,1797768668115,11,Calm,calm,59,46473,1552.32,59.94,451.4,"Weekend, mild dip across all four coins, mostly chatter"
-2026-12-20 13:13,1797772438901,9,Calm,calm,59,47135.09,1568.52,60.95,454.2,"Weekend, flat prices, only chatter and promo posts"
-2026-12-20 14:14,1797776060153,11,Calm,calm,60,46536.35,1539.75,60.38,451,"Sunday, mostly chatter; BTC and ETH down about 1.6%"
-2026-12-20 15:17,1797779844185,16,Calm,calm,60,46328.99,1529.78,60.14,449.1,"Weekend, all four coins down about 2%, no fresh events."
-2026-12-20 16:17,1797783444724,13,Calm,calm,60,46467.86,1536.61,59.81,449.9,"Weekend, coins down about 1-1.6%, no fresh market events"
-2026-12-20 17:21,1797787309989,9,Calm,calm,60,46764.13,1547.06,60.17,451.9,"Quiet Sunday; coins within 0.6% of flat, only chatter"
-2026-12-20 18:21,1797790912132,11,Calm,calm,60,46789.95,1545.21,60.07,451.9,"Weekend, coins flat, only chatter and quantum roadmap posts"
-2026-12-20 19:26,1797794811897,9,Calm,calm,60,46859.2,1552.74,60.38,453.4,"Weekend, coins flat, only chatter and routine posts"
-2026-12-20 20:26,1797798414336,9,Calm,calm,60,46848.39,1554.77,60.43,453.7,"Quiet Sunday, coins flat, only chatter and routine updates"
-2026-12-20 21:31,1797802315250,11,Calm,calm,60,46656.15,1548.32,60.04,452.8,"Weekend, small dips, only small exploits and chatter"
-2026-12-20 22:36,1797806213857,16,Calm,calm,60,46016.91,1523.15,58.67,447,"Weekend, all four coins down about 2%, no major event"
-2026-12-20 23:36,1797809815205,18,Calm,calm,59,46315.47,1537.46,59.31,450.5,"Weekend, all four coins down about 1-2%, no big event"
-2026-12-21 00:38,1797813496810,14,Calm,calm,60,46188.04,1529.85,59.15,449.7,"Quiet Asia session; all four coins slightly down, no major event"
-2026-12-21 01:43,1797817386273,16,Calm,calm,60,45951.61,1516.9,58.85,447.2,All four coins down 1-3% together; no major scheduled event
-2026-12-21 02:48,1797821285974,14,Calm,calm,59,45782.95,1504.72,58.86,445.4,"Asia session Monday; all four coins slightly down, no major event"
-2026-12-21 03:48,1797824924743,14,Calm,calm,60,45557.14,1503.4,59,444.7,"Small dip in all four; bridge hacks, weekly ETF outflows"
-2026-12-21 04:51,1797828718773,14,Calm,calm,60,45677.69,1509.36,59.22,445.9,"Mild dip in all four coins, no big market event"
-2026-12-21 05:56,1797832605200,11,Calm,calm,60,45759.4,1514.06,59.3,445.8,"Small dip in BTC, ETH, BNB; no real news"
-2026-12-21 06:56,1797836197788,9,Calm,calm,59,45876.66,1518.99,59.24,447,"Monday Asia session, mild dip across coins, no fresh events"
-2026-12-21 07:56,1797839798222,10,Calm,calm,60,45977.15,1523.98,59.18,447.4,"Small dip in all four coins, no big news event"
-2026-12-21 08:58,1797843484956,14,Calm,calm,60,45467.74,1497.81,58.12,442.1,All four coins down 2-3.5% together; no crypto-specific event
-2026-12-21 09:58,1797847119637,14,Calm,calm,60,45327.37,1496.67,58.07,443.4,All four coins down 2-3%; no crypto-specific event behind it
-2026-12-21 11:03,1797851019794,49,Watch,news,60,45097.62,1491.1,57.82,441,"All four coins down 2-4%; ETF outflows, inflation data and options expiry ahead"
-2026-12-21 12:03,1797854618622,43,Watch,news,60,45133.5,1496.7,57.9,441.5,"All four coins down 2-3.5%; ETF outflows, inflation data ahead"
-2026-12-21 13:03,1797858220696,46,Watch,news,60,45119.23,1489.77,57.73,439.6,All four coins down 2.5-4.4% on ETF outflows; data ahead
-2026-12-21 14:04,1797861852996,41,Watch,news,60,45302.39,1492.63,57.89,439.9,"All four coins down 2.6-4.3%; ETF outflows, inflation data ahead"
-2026-12-21 15:05,1797865522920,49,Watch,news,60,45031.14,1477.88,57.63,438.7,All four coins down 2-4% as weekend rally fades
-2026-12-21 16:06,1797869175307,51,Rough,news,59,45160.01,1479.06,57.68,440.4,"All four coins down 2-4%; BTC under $45k, ETF outflows"
-2026-12-21 17:06,1797872777273,46,Watch,risk_off,60,45147.65,1483.28,57.62,440.5,"All four coins down 2.5-4.3%; BTC under $45k, ETF outflows return"
-2026-12-21 18:06,1797876380691,59,Rough,risk_off,60,44884,1480.76,57.25,439,All four coins down 3-5% on rate fears and Iran tensions
-2026-12-21 19:11,1797880278858,59,Rough,risk_off,60,44831.33,1480.19,57.41,438.9,All four coins down 3-5%; BTC near $45K on rate-hike fears
-2026-12-21 20:12,1797883964505,59,Rough,risk_off,60,44809.08,1477.51,57.17,438.7,"All four coins down 3-6% on Iran tension, rate-hike worries"
-2026-12-21 21:12,1797887556627,51,Rough,risk_off,60,44934.74,1476.44,57.38,438.9,All four coins down 2.7-4.6%; BTC near $45K on rate fears
-2026-12-21 22:12,1797891167077,46,Watch,risk_off,60,44977.48,1478.52,57.72,440.1,All four down 2-4% on Iran tensions and rate-hike worries
-2026-12-21 23:16,1797894973691,46,Watch,risk_off,59,45088.33,1482.63,58.03,441.4,"All four coins down 2-3.5% on Iran tension, rate-hike fears"
-2026-12-22 00:16,1797898567550,48,Watch,risk_off,59,44995.98,1484.12,58.07,441.3,"All four coins down 2-3%; Iran tensions, rate hike worries"
-2026-12-22 01:16,1797902168686,45,Watch,risk_off,60,44965.23,1483.35,57.68,440.6,"All four coins down 1-2%; Iran tensions, rate hike worries"
-2026-12-22 02:21,1797906068799,16,Calm,calm,60,45113.07,1488.49,57.5,441.7,"All four coins down 1.6-2.8%, within typical moves; no big event"
-2026-12-22 03:26,1797909967282,11,Calm,calm,60,45641.35,1506.23,58.02,446,"Quiet Asia session, small moves, only routine ETF flows and chatter"
-2026-12-22 04:26,1797913567693,11,Calm,calm,59,45787.51,1504.17,58.07,446.1,"Quiet Asia session, small moves, only routine flows and chatter"
-2026-12-22 05:31,1797917465945,39,Watch,news,60,44899.5,1465.36,56.94,439.1,All four coins slightly down; BTC ETF outflows of $216.6M
-2026-12-22 06:31,1797921068182,43,Watch,news,60,44864.6,1459.94,56.87,438.8,"All four coins down 2-4%, BTC ETF outflows, no crypto event"
-2026-12-22 07:34,1797924882906,49,Watch,risk_off,60,44957.32,1454.71,57.01,439.1,All four coins down 2-4%; BTC ETFs lost $217M
-2026-12-22 08:36,1797928589065,12,Calm,calm,60,45390,1463.19,57.26,442.1,"Quiet Europe session; ETH down 2.9%, BTC ETF outflows"
-2026-12-22 09:36,1797932190682,12,Calm,calm,60,45445.53,1469.13,57.54,443.4,"Quiet Europe session; BTC ETF outflows modest, coins flat"
-2026-12-22 10:40,1797936032064,12,Calm,calm,60,45707.31,1481.13,57.93,446,Coins within 1% of yesterday; only chatter and routine flows
-2026-12-22 11:44,1797939896812,39,Watch,news,60,45453.77,1473.85,57.62,444.1,BTC ETF outflows and a Korean treasury selling; prices mostly flat.
-2026-12-22 12:44,1797943499346,12,Calm,calm,60,45324.32,1466.78,57.38,443,"Quiet Europe session; ETF outflows and chip-bill chatter, no major event."
-2026-12-22 13:49,1797947398751,39,Watch,news,60,45162.59,1465.09,57.2,441.5,BTC ETF outflows and a Korean treasury selling; prices roughly flat
-2026-12-22 14:51,1797951083659,43,Watch,news,60,45515.16,1478.2,57.66,444.5,"BTC near worst quarter since 2022; ETF outflows, Kraken disruption"
-2026-12-22 15:51,1797954683954,41,Watch,risk_off,60,45617.51,1479.56,57.77,444.4,"BTC near $45K, worst quarter since 2022, ETF outflows continue"
-2026-12-22 16:51,1797958283751,12,Calm,calm,60,45394.14,1470.35,57.46,441.9,Sideways holiday range; BTC ETF outflows and Bitmax sale are background.
-2026-12-22 17:51,1797961886292,39,Watch,news,60,45186.17,1466.44,57.17,441,"BTC range-bound after crash; ETF outflows, US inflation data awaited"
-2026-12-22 18:56,1797965785555,14,Calm,calm,60,45273.96,1473.65,57.38,442.4,Sideways holiday range; ETF outflows and inflation data pending
-2026-12-22 20:00,1797969622066,14,Calm,calm,60,45456.54,1482.68,58.04,445.3,Sideways range into holidays; ETF outflows and Korean sale chatter
-2026-12-22 21:03,1797973435722,43,Watch,news,60,47107.84,1527.78,59.81,455.7,All four coins up 3-5% after crash; ETF outflows continue
-2026-12-22 22:08,1797977331405,51,Rough,news,60,48284.4,1560.44,61.49,465,All four coins up 5-7% after a crash; ETF outflows continue
-2026-12-22 23:12,1797981129774,59,Rough,news,60,48373.43,1557.11,61.12,463.3,All four coins up 5-7% after crash; BTC rally partly faded
-2026-12-23 00:17,1797985027567,56,Rough,news,60,47821.64,1539.01,60.23,460,All four coins up 4-6% after a BTC rally; ETF outflows continue
-2026-12-23 01:17,1797988628147,46,Watch,news,60,47437.93,1525.7,59.22,455.9,"Broad rebound: BTC +5.5%, ETH +2.8%, SOL +2.6%, BNB +3.4%"
-2026-12-23 02:17,1797992227608,46,Watch,news,60,47059.46,1517.61,58.64,451.9,BTC jumped 4% on quantum notes; ETF outflows continue
-2026-12-23 03:17,1797995827755,41,Watch,news,60,47259.99,1523.91,58.74,450.5,BTC up 3.4%; ETH fork date set; quantum chatter
-2026-12-23 04:17,1797999428118,12,Calm,calm,60,47057.04,1517.58,58.48,449,Quiet Asia session; BTC up 2.6% on quantum-notes chatter
-2026-12-23 05:17,1798003028755,39,Watch,news,60,47185.48,1523.31,58.51,450.3,"BTC up 3.5%, ETF outflows, Ethereum fork date set"
-2026-12-23 06:22,1798006928773,53,Rough,news,60,47244.22,1525.74,58.59,450.6,"All four coins up; BTC rebound after AI post-quantum notes, ETF outflows"
-2026-12-23 07:22,1798010529193,53,Rough,news,60,47479.06,1529.83,59.01,452.4,"All four coins up 3-6%; Anthropic BTC post-quantum notes, ETH fork set"
-2026-12-23 08:22,1798014174764,46,Watch,news,60,47261.6,1521.01,59.16,450.7,"All four up 2.5-5%; BTC rallied on post-quantum news, ETH fork set"
-2026-12-23 09:27,1798018026053,43,Watch,news,60,47236.86,1520.99,58.94,451.8,"All four coins up; ETH fork date set, BTC rallied on quantum note"
-2026-12-23 10:31,1798021900301,46,Watch,news,60,47280.07,1519.35,59.19,450.6,BTC up 4% on quantum review; ETF outflows small
-2026-12-23 11:35,1798025737399,41,Watch,news,60,47196.57,1517.68,59.06,450.7,"BTC rallied toward $49K on quantum review, then pared; ETF flows slightly negative"
-2026-12-23 12:38,1798029507620,43,Watch,news,60,47357.39,1524.31,59.36,452.5,"Quantum-upgrade headlines lifted BTC; all four up, ETFs slightly out"
-2026-12-23 13:41,1798033286749,39,Watch,news,60,46987.83,1509.52,58.65,449.5,"All four coins up; BTC spiked on quantum review, then pared"
-2026-12-23 14:41,1798036885746,43,Watch,news,60,46405.04,1489.8,58.31,446.6,BTC up 2% on quantum review; inflation data fresh
-2026-12-23 15:43,1798040610466,43,Watch,news,60,46339.71,1489.27,58.19,447,"BTC spiked to $49K on quantum news, then pared; ETF outflows"
-2026-12-23 16:44,1798044285427,43,Watch,news,60,46815.02,1504.68,58.71,449.5,"All four coins up; BTC jumped on quantum review, hot inflation"
-2026-12-23 17:48,1798048082806,63,Rough,news,60,47052.51,1515.05,59.07,451.5,"Hot PCE, rate hike odds, BTC swung from $49K to $46K"
-2026-12-23 18:48,1798051681306,59,Rough,news,60,46964.49,1512.67,59.62,453,"Hot PCE inflation, hike bets; coins up 2-4% after quantum rally"
-2026-12-23 19:48,1798055324116,49,Watch,news,60,47103.31,1515.27,59.34,453.7,"Hot PCE, rate hike bets and ETF outflows; coins still up"
-2026-12-23 20:52,1798059173250,53,Rough,news,60,47070.55,1519.57,59.25,453.8,"Hot PCE, 85% January hike odds, ETF outflows; coins flat"
-2026-12-23 21:54,1798062871321,53,Rough,risk_off,60,46961.77,1517.52,58.81,453.3,All four coins down 2-4% after hot PCE and ETF outflows
-2026-12-23 22:54,1798066473462,53,Rough,risk_off,60,46950.03,1515.56,58.75,452.9,"All four coins down 3-5% after hot inflation, rate hike bets"
-2026-12-23 23:59,1798070371923,53,Rough,news,60,47051.79,1525.91,59.2,453.9,All four coins down 1-2%; hot inflation lifts rate hike bets
-2026-12-24 00:59,1798073984551,38,Watch,news,60,47028.78,1525.56,58.95,452.9,"Hot inflation, rate-hike bets; coins slightly down together"
-2026-12-24 01:59,1798077572809,45,Watch,news,60,47093.67,1530.49,59.07,453.4,"Rate-hike bets and ETF outflows, but coins move little"
-2026-12-24 02:59,1798081172650,41,Watch,news,60,47163.59,1534.38,59.12,453.9,"Rate-hike odds and ETF outflows, but coins barely moved"
-2026-12-24 03:59,1798084773813,39,Watch,news,60,47172.94,1529.99,59.11,453.2,"Hot inflation, rate-hike bets and ETF outflows; coins only slightly up"
-2026-12-24 04:59,1798088378848,39,Watch,news,60,47212.62,1532.07,59.15,453.8,"Rate-hike odds and ETF outflows, but coins flat today"
-2026-12-24 06:04,1798092275971,36,Watch,news,60,47684.58,1543.14,59.56,457.5,Rate-hike odds and December ETF outflows; coins up about 1-2%
-2026-12-24 07:04,1798095878245,7,Calm,calm,60,47687.8,1542.07,59.61,457.1,"Quiet Europe session, small gains, no major events"
-2026-12-24 08:04,1798099478818,9,Calm,calm,60,47964.89,1557.92,59.97,460.5,"Quiet Europe session, coins up 1-2%, no fresh market events"
-2026-12-24 09:09,1798103341319,10,Calm,calm,60,48089.86,1567.83,60.15,462.6,"Thursday Europe session, all four coins mildly up, no major events"
-2026-12-24 10:10,1798107031301,9,Calm,calm,60,48233.33,1571.26,60.52,462.7,"Coins up 2-3%, trade truce extended, no crypto-specific shocks"
-2026-12-24 11:11,1798110678604,12,Calm,calm,60,48218.91,1563.11,60.49,461.4,All four coins up 2-3%; trade truce eased tariff fears.
-2026-12-24 12:12,1798114361691,9,Calm,calm,60,48304.92,1562.74,60.58,462.8,Quiet Christmas Eve; all four coins up about 2-2.6%
-2026-12-24 13:12,1798117962163,10,Calm,calm,60,48592.19,1569.49,60.58,463.9,All four coins up 2.5-3.1% on trade truce; no crypto event
-2026-12-24 14:14,1798121696091,12,Calm,calm,60,48577.87,1571.88,60.66,464.4,"All four coins up 3-4%, within normal daily range; holiday chatter"
-2026-12-24 15:16,1798125380022,46,Watch,news,60,49400.74,1583.33,61.67,468.3,"All four coins up 5-7% in 24h, rebound with trade truce"
-2026-12-24 16:16,1798128979409,20,Calm,calm,59,49779.95,1586.16,61.81,469.6,"All four coins up 4-6%; trade truce, no crypto shock"
-2026-12-24 17:16,1798132581567,43,Watch,news,60,49837.85,1582.58,61.42,468.6,All four coins up 4-6% on US-China trade truce; thin Christmas trading
-2026-12-24 18:21,1798136481072,12,Calm,calm,59,49033.45,1561.86,60.83,463.3,Christmas Eve chatter; all four coins up 2.7-4.5%
-2026-12-24 19:21,1798140083931,10,Calm,calm,59,48439.71,1537.67,60.01,458.9,Christmas Eve chatter; BTC up 3% on eased tensions
-2026-12-24 20:21,1798143685040,10,Calm,calm,60,48335.78,1535.58,59.87,457.5,"Christmas Eve chatter, coins up 1-2.5%, no major scheduled events"
-2026-12-24 21:21,1798147286031,9,Calm,calm,60,48443.16,1543.66,60.13,458.8,"Christmas Eve chatter; all four coins up 1-3%, no real events"
-2026-12-24 22:21,1798150886333,9,Calm,calm,60,49120.36,1562.67,61.03,463.2,Christmas Eve chatter; BTC up 3.9% on eased trade tensions
-2026-12-24 23:26,1798154786853,9,Calm,calm,60,49133.06,1559.29,61.07,462.8,"Christmas Eve lull; all four coins up 2-4%, no crypto event"
-2026-12-25 00:26,1798158385825,9,Calm,calm,60,49242.82,1559.68,61.2,463.3,"Christmas holiday chatter; coins up 2-4%, no market-wide event"
-2026-12-25 01:31,1798162283937,9,Calm,calm,60,49329.66,1562.48,61.23,463.3,"Christmas holiday, only chatter; all four coins up 2-5%"
-2026-12-25 02:31,1798165887625,10,Calm,calm,60,49563.9,1569.15,61.55,464.5,Christmas lull; all four coins up 2-5% on easing tensions
-2026-12-25 03:31,1798169486690,9,Calm,calm,60,49267.56,1561.85,61.28,464.3,"Christmas, Asia session, chatter only; all four coins up 2-5%"
-2026-12-25 04:31,1798173087898,12,Calm,calm,60,49382.25,1566.94,61.58,465.3,"Christmas chatter; all four coins up 2-4.5%, no real event"
-2026-12-25 05:36,1798176987029,9,Calm,calm,60,49773.13,1576.45,61.75,467.8,"Christmas Friday, Asia session, only holiday chatter and routine ETF flows"
+time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,reason,raw
+2026-11-28 09:55,1795859727817,22,Calm,calm,40,59569.86,1651.55,71.01,551.58,"Weekend, event chatter only; coins slightly down",22
+2026-11-28 10:58,1795863503313,22,Calm,calm,40,59270.54,1646.8,70.75,549.31,"Weekend, event chatter only; coins down modestly",20
+2026-11-28 12:00,1795867201008,22,Calm,calm,40,59235.7,1648.53,70.95,549.47,Weekend; feeds mostly conference chatter despite a mild dip.,22
+2026-11-28 13:00,1795870800365,22,Calm,calm,40,59204.37,1647.05,70.88,550.8,"Weekend, conference chatter only, mild market dip",19
+2026-11-28 14:03,1795874588815,22,Calm,calm,40,59140.06,1642.29,70.33,550.08,"Weekend, mostly conference chatter, no fresh market-moving events.",22
+2026-11-28 15:07,1795878450329,22,Calm,calm,40,59337.95,1648.14,70.52,552.12,"Weekend, moves small, mostly event chatter and promos.",23
+2026-11-28 16:11,1795882281459,22,Calm,calm,40,59508.45,1650.16,70.64,552.15,"Weekend, mostly event chatter, small moves, one exchange notice.",22
+2026-11-28 17:16,1795886181320,22,Calm,calm,40,59612.85,1654.34,70.63,554.02,"Weekend, conference chatter, no market-wide shocks; small moves.",22
+2026-11-28 18:17,1795889862170,22,Calm,calm,40,59434.78,1645.86,70.42,552.03,"Weekend, conference chatter, small price moves, no major events",22
+2026-11-28 21:22,1795900972224,22,Calm,calm,40,59299.44,1644.8,70.29,550.65,"Weekend, mostly event chatter; small dips across coins",22
+2026-11-28 22:27,1795904873141,22,Calm,calm,40,59351.91,1645.34,70.49,551.72,"Weekend, small moves, mostly event chatter and promo posts",25
+2026-11-29 01:32,1795915972707,22,Calm,calm,40,59219.85,1641.73,70.48,551.07,"Weekend, mild dips, mostly event chatter and promos",22
+2026-11-29 02:42,1795920173213,22,Calm,calm,40,59275.83,1642.63,70.37,550.22,"Weekend, mostly event chatter, small moves across coins.",23
+2026-11-29 03:42,1795923773808,22,Calm,calm,40,59262.86,1642.28,70.35,550.71,"Weekend, mostly event chatter; small dips across coins.",23
+2026-11-29 04:47,1795927672724,23,Calm,calm,40,59316.32,1644.16,70.38,551.04,"Weekend, mostly conference chatter, small market drifts lower.",23
+2026-11-29 05:52,1795931572905,23,Calm,calm,40,59596.12,1652.78,70.92,552.89,"Weekend, small moves, mostly conference chatter and promos.",23
+2026-11-29 06:52,1795935172762,23,Calm,calm,40,59466.78,1649.92,70.8,551.82,"Weekend, small moves, mostly conference and promo chatter.",25
+2026-11-29 07:56,1795939018312,23,Calm,calm,40,59347.51,1647.79,70.7,551.17,"Weekend, small moves, mostly conference chatter",23
+2026-11-29 09:01,1795942861030,23,Calm,calm,40,58743.07,1626.49,69.84,546.27,"Sunday, conference chatter only, mild small dip",23
+2026-11-29 10:01,1795946473430,23,Calm,calm,40,58644.56,1621.12,69.62,543.97,"Weekend, conference chatter only, mild dip across coins",25
+2026-11-29 11:01,1795950078867,23,Calm,calm,40,58772.36,1625,69.82,544.53,"Weekend, conference chatter only, markets slightly down",25
+2026-11-29 12:06,1795953970691,24,Calm,calm,40,59056.59,1637.89,70.43,547.2,"Weekend, small moves, mostly conference chatter from Blockchain Week.",25
+2026-11-29 13:06,1795957576382,24,Calm,calm,40,58953.23,1634.65,70.62,547.53,"Quiet weekend, small dips, only conference chatter.",25
+2026-11-29 14:11,1795961471367,24,Calm,calm,40,59716.44,1655.96,71.75,553.18,"Weekend, small moves, only conference chatter and promos.",6
+2026-11-29 15:12,1795965140570,24,Calm,calm,40,59895.95,1657.54,71.94,552,"Weekend, conference chatter only, no fresh market events",25
+2026-11-29 16:14,1795968895796,22,Calm,calm,40,59885.57,1656.61,71.94,551.2,"Weekend, small moves, only conference chatter from BNB feeds",6
+2026-11-29 17:17,1795972625528,20,Calm,calm,40,60050.57,1660.07,72.04,554.08,"Weekend, only conference chatter and promos; coins barely moved",4
+2026-11-29 18:18,1795976339034,19,Calm,calm,40,60450.32,1667.98,72.32,558.45,"Weekend, only conference chatter and promos; all four coins slightly up",5
+2026-11-29 21:21,1795987296421,14,Calm,calm,40,59896.88,1653.82,71.34,553.91,"Weekend, only conference chatter and promos; all four coins slightly up",4
+2026-11-30 00:11,1795997494598,12,Calm,calm,40,60116.66,1659.4,71.55,556.75,Only conference chatter and promos; no fresh events,5
+2026-11-30 02:21,1796005289249,10,Calm,calm,40,60020.05,1656.37,71.38,555.26,Only conference chatter and promos; all four coins up slightly,6
+2026-11-30 03:26,1796009187666,10,Calm,calm,40,60480.04,1673.04,72.02,559.26,Only conference chatter and promos; all four coins up about 1.5-2%,6
+2026-11-30 05:16,1796015787661,9,Calm,calm,40,60368.01,1680.98,71.97,557.03,Only conference chatter and promos; all four coins slightly up,6
+2026-11-30 06:21,1796019687362,9,Calm,calm,40,60090.22,1669.99,71.73,555.31,Only conference chatter and promos; coins up about 1%,6
+2026-11-30 07:22,1796023327704,8,Calm,calm,40,59898,1669.3,71.98,555.45,Only conference chatter and promos; all four coins slightly up,6
+2026-11-30 08:25,1796027112149,8,Calm,calm,40,59496.12,1659.79,71.48,553.15,Only conference chatter and promos; all four coins drifting slightly up,8
+2026-11-30 09:27,1796030878921,8,Calm,calm,40,59274.31,1652.74,71.42,551.42,Only conference chatter and promos; all four coins up slightly,8
+2026-11-30 10:31,1796034679635,8,Calm,calm,40,59623.24,1662.11,71.54,553.55,Only conference chatter and promos; all four coins up modestly,9
+2026-11-30 11:31,1796038279438,8,Calm,calm,40,59681.97,1663.1,71.49,552.99,Mild gains across all four coins; mostly conference chatter and promos,8
+2026-11-30 12:36,1796042179110,8,Calm,calm,40,59428.63,1656.39,71.25,551.73,Mostly conference chatter and promos; all four coins up about 1%,8
+2026-11-30 13:36,1796045778928,8,Calm,calm,40,59446.46,1653.55,71.09,551.5,Mostly conference wrap-up chatter; small dip across all four coins,7
+2026-11-30 14:36,1796049380857,8,Calm,calm,40,59433.69,1650.14,71.1,553.92,"Mostly promo chatter; small dip across BTC, ETH, SOL",9
+2026-11-30 15:36,1796052980159,8,Calm,calm,40,58766.91,1632.99,70.65,550.28,Mostly promos; all four coins dipped a little together.,12
+2026-11-30 16:41,1796056880107,9,Calm,calm,40,58904.95,1634.34,70.83,551.26,Small dip across all four coins; only promos and chatter,11
+2026-11-30 17:44,1796060669830,10,Calm,calm,40,59027.14,1644.26,71.03,552.8,"Mild dip across all four coins, no real news",12
+2026-11-30 18:44,1796064293432,10,Calm,calm,40,58423.43,1634.18,70.58,549.08,All four coins dipped together; no real news behind it,11
+2026-11-30 19:47,1796068070339,10,Calm,calm,40,58082.01,1622.84,70.26,545.92,All four coins dipped together; no real news behind it,13
+2026-11-30 20:48,1796071738483,10,Calm,calm,40,58354.65,1632.73,70.91,547.98,Mostly chatter and promos; small dip across all four coins,11
+2026-11-30 21:48,1796075339777,11,Calm,calm,40,58891.89,1644.01,71.22,550.56,Mostly conference chatter and promos; no market-wide events,6
+2026-11-30 22:53,1796079239005,10,Calm,calm,40,59209.64,1658.84,71.89,553.69,Mostly conference chatter and promos; no market-wide events,8
+2026-11-30 23:58,1796083138330,10,Calm,calm,40,59600,1664.55,72.56,554.65,Mostly promos and event chatter; no market-wide shock,6
+2026-12-01 00:58,1796086739141,10,Calm,calm,40,59517.74,1662.36,72.26,554.34,"Asia session, mostly promos; BTC and BNB slightly lower",8
+2026-12-01 02:03,1796090638598,9,Calm,calm,40,59455,1660.78,72.29,553.69,"Mostly promo chatter; BTC slightly down, no market-wide event",8
+2026-12-01 03:03,1796094238794,9,Calm,calm,40,60294.97,1690.87,73.81,562,"Asia session, mostly promos and event chatter, no market-wide shock",9
+2026-12-01 04:04,1796097845056,9,Calm,calm,40,60532.64,1704.35,73.92,565.67,Mostly promos and chatter; all four coins slightly up,8
+2026-12-01 05:08,1796101738802,9,Calm,calm,40,60532.26,1699.03,73.46,563.46,Mostly promos and chatter; no market-wide event today,8
+2026-12-01 06:13,1796105638876,9,Calm,calm,40,60380.01,1697.83,73.25,561.78,Mostly promos and chatter; all four coins up slightly,10
+2026-12-01 07:18,1796109520650,9,Calm,calm,40,60544.15,1699.32,73.04,562.16,Mostly promos and chatter; all four coins up slightly,8
+2026-12-01 08:19,1796113193771,9,Calm,calm,40,60687.93,1700.76,73.13,562.74,Mostly promos and chatter; all four coins up about 2%,11
+2026-12-01 09:24,1796117094957,9,Calm,calm,40,60811.63,1700.59,73.26,564.21,Mostly promos and chatter; all four coins up about 2-3%,11
+2026-12-01 10:29,1796120970489,10,Calm,calm,40,61082.37,1706.19,73.31,564.72,Only promos and chatter; all four coins up about 2-2.6%,8
+2026-12-01 11:29,1796124570438,10,Calm,calm,40,61316.54,1711.8,73.74,565.4,Mostly promos and chatter; all four coins up about 2-3%,9
+2026-12-01 12:32,1796128375452,10,Calm,calm,40,61224.51,1711.25,73.79,564.21,Only promos and chatter; all four coins up about 2-4%,11
+2026-12-01 13:33,1796131991212,10,Calm,calm,40,60871.16,1707.7,73.45,562.18,No fresh events; all four coins up 2-3% together,9
+2026-12-01 14:35,1796135755061,10,Calm,news,40,60612.3,1698.65,73.16,560.39,withdrawal glitch; US jobs report due Friday,35
+2026-12-01 15:35,1796139356450,15,Calm,risk_off,40,60938.01,1698.31,73.25,562.08,withdrawal glitch and pauses while all four coins are up,55
+2026-12-01 16:39,1796143143854,22,Calm,news,40,60641.2,1684.75,73.24,561.77,"withdrawal glitch, resolved; jobs report Friday",45
+2026-12-01 17:39,1796146786008,26,Calm,news,40,60705.75,1689.39,73.36,562.55,withdrawal glitch resolved; Friday jobs report ahead; markets up,35
+2026-12-01 18:40,1796150440847,30,Watch,news,40,60738,1689.44,73.67,563.3,withdrawal glitch resolved; US jobs report Friday; coins up,45
+2026-12-01 19:45,1796154337890,31,Watch,news,40,60742.52,1691.07,73.74,563.38,withdrawal glitch fixed; coins up 3-5% together,35
+2026-12-01 20:50,1796158237465,34,Watch,news,40,60625.19,1689.04,73.8,572.53,withdrawal glitch resolved; all four coins up 3-4%,45
+2026-12-01 21:50,1796161838172,34,Watch,news,40,60349.69,1678.26,73.14,568.8,withdrawal glitch resolved; all four coins up 2-3%,35
+2026-12-01 22:51,1796165509751,35,Watch,news,40,59739.47,1657.42,72.36,565.02,withdrawal glitch resolved; Friday jobs report ahead; otherwise quiet,35
+2026-12-01 23:51,1796169109540,35,Watch,news,40,59620.14,1662.88,72.53,565.2,withdrawal glitch resolved; otherwise routine chatter and NVIDIA event news,35
+2026-12-02 00:56,1796173010248,35,Watch,news,40,59827.95,1663.89,72.56,566.31,"withdrawal glitch resolved; jobs report Friday, otherwise quiet",35
+2026-12-02 02:01,1796176908905,35,Watch,news,40,59798.46,1663.38,72.29,565.99,withdrawal glitch and jobs report ahead; markets mostly flat,35
+2026-12-02 03:01,1796180510512,35,Watch,calm,40,59803.83,1664.55,72.35,567.05,"No scheduled events; small dip in BTC, ETH, SOL",13
+2026-12-02 04:06,1796184409556,32,Watch,calm,40,59945.88,1668.11,72.59,565.53,Small dip across all four coins; no market-moving event,13
+2026-12-02 05:06,1796188008823,30,Watch,calm,40,60126.01,1673.26,72.76,567.56,"Small dip in BTC, ETH, SOL; no fresh market events",13
+2026-12-02 06:11,1796191909728,28,Calm,calm,40,59906.01,1670.1,72.4,568,"Small dip in BTC, ETH, SOL; withdrawal glitch already fixed",13
+2026-12-02 07:16,1796195809325,26,Calm,calm,40,59834.19,1665.94,72.45,566.02,"Small dip in BTC, ETH, SOL; no real news event",13
+2026-12-02 08:21,1796199691799,25,Calm,calm,40,60373.11,1687.48,73.24,570.6,"Quiet Europe session; mostly promos, no scheduled market events",11
+2026-12-02 09:21,1796203292575,24,Calm,calm,40,59929.21,1676.61,72.7,566.35,"Mild dip in BTC, ETH, SOL; no major scheduled event",13
+2026-12-02 10:25,1796207147866,22,Calm,calm,40,59677.44,1668,72.42,564.91,"Mild dip in BTC, ETH, SOL; no real market-wide news",13
+2026-12-02 11:26,1796210805742,21,Calm,calm,40,59846.45,1675.07,72.36,564.32,"Broad dip in BTC, ETH, SOL; no major scheduled news",13
+2026-12-02 12:26,1796214409047,20,Calm,calm,40,60075.06,1683.48,72.53,564.92,"Small dip in BTC, ETH, SOL; no real news event",11
+2026-12-02 13:27,1796218051284,20,Calm,calm,40,59947.77,1681.94,72.45,564.04,"No market-wide events; BTC, ETH, SOL dipped together about 1.5%.",13
+2026-12-02 14:30,1796221808280,19,Calm,calm,40,59517.56,1667.04,72.11,562.84,"Small dip across BTC, ETH, SOL; no major scheduled events",13
+2026-12-02 15:30,1796225446671,18,Calm,news,40,59542.56,1667.27,71.98,562.66,"hack recovery and withdrawal glitch; BTC, ETH, SOL slightly down",40
+2026-12-02 16:30,1796229045826,18,Calm,calm,40,59572,1665.39,71.97,562.5,"Small dip in BTC, ETH, SOL; no fresh market events",12
+2026-12-02 17:35,1796232947069,23,Calm,news,40,59569.01,1669.88,72.34,564.28,"hack recovery and BNB new L1 talk; BTC, ETH, SOL slightly down",40
+2026-12-02 18:38,1796236692400,21,Calm,calm,40,59362.08,1663.8,71.87,563.08,"Mostly promos and chatter; BTC, ETH, SOL dipped together",11
+2026-12-02 19:38,1796240338942,20,Calm,calm,40,59771.01,1677.83,72.68,565.41,"Mostly promos and chatter; BTC, ETH, SOL dipped together",11
+2026-12-02 20:43,1796244197251,19,Calm,calm,40,59692.49,1676.69,72.67,565.7,Small dip across all four coins; no market-moving news,12
+2026-12-02 21:43,1796247798146,18,Calm,calm,40,59233.42,1659.85,71.76,562.14,Small dip across all four coins; only chatter and promos,11
+2026-12-02 22:43,1796251396909,17,Calm,calm,40,59223.35,1659.09,71.4,561.62,"Mostly promos and chatter; BNB, BTC, SOL slightly down",8
+2026-12-02 23:43,1796254998146,17,Calm,calm,40,59026.11,1648.77,70.65,559.81,Small dip across all four coins; only chatter and promos,11
+2026-12-03 00:43,1796258597402,16,Calm,calm,40,59210.09,1657.23,70.92,560.87,Mostly promos and chatter; small dip across all four coins,8
+2026-12-03 01:48,1796262497514,15,Calm,calm,40,59491.77,1666.7,71.34,563,Mostly promos and chatter; small dip in three coins,6
+2026-12-03 02:53,1796266397382,14,Calm,calm,40,59360.61,1661.63,71.1,562.01,Mostly promo chatter; small dip across all four coins,9
+2026-12-03 03:53,1796269998644,14,Calm,calm,40,59389.42,1664.6,71.31,563.01,"Quiet Asia session; small dip in BTC, SOL, BNB; no major events",9
+2026-12-03 04:58,1796273897983,13,Calm,calm,40,58705.02,1647.68,70.64,557.7,Small dip across all four coins; only chatter and node releases,11
+2026-12-03 06:03,1796277805581,13,Calm,risk_off,40,56946.01,1589.62,68.02,542.37,All four coins down 4.5-6% in a day,55
+2026-12-03 07:05,1796281531592,22,Calm,risk_off,40,56566.65,1589.08,67.1,540.54,"All four coins down 4-7% in 24 hours, no news cause",62
+2026-12-03 08:08,1796285327406,30,Watch,risk_off,40,56210.84,1580.62,66.93,536.75,All four coins down 6-9% in 24 hours,72
+2026-12-03 09:13,1796289182272,78,Rough,risk_off,60,55816.72,1567.04,66.87,532.61,All four coins down 6-8% with heavy long liquidations,78
+2026-12-03 10:16,1796292961298,85,Rough,risk_off,60,53605.63,1532,65.51,518.66,"All four coins down 8-10% in 24 hours, liquidations, quantum fears",85
+2026-12-03 11:20,1796296858220,85,Rough,risk_off,60,53085.1,1529.27,64.59,514.13,All four coins down 8-11% on quantum encryption fears,85
+2026-12-03 12:22,1796300526605,92,Rough,risk_off,60,51938.85,1512.77,63.34,507.07,All four coins down 10-14% on quantum fears,92
+2026-12-03 13:24,1796304275459,92,Rough,risk_off,60,51925.06,1526.05,63.78,506.92,Broad crypto sell-off on quantum fears; all four coins down 9-13%,92
+2026-12-03 14:26,1796307999244,92,Rough,risk_off,60,52826.67,1565.85,65.91,514.53,"Broad sell-off: all four coins down, bitcoin's largest liquidations in five years",92
+2026-12-03 15:30,1796311856653,92,Rough,risk_off,60,53913.6,1600.33,67.21,522,"Broad crypto sell-off on quantum fears, record liquidations",92
+2026-12-03 16:32,1796315529777,92,Rough,risk_off,60,54462.12,1621.08,68.99,526.47,"Broad sell-off on quantum fears, record liquidations, BTC at 28-month low",88
+2026-12-03 17:35,1796319343709,92,Rough,risk_off,60,53376.52,1606.9,68.12,517.94,Broad sell-off on quantum fears; BTC at 28-month low,88
+2026-12-03 18:35,1796322953478,91,Rough,risk_off,60,51907,1578.87,66.86,507.89,Broad sell-off on AI and quantum security fears,88
+2026-12-03 19:36,1796326612416,91,Rough,risk_off,60,51456.01,1570.49,66.4,505.25,Broad sell-off on quantum and AI security fears,88
+2026-12-03 20:37,1796330276224,92,Rough,risk_off,60,52306,1605.34,67.57,512.42,"Broad sell-off on quantum security fears, record liquidations",92
+2026-12-03 21:40,1796334004141,92,Rough,risk_off,60,53572.08,1635.77,69.15,520.83,"Sharp crypto sell-off on quantum fears, record liquidations",89
+2026-12-03 22:44,1796337895764,91,Rough,risk_off,60,53968.7,1643.1,70.3,526.24,"BTC two-year low, record liquidations, quantum scare hits crypto stocks",89
+2026-12-03 23:49,1796341793123,91,Rough,risk_off,60,53172.32,1619.84,69.15,521.19,Broad crypto sell-off on quantum fears; BTC at multi-year low,86
+2026-12-04 00:54,1796345694474,90,Rough,risk_off,60,52996.98,1614.27,69.38,521.31,"Quantum-fear sell-off: BTC down 10.6%, crypto stocks sinking",76
+2026-12-04 01:54,1796349291558,90,Rough,risk_off,60,52704.57,1606.04,68.93,520.51,"Broad sell-off, BTC down 11%, quantum fears hit crypto stocks",86
+2026-12-04 02:59,1796353193039,90,Rough,risk_off,60,52037.44,1591.06,68.21,513.86,Broad crypto sell-off on quantum fears; BTC down 12%,88
+2026-12-04 03:59,1796356792391,89,Rough,risk_off,60,52045.72,1589.51,68.1,512.56,Broad sell-off on quantum fears; BTC down 12%,91
+2026-12-04 05:05,1796360701285,89,Rough,risk_off,60,51669.66,1573.86,67.43,506.64,Broad sell-off on quantum fears and big ETF outflows,84
+2026-12-04 06:04,1796364293602,89,Rough,risk_off,60,51819.98,1556.41,67.12,508.49,"BTC down over 9%; quantum fears hit crypto stocks, ETF outflows",78
+2026-12-04 07:09,1796368140747,87,Rough,risk_off,60,51291.95,1552.18,67.72,506.9,BTC down 9.6% on quantum fears and ETF outflows,78
+2026-12-04 08:14,1796372047789,86,Rough,risk_off,60,50597.13,1545.58,66.77,502.28,"BTC and BNB sharply down, big ETF outflows",78
+2026-12-04 09:19,1796375941947,85,Rough,risk_off,60,51043.06,1548.31,67.02,497.49,"BTC down 8.5%, record realized losses, heavy ETF outflows",78
+2026-12-04 10:19,1796379597915,85,Rough,risk_off,60,50641.61,1553.84,67.02,496.2,"BTC record losses, big ETF outflows, BTC and BNB down",71
+2026-12-04 11:21,1796383314344,83,Rough,risk_off,60,51314.2,1569.5,67.17,499.77,"BTC hit $50K, record realized losses, ETF outflows",74
+2026-12-04 12:22,1796386931476,82,Rough,risk_off,60,51971.54,1584.88,66.81,505.67,"BTC hit $50K, record realized losses, ETF outflows",78
+2026-12-04 13:22,1796390531022,82,Rough,risk_off,60,51888.47,1576.38,65.73,506.65,"BTC hit $50K, record realized losses, ETF outflows",78
+2026-12-04 14:27,1796394432600,81,Rough,risk_off,60,51820.74,1588.3,65.75,508.21,"BTC hit $50K; record realized losses, ETF outflows, quantum scare",74
+2026-12-04 15:27,1796398034125,81,Rough,risk_off,60,50966.92,1556.61,64.38,498.76,"Broad sell-off: BTC tested $50K, record realized losses, ETF outflows",84
+2026-12-04 16:27,1796401633433,82,Rough,risk_off,60,51054.08,1561.43,64.43,499.34,"Broad sell-off: all four coins down, record BTC capitulation",91
+2026-12-04 17:32,1796405542216,82,Rough,risk_off,60,50551.24,1553.43,64.43,493.1,All four coins down 3-5%; record BTC capitulation,84
+2026-12-04 18:37,1796409435600,83,Rough,risk_off,60,49702.79,1550.72,63.16,486.58,BTC fell below $50K on quantum fears; all four coins down,84
+2026-12-04 19:42,1796413332627,83,Rough,risk_off,60,49198.77,1549.83,62.66,484.5,All four coins down; BTC under $50K on quantum fears,84
+2026-12-04 20:42,1796416934624,83,Rough,risk_off,60,48323.43,1529.24,61.52,475.7,All four coins down 5-9% on quantum fears and outflows,94
+2026-12-04 21:47,1796420834806,86,Rough,risk_off,60,48099.9,1508.17,61.11,473.45,"All four coins down 8-13% on quantum fears, BTC under $50k",96
+2026-12-04 22:47,1796424434285,96,Rough,risk_off,60,46010,1405,57.02,442.91,"All four coins down 13-17% in 24h; quantum fears, record outflows",96
+2026-12-04 23:47,1796428033400,96,Rough,risk_off,60,45606.99,1427.89,58.03,432.37,Broad sell-off: all four coins down 11-17% in 24h,95
+2026-12-05 00:52,1796431933325,99,Rough,risk_off,60,44571,1406.19,56.72,429.91,Broad crash: all four coins down 13-18% in 24 hours,99
+2026-12-05 01:57,1796435832636,100,Rough,risk_off,60,43201.78,1361.4,54.93,420.6,Broad crash: all four coins down 15-20% in a day,100
+2026-12-05 02:57,1796439432420,100,Rough,risk_off,60,43871.08,1379.88,55.91,426.9,"Broad crypto crash, flash drop, heavy liquidations across all four coins",99
+2026-12-05 04:02,1796443333446,100,Rough,risk_off,60,44074.81,1388.76,56.16,429.16,"Record-scale selloff, all four coins down 12-17% in a day",99
+2026-12-05 05:02,1796446931838,100,Rough,risk_off,60,44878.49,1410.4,57.45,439.48,"Broad crypto crash, record volatility, liquidations across all four coins",99
+2026-12-05 06:07,1796450830853,100,Rough,risk_off,60,44600,1405.71,57.42,439.26,"Broad crypto crash, record volatility, heavy liquidations, ETF outflows",96
+2026-12-05 07:07,1796454432219,99,Rough,risk_off,60,44944.07,1404.29,57.61,441.11,"Record selloff, flash crash and liquidations across all four coins",96
+2026-12-05 08:12,1796458331210,99,Rough,risk_off,60,44881.5,1406.42,57.5,443.84,"Broad crypto sell-off, record volatility, large liquidations, all four coins down",96
+2026-12-05 09:12,1796461939930,99,Rough,risk_off,60,45097.55,1407.61,57.23,445.05,"Broad sell-off: flash crash, huge liquidations, all four coins down",92
+2026-12-05 10:17,1796465832430,98,Rough,risk_off,60,44694.11,1409.21,57.16,443.11,"Broad sell-off: all four coins down 9-14%, heavy liquidations",96
+2026-12-05 11:18,1796469539765,98,Rough,risk_off,60,43942.79,1400.89,56.67,435.35,"Broad sell-off, record liquidations, all four coins down 10-15%",92
+2026-12-05 12:23,1796473430762,97,Rough,risk_off,60,42327.35,1336.27,55.51,424.94,"Broad sell-off, huge liquidations, all four coins down 16-19%",94
+2026-12-05 13:24,1796477041511,97,Rough,risk_off,60,41615.31,1276.5,53.95,412.43,All four coins down about 18-20% in 24 hours,94
+2026-12-05 14:28,1796480932675,96,Rough,risk_off,60,43571.62,1336.26,56.34,428.03,All four coins down about 15% in 24 hours,96
+2026-12-05 15:33,1796484838474,96,Rough,risk_off,60,42636.98,1306.07,55.02,417.38,All four coins down about 15% in a day,96
+2026-12-05 16:33,1796488431443,99,Rough,risk_off,60,42227.51,1276.2,54.12,411.64,"All four coins down about 16% in 24 hours, record fear",99
+2026-12-05 17:38,1796492332351,99,Rough,risk_off,60,44397.42,1361.21,56.84,431.19,All four coins down about 12% in 24 hours; heavy sell-off,96
+2026-12-05 18:38,1796495932292,98,Rough,risk_off,60,43425.38,1324.68,56.17,425.1,"Broad sell-off, all four coins down 11-15% in 24 hours",96
+2026-12-05 19:44,1796499842225,98,Rough,risk_off,60,42999.98,1308.6,55.77,421.16,All four coins down 11-16% in a day after flash crash,94
+2026-12-05 20:43,1796503432280,98,Rough,risk_off,60,43194.41,1317,56.26,424.09,Broad sell-off: all four coins down 8-14% in 24h,94
+2026-12-05 21:43,1796507033694,97,Rough,risk_off,60,43780.05,1341.24,57.37,429.72,Broad sell-off: all four coins down 7-11% in 24h,92
+2026-12-05 22:48,1796510933347,97,Rough,risk_off,60,43266.37,1328.33,56.52,425.13,"Broad sell-off: BTC flash crash, record realized losses, ETF outflows",82
+2026-12-05 23:53,1796514833801,96,Rough,risk_off,60,43014.4,1328.07,56.49,424.39,"Broad crypto crash, record realized losses, ETF outflows, quantum worries",89
+2026-12-06 00:58,1796518733224,95,Rough,risk_off,60,43113.08,1333.33,57.36,427.27,"Broad crypto sell-off, record BTC losses, ETH down 4.5%",89
+2026-12-06 01:58,1796522333405,94,Rough,risk_off,60,43528.1,1351.52,58.78,435.06,"Record BTC losses, flash crash, heavy ETF outflows, quantum fears",86
+2026-12-06 03:04,1796526243015,93,Rough,risk_off,60,43690.47,1373.24,58.98,435.52,Record bitcoin losses and flash crash dominate the news,76
+2026-12-06 04:08,1796530134356,92,Rough,risk_off,60,44244.44,1394.59,59.09,440,"Record bitcoin losses, broad crash, quantum worries, ETF outflows",82
+2026-12-06 05:14,1796534041047,90,Rough,risk_off,60,43895.85,1384.61,58.68,437.72,Record bitcoin losses and forced selling across crypto,64
+2026-12-06 06:14,1796537640337,87,Rough,risk_off,60,43994.22,1390.53,58.86,438.12,"Record bitcoin losses; BTC, ETH, BNB dipping together on weekend",59
+2026-12-06 07:18,1796541532862,85,Rough,risk_off,60,43691.91,1391.68,58.68,435.99,"Broad crypto sell-off, record BTC realized losses, panic in options",76
+2026-12-06 08:21,1796545303457,84,Rough,risk_off,60,43892.54,1397.41,59.02,438.14,"Broad crypto sell-off, record BTC realized losses, quantum-security worries",82
+2026-12-06 09:26,1796549204081,83,Rough,risk_off,60,44067.3,1397.88,58.97,439.29,"Broad crypto sell-off, record BTC losses, fear spreading",76
+2026-12-06 10:31,1796553064215,82,Rough,risk_off,60,44815.09,1412.14,59.88,443.36,Crash aftermath and quantum-crypto worries; prices bouncing today,59
+2026-12-06 11:30,1796556655756,79,Rough,risk_off,60,45106.26,1408.53,60.2,443.7,Bouncing after crash; capitulation and ETF outflows linger,54
+2026-12-06 12:35,1796560525474,77,Rough,risk_off,60,46328.94,1434.29,61.19,455,Bouncing 8-11% after crash; capitulation data and ETF outflows linger.,58
+2026-12-06 13:40,1796564412848,75,Rough,risk_off,60,45951.77,1415.8,60.44,449.99,Sharp bounce after crash; outflows and losses linger,58
+2026-12-06 14:44,1796568242703,73,Rough,risk_off,60,46323.48,1435.39,61.04,455.28,Bouncing 7-9% after crash; losses and ETF outflows linger,65
+2026-12-06 15:43,1796571835821,72,Rough,risk_off,60,46753.19,1440.19,61.81,458.12,Sharp rebound of 10-12% after record capitulation; aftermath still fragile,65
+2026-12-06 16:45,1796575547750,71,Rough,risk_off,60,46732.05,1454.88,62.67,461.17,"Sharp rebound after record capitulation; still fragile, ETF outflows",66
+2026-12-06 17:45,1796579148267,71,Rough,risk_off,60,46401.43,1441.55,61.82,458.42,"Rebound day after record crash; all four up, still fragile",66
+2026-12-06 18:46,1796582766844,70,Rough,risk_off,60,46079.74,1443.34,61.47,457.82,Rebound after record capitulation; ETF outflows and quantum fears linger,66
+2026-12-06 19:47,1796586456748,70,Rough,risk_off,60,46388.21,1444.3,61.69,459.52,Bouncing 8-10% after crash; losses and security fears linger,66
+2026-12-06 20:51,1796590286567,69,Rough,risk_off,60,46692.64,1451.89,62.09,463.26,Bouncing after record crash; all four up 8-10% in 24h,61
+2026-12-06 21:53,1796594006995,69,Rough,risk_off,60,46598.31,1442.79,61.9,462.01,Bouncing after crash; losses and quantum fears linger,66
+2026-12-06 22:58,1796597894918,68,Rough,risk_off,60,45796.62,1427.17,60.59,455.37,Steadying bounce after crash; all four up 6-7% together,59
+2026-12-07 00:03,1796601797175,68,Rough,risk_off,60,46404.63,1429.22,61.1,458.24,"Bouncing about 7% after a crash; ETF outflows, quantum fears linger",66
+2026-12-07 01:03,1796605396535,68,Rough,risk_off,60,45965.68,1422.67,60.47,455.98,All four coins bouncing ~6% after a crash; BTC down 22.6% on the week,76
+2026-12-07 02:08,1796609296135,67,Rough,risk_off,60,46724.48,1448.2,61.21,460.87,"Rebounding after crash; BTC 9th weekly loss, ETF outflows continue",66
+2026-12-07 03:08,1796612898978,67,Rough,risk_off,60,47123.55,1468.98,61.85,461.72,"Rebound of 4-7% after crash; still fragile, outflows and security worries",63
+2026-12-07 04:13,1796616804460,67,Rough,risk_off,60,47131.95,1466.89,61.25,458.45,Bouncing after crash; outflows and security fears linger,71
+2026-12-07 05:18,1796620694543,67,Rough,risk_off,60,47721.33,1490.53,62.03,464.62,"Bounce after crash; BTC up 8.8%, quantum fears and ETF outflows linger",67
+2026-12-07 06:18,1796624294448,67,Rough,risk_off,60,48194.15,1493.08,62,464.06,Steadying bounce after crash; quantum fears and ETF outflows linger,67
+2026-12-07 07:18,1796627894792,67,Rough,risk_off,60,48038.6,1489.76,61.96,463.81,"Sharp bounce after crash; BTC still deep in losses, quantum fears",67
+2026-12-07 08:22,1796631755573,67,Rough,risk_off,60,48165.61,1497.84,62.23,464.44,"Rebound after crash; all four up, BTC 9.7%, pain lingers",63
+2026-12-07 09:22,1796635355654,67,Rough,risk_off,59,48518.32,1512.36,62.74,467.33,Rebound after crash; quantum fears and ETF outflows linger,77
+2026-12-07 10:22,1796638957089,67,Rough,risk_off,60,48065.32,1498.63,62.75,463.5,Rebound after crash; quantum fears and ETF outflows linger,67
+2026-12-07 11:22,1796642555966,67,Rough,risk_off,60,47630.34,1479.39,61.96,456.32,"All four up after crash; BTC +5.7%, quantum fears linger",60
+2026-12-07 12:27,1796646466861,66,Rough,risk_off,60,47211.4,1468.15,61.74,453.88,"Bouncing after crash; quantum fears, ETF outflows linger",60
+2026-12-07 13:32,1796650356840,65,Rough,risk_off,60,46727.94,1459.99,61.25,449.57,"Aftermath of quantum-scare crash: rebounding, ETF outflows and losses linger",60
+2026-12-07 14:37,1796654265128,65,Rough,news,60,46383.58,1447.38,60.29,447.07,Bouncing after crash; quantum fears and ETF outflows linger,61
+2026-12-07 15:43,1796658183526,64,Rough,risk_off,60,47686.3,1475.04,61.86,455.38,"Bouncing after quantum-scare crash; ETF outflows, Nvidia slump",60
+2026-12-07 16:45,1796661910297,64,Rough,risk_off,60,47511.87,1453.73,60.31,450.34,Bounce after quantum-scare crash; holders still sending coins,60
+2026-12-07 17:47,1796665628353,63,Rough,risk_off,60,47484.75,1456.74,60.31,451.2,"Aftermath of crash: bounce steadying, quantum fears and ETF outflows linger",63
+2026-12-07 18:51,1796669493846,63,Rough,news,60,47716.81,1462.92,60.02,452.38,"BTC bouncing after crash; quantum worries, CPI week ahead",60
+2026-12-07 19:56,1796673376191,63,Rough,news,60,47725.05,1455.89,59.7,451.62,Quantum-security headlines and post-crash aftermath; US CPI/PPI due this week,60
+2026-12-07 21:00,1796677209987,62,Rough,risk_off,60,47648.43,1456.66,59.53,451.8,"Post-crash aftermath: quantum fears, BTC bounced from lows, SOL down",67
+2026-12-07 22:05,1796681108263,62,Rough,news,60,47794.18,1451.99,59.34,451.49,"Fed decision ahead, record ETF outflows, quantum-security news dominates",63
+2026-12-07 23:10,1796685008121,63,Rough,risk_off,60,47752.03,1456.5,59.46,452.21,"Aftermath of record BTC liquidation; ETF outflows, quantum worries, Fed ahead",67
+2026-12-08 00:10,1796688621737,63,Rough,news,60,47548.18,1445.89,59.19,451.28,"Quantum scare aftermath, Fed decision and CPI ahead",61
+2026-12-08 01:15,1796692520315,64,Rough,news,60,47002.39,1436.64,59.06,446.18,Post-crash bounce; Fed decision and CPI still ahead,65
+2026-12-08 02:20,1796696421742,63,Rough,news,60,47125.62,1435.76,59.34,447.8,"Quantum scare aftermath, ETF outflows, Fed decision and CPI ahead",61
+2026-12-08 03:25,1796700308939,63,Rough,risk_off,60,46868.57,1433.71,59.32,447.34,"Aftermath of quantum selloff; ETF outflows, Fed decision ahead, coins mostly lower",61
+2026-12-08 04:25,1796703921877,63,Rough,risk_off,60,47114.64,1441.41,59.5,449.47,"Aftermath of crash: coins slipping, Fed decision looming.",53
+2026-12-08 05:30,1796707809319,62,Rough,calm,60,47283.83,1445.99,59.68,450.4,Coins down 1-3.5% together; no major scheduled events,16
+2026-12-08 06:34,1796711693418,56,Rough,calm,60,47658.65,1455.63,60.02,453.01,"Mild dip across all four coins, no major news event",16
+2026-12-08 07:37,1796715450066,52,Rough,calm,60,47537.62,1438.9,59.43,449.9,All four coins down 1-4% together; no major news event.,16
+2026-12-08 08:38,1796719102466,48,Watch,risk_off,60,47483.53,1438.26,59.35,449.51,"All four coins down together; SOL down most, no fresh shock",48
+2026-12-08 09:40,1796722850660,44,Watch,calm,60,47827.05,1451.7,60.18,449.71,Alts dipped 3-4% together; no major news event behind it.,16
+2026-12-08 10:40,1796726451255,41,Watch,calm,60,47527.1,1445,59.86,449,"Mild dip in ETH, SOL, BNB; no major fresh events",14
+2026-12-08 11:41,1796730065905,38,Watch,calm,60,47883.58,1461.98,60.43,449.98,"Mostly chatter and ETF flow notes; SOL down 3.1%, others mild",14
+2026-12-08 12:45,1796733937131,35,Watch,calm,60,47740.9,1453.12,60.07,448.29,"No big events; BTC ETFs took in money, SOL slightly down.",14
+2026-12-08 13:46,1796737571265,33,Watch,news,60,47687.89,1446.95,60,446.18,BTC ETF paper losses and BN254 warning; prices mixed,41
+2026-12-08 14:51,1796741472303,35,Watch,news,60,46902.09,1422.91,59.3,442.26,"Quantum worries and bitcoin ETF losses; coins mixed, no shock",41
+2026-12-08 15:56,1796745370124,36,Watch,risk_off,60,46623.97,1417.61,59.07,438.96,All four coins down 2-4% together; quantum fears and SEC news,58
+2026-12-08 16:58,1796749112770,41,Watch,risk_off,60,46296.49,1410.1,58.88,439.13,"All four coins down about 2% after capitulation; steadying, chop expected",65
+2026-12-08 18:01,1796752885987,45,Watch,news,60,46909.24,1427.12,60.17,443.44,"Aftermath of crash; Fed decision pending, thin liquidity, quantum worries",61
+2026-12-08 19:06,1796756789337,50,Rough,news,60,47581.2,1440.61,60.53,447.52,Fed rate decision pending; BTC still shaky after quantum-scare crash,65
+2026-12-08 20:09,1796760541567,52,Rough,news,60,47780.26,1437.55,60.19,447.77,Fed decision pending after last week's crash; prices steady,61
+2026-12-08 21:11,1796764312324,54,Rough,news,60,47462.67,1432.76,59.92,446.67,"Post-crash chop, leverage high, Fed decision awaited",58
+2026-12-08 22:15,1796768107484,55,Rough,news,60,47456.4,1434.21,59.93,448.25,Fed decision looms; Bitcoin still near post-crash lows,58
+2026-12-08 23:15,1796771709596,55,Rough,news,60,47536.63,1434.86,60.04,448.15,"Fed decision ahead; post-crash chop, leverage still elevated",58
+2026-12-09 00:19,1796775599508,56,Rough,news,60,47427.13,1432.45,59.94,447.49,"Post-crash chop, Fed decision ahead, GameStop exit, quantum fears",48
+2026-12-09 01:19,1796779195537,55,Rough,calm,60,47469.61,1428.07,59.87,446.4,Quiet Asia session; small ETF outflows and post-crash chatter only,14
+2026-12-09 02:24,1796783098275,50,Rough,calm,60,47410.09,1426.3,59.63,445.26,"Quiet Asia session; small moves, mostly ETF flow chatter and quantum talk.",14
+2026-12-09 03:24,1796786699643,46,Watch,calm,60,46996.5,1412.05,59.06,441.92,"Quiet Asia session; small moves, ETF flows tiny, GameStop BTC exit.",14
+2026-12-09 04:29,1796790580204,43,Watch,news,0,47366.37,1417.17,59.43,444.14,"Rate-hike odds, GameStop BTC sale, Solana server breach, aftermath of crash.",45
+2026-12-09 05:35,1796794504059,39,Watch,calm,60,47611.72,1423.52,59.67,446.43,Small moves; Fed hike odds and a GameStop BTC sale,16
+2026-12-09 06:35,1796798100933,40,Watch,news,60,47571.41,1419.17,59.56,446.37,"Mild dip, hacks and a Fed hike bet, no scheduled event",43
+2026-12-09 07:38,1796801938063,37,Watch,calm,60,48244.75,1437.81,60.27,449.92,"Quiet Wednesday, coins flat to slightly up, no market-wide shock.",14
+2026-12-09 08:38,1796805537299,35,Watch,calm,60,48268.23,1441.57,60.36,450.5,"Coins up slightly; ETF inflows returned, only minor incidents",14
+2026-12-09 09:40,1796809250157,32,Watch,calm,60,48253.2,1438.45,60.21,447.84,"Quiet Europe session; ETF inflows return, only small coin moves.",11
+2026-12-09 10:44,1796813069354,30,Watch,calm,60,48576.28,1444.98,60.44,449.88,BTC ETF inflows return; no fresh market-wide shock,12
+2026-12-09 11:45,1796816727825,28,Calm,calm,60,48547.89,1444.22,60.79,449.46,"Moves small, BTC ETFs back in; only chain-specific items",14
+2026-12-09 12:45,1796820328121,27,Calm,calm,60,49509.29,1467.32,61.95,455.62,No fresh market-wide event; ETF inflows and rebound after crash.,14
+2026-12-09 13:48,1796824089675,25,Calm,calm,60,49722.58,1478.2,62.3,457.54,"All four coins up; ETF inflows return, no fresh scheduled events",14
+2026-12-09 14:48,1796827724780,24,Calm,news,60,50376.6,1518.79,62.98,464.63,All four coins up 5-7% after crash; ETF inflows return,58
+2026-12-09 15:53,1796831623172,31,Watch,news,59,50618.58,1529.66,62.91,464.89,"Sharp rebound after crash; ETF inflows, quantum-security news",58
+2026-12-09 16:53,1796835226191,37,Watch,news,60,50745.77,1508.77,62.16,462.93,"Sharp rebound after crash; Fed decision pending, ETF inflows",65
+2026-12-09 17:55,1796838923216,42,Watch,news,60,50778.49,1503.57,61.82,458.76,Sharp rebound across all four coins before Fed decision,61
+2026-12-09 18:55,1796842517808,46,Watch,news,60,51020.12,1516.61,62.55,461.34,Fed rate decision pending; coins bouncing after weekend crash,58
+2026-12-09 19:55,1796846129871,49,Watch,news,60,49938.55,1493.34,61.57,454.8,"Fed hiked 25bp, more hikes projected; Bitcoin rebounding",71
+2026-12-09 20:59,1796849957841,54,Rough,news,60,50149.7,1504.11,61.94,456.25,"Fed hiked rates; Bitcoin dipped under $50,000 after rebound",71
+2026-12-09 22:04,1796853840728,58,Rough,news,60,50019.39,1503.78,61.88,454.3,Fed hiked rates; coins bouncing after last week's quantum-fear crash,65
+2026-12-09 23:04,1796857449253,59,Rough,news,60,50307.98,1508.2,62.17,456.87,Fed hiked; coins rebounding after last week's quantum panic,58
+2026-12-10 00:04,1796861041045,60,Rough,news,60,50225.32,1505.66,62.22,457,Fed hiked 25bp; BTC rebounding after quantum-fear sell-off,65
+2026-12-10 01:04,1796864650768,60,Rough,news,60,49708.37,1494.93,61.32,452.02,Fed hiked and signalled more; Bitcoin bouncing after quantum panic,58
+2026-12-10 02:08,1796868539907,60,Rough,news,60,48926.37,1477.95,60.78,448.31,Fed hike and quantum fears linger; prices bouncing,58
+2026-12-10 03:09,1796872141445,60,Rough,news,60,49063.47,1483.85,61.11,451.2,Fed hike and quantum fears linger; coins bouncing 2-5%,58
+2026-12-10 04:09,1796875741291,59,Rough,news,59,48837.46,1479.07,60.77,451.06,"Weak aftermath of a quantum-fear panic; coins rebounding, flows mixed",38
+2026-12-10 05:14,1796879640718,57,Rough,calm,60,48771.33,1479.45,60.89,450.64,"Coins up 1-4%, ETF inflows, no major fresh events.",12
+2026-12-10 06:18,1796883539472,52,Rough,calm,60,48767.46,1485.04,60.89,450.13,"Gains across all four coins, ETF inflows, no major events",11
+2026-12-10 07:19,1796887140029,47,Watch,calm,60,48532.92,1483.99,60.69,450.08,"No major scheduled events; ETF flows mixed, quantum talk is chatter.",14
+2026-12-10 08:19,1796890740791,43,Watch,calm,60,48302.72,1476.59,60.33,448.32,"Quiet Thursday, ETF inflows, only quantum talk and routine posts",11
+2026-12-10 09:24,1796894640779,40,Watch,calm,60,47800.8,1460.76,59.69,444.98,"Small mixed moves; no fresh market-wide events, only quantum chatter",12
+2026-12-10 10:24,1796898271646,37,Watch,calm,60,47868.59,1464.04,59.73,445.25,"BTC, BNB, SOL down about 2%, no fresh events",14
+2026-12-10 11:24,1796901885814,34,Watch,calm,60,48276.27,1473.81,60.04,446.7,"Quiet Europe session, small moves, only chatter and routine flows",11
+2026-12-10 12:27,1796905627434,32,Watch,news,60,48226.45,1473.13,59.91,447.18,"Hawkish Fed, BTC under $50K, hot wallet incident aftermath",48
+2026-12-10 13:32,1796909526190,35,Watch,risk_off,60,48125.22,1469.52,59.99,447.39,All four coins down; BTC under $50K after hawkish Fed,56
+2026-12-10 14:36,1796913393372,40,Watch,risk_off,60,48204.76,1470.44,60.26,448.93,All four coins down; BTC below $48K after hawkish Fed,56
+2026-12-10 15:37,1796917061204,43,Watch,risk_off,60,47616.66,1457.62,59.27,443.73,All four coins down 5-6% after hawkish Fed meeting,73
+2026-12-10 16:37,1796920661290,49,Watch,risk_off,60,47548.88,1466.83,59.18,444.72,All four coins down 3-6%; hawkish Fed weighs,71
+2026-12-10 17:37,1796924261339,54,Rough,risk_off,60,47542.21,1471.22,59.12,444.56,"BTC down 6%, hawkish Fed, broad risk-asset sell-off",63
+2026-12-10 18:37,1796927853646,57,Rough,risk_off,60,47440.73,1463.32,59.06,443.11,"All four coins down; BTC -6.6% after hawkish Fed, stocks falling",79
+2026-12-10 19:42,1796931755234,61,Rough,risk_off,60,47424.83,1470.43,59.31,443.65,"All four coins down; BTC off 4.6%, stocks down over 2.5%",73
+2026-12-10 20:47,1796935653182,65,Rough,risk_off,60,47417.95,1468.65,58.98,443.25,Stocks and crypto sinking together after Fed hike and inflation data,81
+2026-12-10 21:47,1796939256449,66,Rough,risk_off,60,47360.6,1459.39,58.75,442.44,"All four coins down; BTC -5.4% after Fed hike, inflation data",65
+2026-12-10 22:52,1796943155920,68,Rough,risk_off,60,47016.53,1450.32,58.23,440.2,"All four coins down 4-7% after Fed hike, dollar jump",75
+2026-12-10 23:52,1796946755867,70,Rough,risk_off,60,46992.27,1449.4,57.91,441.11,"All four coins down 4-7% after Fed hike, ETF outflows",75
+2026-12-11 12:17,1796991453259,75,Rough,news,60,46909.21,1457.45,57.51,442.64,All four coins down; Ledger Taproot exploit and Kraken withdrawal issue,48
+2026-12-11 13:17,1796995055879,73,Rough,risk_off,60,46775.34,1452.8,57.41,441.61,"All four coins down; BTC -3.4%, SOL -4.7%, Taproot scare",58
+2026-12-11 14:17,1796998657063,71,Rough,risk_off,60,46637.86,1443.89,57.19,441.4,"All four coins down; S&P fell 2.9%, BTC lost 3.4%",61
+2026-12-11 15:22,1797002555936,70,Rough,risk_off,60,46160.89,1426.72,56.39,437.61,All four coins down together after Wall Street's worst day since November,61
+2026-12-11 16:22,1797006158261,69,Rough,risk_off,60,46812.76,1445.58,57.22,442.4,Stocks fell 2.9%; all four coins down; Ledger flaw adds worry,65
+2026-12-11 17:22,1797009767491,69,Rough,risk_off,60,46738.53,1439.58,56.7,442.71,"US stocks fell 2.9%; all four coins down, SOL 4.2%",65
+2026-12-11 18:22,1797013365941,68,Rough,risk_off,60,46815.23,1441.07,56.68,444.32,All four coins down after Wall Street's worst day since November,55
+2026-12-11 19:27,1797017257858,67,Rough,risk_off,60,46671.25,1442.03,56.19,443.53,"Stocks had worst day since November; SOL down 5.2%, all four coins lower",61
+2026-12-11 20:32,1797021158095,66,Rough,risk_off,60,46574.38,1440,56.13,443.29,"Stocks sold off; all four coins down, SOL -5%",58
+2026-12-11 21:37,1797025039506,65,Rough,risk_off,0,46758.01,1444.27,56.75,444.06,"S&P fell 2.9%; BTC under $47K, SOL down 3.8%",48
+2026-12-11 22:42,1797028960145,63,Rough,news,60,46764.93,1443.87,57.03,443.54,Quantum-security news and a Ledger flaw; prices only slightly down,45
+2026-12-11 23:47,1797032858770,61,Rough,news,60,46979.3,1448.1,57.27,445.53,Quantum security and Ledger flaw news; prices roughly flat,43
+2026-12-12 00:47,1797036458620,59,Rough,calm,60,47227.06,1453.17,57.54,447.68,"Weekend, coins roughly flat, no scheduled events; only chatter",11
+2026-12-12 01:47,1797040056726,54,Rough,calm,60,47391.24,1455.77,57.49,447.5,"Quiet weekend, small moves, only minor ETF outflows",11
+2026-12-12 02:47,1797043658244,49,Watch,calm,60,47444.41,1456.57,57.5,447.42,"Weekend, small moves, mostly ETF flow chatter and promos",12
+2026-12-12 03:52,1797047557311,45,Watch,calm,60,47431.37,1456.68,57.64,447.59,"Weekend, quiet session, only chatter and small ETF outflows",9
+2026-12-12 04:52,1797051157729,41,Watch,calm,60,47676.18,1462.65,58.12,449.04,"Weekend, prices up slightly, no fresh market-moving events",11
+2026-12-12 05:52,1797054759810,38,Watch,calm,60,47519.07,1458.92,57.82,448.76,"Weekend, coins slightly up, small ETF outflows, no fresh shocks.",10
+2026-12-12 06:57,1797058668371,35,Watch,calm,60,47576.78,1461.75,57.87,449.09,"Weekend, coins slightly up, mild Bitcoin ETF outflows",12
+2026-12-12 07:57,1797062264687,32,Watch,calm,60,47507.56,1459.73,57.86,448.66,"Weekend, coins up about 2%, small ETF outflows",13
+2026-12-12 09:02,1797066165293,30,Watch,calm,60,47578.78,1463.9,57.8,449.46,"Weekend, coins up about 2%, small BTC ETF outflows",13
+2026-12-12 10:07,1797070067196,28,Calm,calm,60,47684.47,1463.09,57.88,449.68,"Weekend, coins slightly up, only minor flow and exploit news",10
+2026-12-12 11:07,1797073656799,26,Calm,calm,60,47722.24,1463.13,58.03,450.38,"Weekend, all four coins up slightly, no fresh market events.",10
+2026-12-12 12:10,1797077437779,24,Calm,calm,60,47661.61,1464.69,57.97,449.98,"Weekend, coins up slightly, mostly chatter and ETF flow data.",10
+2026-12-12 13:10,1797081037213,23,Calm,calm,60,47755.53,1466.88,57.93,451.07,"Weekend, coins up 1-2%, mostly chatter and routine flows",11
+2026-12-12 14:10,1797084639042,21,Calm,calm,60,47969.48,1472.22,58.28,451.31,"Weekend, all four coins up 2-3%, only chatter and small flows",12
+2026-12-12 15:15,1797088541982,20,Calm,calm,60,48094.53,1473.43,58.01,451.79,"Weekend, no scheduled events; all four coins up about 3-5%",12
+2026-12-12 16:20,1797092438596,19,Calm,calm,60,48190.85,1472.33,58.08,452.48,"Weekend, coins up 2-3%, only quantum chatter and routine posts",10
+2026-12-12 17:20,1797096040325,18,Calm,calm,60,47865.69,1463.66,57.78,450.4,"Weekend, coins up about 2%, only quantum chatter and ETF flows",12
+2026-12-12 18:20,1797099656704,18,Calm,calm,60,47728.21,1459.42,57.4,449.36,"Weekend, all four coins up 1-2%, only chatter and quantum talk",9
+2026-12-12 19:25,1797103553965,17,Calm,calm,60,47740.3,1462.81,57.53,449.7,"Weekend, all four coins up 1-3%, only chatter and quantum talk.",9
+2026-12-12 20:30,1797107457784,16,Calm,calm,60,47821.47,1464.01,57.58,450.35,"Weekend, coins up 2-3%, mostly chatter and quantum talk",12
+2026-12-12 21:35,1797111340840,15,Calm,calm,60,47899.17,1465.34,57.5,451.34,"Weekend, coins up 1-2%, only chatter and quantum talk",9
+2026-12-12 22:40,1797115240245,14,Calm,calm,60,48079.47,1469.55,57.64,451.89,"Weekend, coins up 1-3%, only chatter and flow data.",10
+2026-12-12 23:40,1797118841357,14,Calm,calm,60,47614.38,1458.79,57.08,449.44,"Weekend, coins up slightly, no fresh market-moving events.",10
+2026-12-13 00:45,1797122739987,13,Calm,calm,60,47747.07,1463.85,57.42,451.58,"Weekend, small moves, mostly chatter and routine flow data",9
+2026-12-13 01:45,1797126342163,13,Calm,calm,60,47819.55,1465.49,57.36,451.58,"Weekend, coins up slightly, only chatter and routine flow posts.",9
+2026-12-13 02:50,1797130243518,12,Calm,calm,60,47925.41,1469.5,57.65,453.17,"Weekend, coins up about 1%, only chatter and promos",9
+2026-12-13 03:55,1797134141705,12,Calm,calm,60,47950.83,1470.52,57.52,453.21,"Weekend, mostly chatter; prices roughly flat, no fresh market events.",9
+2026-12-13 05:00,1797138041988,12,Calm,calm,60,48234,1478.04,57.98,455.67,"Weekend, mild gains, only chatter and quantum talk",10
+2026-12-13 06:05,1797141943387,11,Calm,calm,60,48434.57,1488.89,58.08,456.56,"Weekend, mild gains across coins, mostly chatter and quantum talk.",9
+2026-12-13 07:10,1797145841193,11,Calm,calm,60,48457.48,1489.38,58.11,456.18,"Weekend, mild gains, mostly chatter and post-quantum talk",9
+2026-12-13 08:15,1797149720738,11,Calm,calm,60,48556.8,1491.59,58.23,456.36,"Weekend, all four coins up slightly, only chatter and minor incidents",9
+2026-12-13 09:18,1797153517062,11,Calm,calm,60,48241.41,1485.75,57.93,453.27,"Weekend, mild gains, only chatter plus a small Solana exploit.",12
+2026-12-13 10:19,1797157175177,10,Calm,calm,60,48042.59,1484.33,57.99,451.86,"Weekend, small moves, no scheduled market events.",9
+2026-12-13 11:21,1797160871945,11,Calm,calm,60,47746.61,1477.14,57.6,451.92,"Weekend, coins flat; only a small Solana exploit and chatter",12
+2026-12-13 12:26,1797164770868,11,Calm,calm,60,47652.98,1469.1,57.25,449.71,"Weekend, flat prices, only chatter and small incidents",9
+2026-12-13 13:31,1797168682328,11,Calm,calm,60,47759.25,1474.92,57.4,450.48,"Weekend, small moves; BTC testing long-term holder cost basis",16
+2026-12-13 14:34,1797172443575,11,Calm,calm,60,47845.74,1479.92,57.46,450.31,"Weekend, small moves, only chatter and a few side stories",10
+2026-12-13 15:37,1797176244204,11,Calm,calm,60,47933.34,1484.38,57.6,452.13,"Weekend, coins flat, mostly chatter; scattered incidents off-chain",10
+2026-12-13 16:41,1797180081735,11,Calm,calm,60,47476.28,1464.59,57.19,447.92,"Weekend, small dip in all four coins, no market-wide event",12
+2026-12-13 17:46,1797183973615,11,Calm,calm,60,47915,1476.51,57.65,450.54,"Weekend, coins flat after crash; mostly chatter and promo",10
+2026-12-13 18:50,1797187858620,11,Calm,calm,60,48042.08,1479.12,57.76,450.81,"Weekend, coins up slightly, crash aftermath steadying, no fresh events",12
+2026-12-13 19:51,1797191470286,11,Calm,calm,60,47950.65,1477.16,57.86,449.98,Weekend steadying after crash; all four coins roughly flat,14
+2026-12-13 20:56,1797195370776,12,Calm,calm,60,48000,1479.03,58.01,449.94,"Quiet weekend, flat prices, still shaky after last week's crash",14
+2026-12-13 22:01,1797199268608,12,Calm,calm,60,47959.76,1478.29,57.79,451.37,"Weekend, coins flat, steadying after the big BTC crash",12
+2026-12-13 23:01,1797202863418,12,Calm,calm,60,47775.4,1473.01,57.59,450.04,"Weekend, tiny moves; BTC still near post-crash lows",12
+2026-12-14 00:01,1797206468376,12,Calm,calm,60,47576.77,1468.59,57.4,448.84,Prices flat after the crash; no fresh market-wide event,14
+2026-12-14 01:01,1797210060644,13,Calm,news,60,47751.11,1476.44,57.61,450.91,"Quiet Asia session; BTC rebound after crash, Solana exploit aftermath",36
+2026-12-14 02:01,1797213660978,17,Calm,risk_off,60,47172.12,1458.92,56.99,446.52,All four coins slightly down after crash; BTC snapped losing streak,36
+2026-12-14 03:05,1797217559683,22,Calm,calm,60,47526.3,1475.79,57.61,448.61,"Asia session, small moves, only chatter and old crash recaps",12
+2026-12-14 04:10,1797221459755,20,Calm,calm,60,47333.58,1472.1,57.74,445.95,"Asia Monday, no scheduled events; BTC and BNB down about 1%",12
+2026-12-14 05:15,1797225359175,19,Calm,calm,60,47365.61,1475.7,57.96,446.31,"BTC and BNB down about 2%, no fresh crypto event",14
+2026-12-14 06:16,1797228960800,19,Calm,calm,60,47604.56,1486.7,58.25,448,"Quiet Asia Monday; BTC and BNB down about 1.8%, aftermath of crash",14
+2026-12-14 07:19,1797232763712,18,Calm,calm,60,47505.91,1485.82,58.04,447.43,"Monday Europe session; BTC and BNB down about 2%, aftermath steadying",14
+2026-12-14 08:19,1797236365109,18,Calm,news,60,47288.69,1484.24,57.68,447.18,Mild dip after crash; Etherscan breach and WBTC delisting,39
+2026-12-14 09:22,1797240174511,22,Calm,news,60,47017.1,1468.58,57.39,445.52,All four coins slip after crash; rate hikes due this week,51
+2026-12-14 10:27,1797244066170,29,Calm,news,60,46905.75,1456.93,57.36,445.36,"Post-crash, coins slipping 1-2%, central bank hikes due",51
+2026-12-14 11:32,1797247954738,34,Watch,news,60,46908.39,1456.22,57.38,445.77,Post-crash steadying; central bank hikes expected this week,51
+2026-12-14 12:32,1797251572565,37,Watch,news,60,46794.02,1450.34,57.21,446.24,Rate hikes due this week; all four coins slightly down,56
+2026-12-14 13:32,1797255178127,40,Watch,news,60,46934.21,1453.23,57.48,446.99,"Rate-hike week after crash; BTC slipping below $47,000",46
+2026-12-14 14:33,1797258838615,41,Watch,news,60,46797.44,1455.56,57.51,446.35,Steadying after crash; central bank hikes due this week,46
+2026-12-14 15:33,1797262432581,42,Watch,news,60,47114.55,1466.13,57.72,447.76,"Post-crash steadying, rate hikes expected this week, stocks open",46
+2026-12-14 16:35,1797266137244,43,Watch,risk_off,60,46888.09,1451.08,57.3,445.39,"Steadying after crash; Fed hike talk, December losses over 20%",49
+2026-12-14 17:38,1797269926836,44,Watch,news,60,46832.09,1447.63,57.17,445.3,Coins edging lower; rate hikes expected this week,46
+2026-12-14 18:38,1797273519272,45,Watch,news,60,46752.75,1447.14,57.02,444.23,"All four coins down together; Fed hike talk, $177M liquidations",51
+2026-12-14 19:40,1797277219862,45,Watch,news,60,46756.57,1447.77,57.01,444.04,"Steadying after crash; all four down, Fed hike talk",46
+2026-12-14 20:41,1797280919108,45,Watch,risk_off,60,46598.68,1436.14,56.52,441.4,All four coins down 2-3% as Fed hike talk weighs,46
+2026-12-14 21:43,1797284623302,45,Watch,news,60,46355.08,1423.45,56.37,439.89,"All four down 2.5-3.8%, hawkish Fed, steadying after crash",41
+2026-12-14 22:48,1797288518839,46,Watch,risk_off,60,45253.17,1375.1,54.93,431.03,All four coins fell 4-7% in a day; ETH weakest,63
+2026-12-14 23:48,1797292118361,48,Watch,risk_off,60,45760.25,1386.02,55.79,435.37,"All four coins down; ETH -5.8%, BTC -4%",59
+2026-12-15 00:48,1797295712803,51,Rough,risk_off,60,45756.17,1389.05,55.73,435.71,"All four coins down 3-6%, BTC near $45,000, stocks weak",67
+2026-12-15 01:53,1797299610539,54,Rough,risk_off,60,45628.02,1391.43,55.6,434.38,"All four coins down; stocks sold off, ETF outflows continue",63
+2026-12-15 02:53,1797303209395,57,Rough,risk_off,60,45318.17,1384.64,55.42,434.34,"All four coins down 4-7%, stocks sell-off, ETF outflows",69
+2026-12-15 03:53,1797306811639,58,Rough,risk_off,60,45206.26,1380.37,55.27,433.63,All four coins down 3-6% after stock-led Monday sell-off,65
+2026-12-15 04:53,1797310411923,60,Rough,risk_off,60,44720.79,1376.8,55.39,428.58,All four coins down 4-7% as US stocks fell,65
+2026-12-15 05:55,1797314133986,61,Rough,risk_off,60,44476.08,1376.24,55.12,426.89,All four coins down 4-7% with ETF outflows,71
+2026-12-15 06:58,1797317939530,63,Rough,risk_off,60,43722.96,1357.63,54.83,418.95,All four coins down 5-9%; stocks and ETF outflows,81
+2026-12-15 08:00,1797321630265,81,Rough,risk_off,60,44115.82,1364.09,55.04,420.49,"All four coins down 5-8% on tech sell-off, ETF outflows",81
+2026-12-15 09:04,1797325453909,81,Rough,risk_off,60,44676.33,1372.1,55.6,424.2,"All four coins down 3-7% on tech sell-off, ETF outflows",73
+2026-12-15 10:07,1797329231913,80,Rough,risk_off,60,44998.73,1377.1,55.47,426.38,"All four coins down 3-6%; tech sell-off, ETF outflows",65
+2026-12-15 11:09,1797332958755,78,Rough,risk_off,60,45444.36,1387.69,55.89,430.44,"All four coins down 2.5-4.8%, tech sell-off, ETF outflows",65
+2026-12-15 12:11,1797336708192,77,Rough,risk_off,60,45509.02,1392.05,55.89,430.93,"All four coins down; tech sell-off, ETF outflows, spot selling",69
+2026-12-15 13:12,1797340320138,76,Rough,risk_off,60,45836.28,1403.39,56.33,434.02,"Stock sell-off spreads; all four coins down, BTC ETFs bleed",69
+2026-12-15 14:11,1797343919914,75,Rough,risk_off,60,45340.97,1390.93,56,433.96,"All four coins down 3-4%, BTC ETF outflows, tech sell-off",61
+2026-12-15 15:12,1797347520633,75,Rough,risk_off,60,44772.28,1377.6,55.13,429.25,All four coins down 4-6% as tech stocks fall and ETFs bleed,69
+2026-12-15 16:13,1797351203330,73,Rough,risk_off,60,45012,1383.69,55.27,431.72,"All four coins down 4-5% as tech sell-off spreads, ETF outflows",65
+2026-12-15 17:14,1797354886551,73,Rough,risk_off,60,45039.61,1389.84,55.61,432.83,"All four coins down; tech sell-off, BTC ETF outflows",61
+2026-12-15 18:19,1797358750748,71,Rough,risk_off,60,45607.41,1411.06,56.17,437.28,Stock sell-off and ETF outflows pull all four coins lower,61
+2026-12-15 19:22,1797362539180,70,Rough,risk_off,60,45585.47,1412.28,56.18,438.61,"All four coins down; BTC ETF outflows, hot producer prices",59
+2026-12-15 20:23,1797366191426,69,Rough,risk_off,60,45448.11,1410.14,56.22,438.8,"BTC slides on Fed hike worries, ETF outflows, stocks weak",63
+2026-12-15 21:26,1797369987346,68,Rough,risk_off,60,45290.93,1405.87,55.91,437.8,BTC fell on hot inflation data and Fed hike worries,61
+2026-12-15 22:26,1797373588231,67,Rough,risk_off,60,45317.89,1405.6,55.75,437.75,"Fed hike worries, stocks weak, BTC slid; no crypto-specific crash",53
+2026-12-15 23:26,1797377190060,66,Rough,news,60,44503.7,1387.79,55.11,432.85,BTC fell on a hot producer-price print; Fed hike talk,51
+2026-12-16 00:26,1797380789138,64,Rough,news,60,44461.19,1387.45,55.18,431.55,BTC slid on hot producer prices; Fed hike talk,48
+2026-12-16 01:26,1797384388815,62,Rough,news,60,44567.93,1389.44,55.11,430.65,"BTC down 2.3%, PPI and Fed hike worries; ETF flows flat",48
+2026-12-16 02:26,1797387991088,61,Rough,calm,60,44666.75,1388.39,55.23,432,"Asia session, BTC down 2%, no fresh market-wide event",16
+2026-12-16 03:31,1797391891547,56,Rough,calm,60,44711.54,1399.71,55.74,433.81,"Quiet Asia session; flows and chatter only, no fresh events",12
+2026-12-16 04:31,1797395491306,51,Rough,calm,60,45101.9,1409.03,55.99,434.8,"Asia session, no fresh events; coins up 0.7-2.3%",14
+2026-12-16 05:31,1797399095707,47,Watch,calm,60,45006.87,1409.97,56.04,435.61,"Asia session, all four coins up 1-2.5%, BTC ETF outflows modest",14
+2026-12-16 06:33,1797402804681,43,Watch,calm,60,44405.99,1393.48,55.41,431.2,"Asia session, coins up slightly, only ETF flows and chatter",14
+2026-12-16 07:33,1797406408257,40,Watch,calm,60,44126.01,1390.35,55.29,430.08,"Europe session, no fresh events; BTC ETF outflows small",14
+2026-12-16 08:33,1797410005763,37,Watch,calm,60,44531.22,1386.78,55.8,430.68,"Coins up 0.5-2.2%, BTC ETF outflows modest, no fresh events",12
+2026-12-16 09:33,1797413614376,35,Watch,news,60,43891,1367.14,55.24,427.33,"Fear index at record low, BTC ETF outflows, BTC down 2%",43
+2026-12-16 10:33,1797417219873,36,Watch,risk_off,60,43708.07,1366.8,55.17,425.9,"BTC down 3.7%, ETF outflows, Fear & Greed at record low",53
+2026-12-16 11:38,1797421119912,38,Watch,risk_off,60,44007.54,1376.94,55.59,428.2,"BTC down 3.1%, ETF outflows, fear index at record low",45
+2026-12-16 12:38,1797424720887,41,Watch,risk_off,60,44233.52,1376.43,55.49,428.39,"BTC down 3.3%, ETF outflows, Fear & Greed at record low",55
+2026-12-16 13:38,1797428326365,44,Watch,risk_off,60,43863.5,1370.71,55.09,426,"BTC down 4.1%, record-low fear, ETF outflows, all four coins lower",61
+2026-12-16 14:38,1797431928424,48,Watch,risk_off,60,43477.9,1342.71,54.63,423.5,"All four coins down; BTC ETF outflows, record-low fear index",63
+2026-12-16 15:43,1797435827350,51,Rough,risk_off,60,42861.52,1316.66,53.94,419.04,All four coins down together; BTC ETF outflows continue,71
+2026-12-16 16:43,1797439439211,55,Rough,risk_off,60,42756.74,1312.33,53.68,417.44,All four coins down 3-5%; BTC ETF outflows continue,71
+2026-12-16 17:48,1797443313862,59,Rough,risk_off,60,43041.51,1320.98,53.5,419.91,"BTC below $43K, ETF outflows continue, fear near record low",71
+2026-12-16 18:48,1797446915423,61,Rough,risk_off,60,43171.36,1330.64,53.71,421.57,"All four coins down 3-5%; $780M ETF outflows, record-low fear",71
+2026-12-16 19:53,1797450807437,63,Rough,risk_off,60,43776.15,1349.93,53.74,426.27,All four coins down 3-4% together; BTC ETF outflows continue,69
+2026-12-16 20:53,1797454419668,65,Rough,risk_off,60,43868,1355.11,54.01,427.39,"All four coins down 3-4%, BTC ETF outflows, record-low fear",65
+2026-12-16 21:53,1797458022317,65,Rough,risk_off,60,44030.67,1352.43,54.17,428,"All four coins down together; BTC under $43K, ETF outflows continue",61
+2026-12-16 22:53,1797461635572,64,Rough,risk_off,60,43823.42,1352.42,54.28,428.37,"All four coins down together; BTC ETF outflows, record fear",61
+2026-12-16 23:53,1797465239765,64,Rough,news,60,43961.92,1356.8,54.24,429.91,"Small dip in all four coins; BTC ETF outflows, rate worries",43
+2026-12-17 00:54,1797468842005,62,Rough,risk_off,60,44373.87,1369.45,54.42,431.47,BTC fell below $43K on $780M ETF outflows; rate worries,41
+2026-12-17 01:54,1797472444849,60,Rough,news,60,45039.92,1392.58,55.13,435.06,BTC ETF outflows and rate-hike worries; prices roughly flat,45
+2026-12-17 02:54,1797476045941,58,Rough,news,60,44727.07,1390.45,55.19,433.56,"Mild dip in all four coins; BTC ETF outflows, rate worries",38
+2026-12-17 03:54,1797479651420,55,Rough,news,60,45149.61,1398.24,55.51,434.77,"BTC ETF outflows, rate-hike worries; coins roughly flat today",38
+2026-12-17 04:54,1797483250517,54,Rough,news,60,45088.58,1398.87,55.6,434.33,BTC ETF outflows and rate-hike worries; 24h moves small,38
+2026-12-17 05:54,1797486853326,52,Rough,news,60,45065.29,1403.13,55.62,434.2,BTC ETF outflows and a BNB fork spec; prices flat,35
+2026-12-17 06:59,1797490750566,50,Rough,calm,60,45119.72,1406.5,55.95,434.5,"Quiet Asia session; mild ETF outflows, coins up about 1%",16
+2026-12-17 07:59,1797494352346,46,Watch,calm,60,45239.48,1408.41,56.14,435,"Coins up under 1.5%; BTC ETF outflows modest, no big event",12
+2026-12-17 08:59,1797497975022,43,Watch,news,60,44840.63,1401.15,56.16,432.3,"ECB rate decision ahead; BTC ETF outflows, fear still extreme",39
+2026-12-17 09:59,1797501570299,42,Watch,news,60,44968.12,1407.72,56.35,432.3,"ECB rate decision ahead; BTC ETFs saw outflows, fear persists",46
+2026-12-17 10:59,1797505183597,43,Watch,news,60,45428.95,1424.01,56.83,434.8,Rebound of 2-4% ahead of ECB decision; ETF outflows,43
+2026-12-17 12:00,1797508851742,43,Watch,news,60,45758.15,1434.36,57.05,436.6,"All four coins bounced 2-4%, but ETF outflows continue",43
+2026-12-17 13:03,1797512630982,43,Watch,news,60,45589.95,1442.46,57.07,436.4,"Coins bounced 2-5%, ECB decision, BTC ETF outflows continue",46
+2026-12-17 14:03,1797516237761,43,Watch,news,60,45417.13,1444.28,56.9,436.9,Broad rebound after Wednesday's low; ECB decision and ETF outflows,51
+2026-12-17 15:04,1797519845722,45,Watch,news,60,46106.52,1487.85,57.72,442.9,Broad rebound after Wednesday's low; ECB decision and ETF outflows,56
+2026-12-17 16:04,1797523475884,47,Watch,news,60,45531.95,1466.7,57.13,440.5,All four coins bouncing 5-11% on chip rally; ETF outflows persist,59
+2026-12-17 17:04,1797527082025,50,Rough,news,60,45982.56,1487.85,57.83,443.1,"Sharp rebound after Wednesday's low; ECB hike, ETF outflows",69
+2026-12-17 18:04,1797530674638,52,Rough,news,60,46294.74,1492.97,58.44,445.4,"Broad rebound after Wednesday's dip, with ECB rate hike",56
+2026-12-17 19:07,1797534456708,53,Rough,news,60,46207.81,1487.77,57.92,445.3,"Broad rebound after Wednesday's low; ECB hike, ETF outflows",59
+2026-12-17 20:07,1797538071414,54,Rough,news,60,45826.28,1489.04,57.77,444.9,"All four coins rebounding after Wednesday's low; ECB hike, ETF outflows",59
+2026-12-17 21:08,1797541720318,55,Rough,news,59,46109.98,1491.38,58.03,447.1,Broad rebound after Wednesday's low; ECB hike and jobless data,46
+2026-12-17 22:08,1797545327756,55,Rough,news,59,45812.66,1488.53,57.78,445,"Broad rebound, ETH up 10%, ECB hike, post-quantum news",56
+2026-12-17 23:09,1797548941633,55,Rough,news,60,45527.14,1466.67,57.13,441.4,"Broad rebound with ECB hike; ETH up 8%, BTC up 3.4%",51
+2026-12-18 00:09,1797552572639,55,Rough,news,60,45155.1,1448.58,56.54,438.2,Broad rebound after Wednesday's low; ECB hike and ETF outflows,41
+2026-12-18 01:09,1797556174677,53,Rough,news,59,45295.56,1452.2,56.48,439,"Rebound after crash; ECB hike, ETF outflows, quantum roadmaps",41
+2026-12-18 02:09,1797559782936,52,Rough,calm,59,45004.98,1443.79,55.91,436.7,"Rebound after Wednesday's dip, no fresh scheduled events",14
+2026-12-18 03:09,1797563393585,48,Watch,calm,60,44494.45,1419.75,55.34,432.2,"Asia session, small moves, ETF flows near zero, no fresh events",12
+2026-12-18 04:14,1797567289854,44,Watch,news,59,44818.65,1431.08,55.7,434.1,BOJ hike is the one macro event; coins steady,39
+2026-12-18 05:15,1797570901971,43,Watch,news,60,44609.08,1426.07,55.51,432,BOJ hike and BTC ETF outflows; prices mixed,43
+2026-12-18 06:15,1797574512261,43,Watch,news,59,44930.61,1433.57,55.71,433.3,Bank of Japan hike fresh; BTC ETFs saw outflows,39
+2026-12-18 07:17,1797578240077,42,Watch,news,60,44857.05,1430.91,55.74,432.9,BOJ rate hike and small BTC ETF outflows; prices steady,36
+2026-12-18 08:17,1797581858665,42,Watch,news,60,44804.17,1431.33,55.53,432.6,"BoJ hike, bridge hacks, BTC ETF outflows; coins move little",43
+2026-12-18 09:17,1797585458859,42,Watch,news,60,44598.01,1430.4,55.3,432.2,"BoJ hike and bridge incidents, but coins move little",43
+2026-12-18 10:22,1797589344470,42,Watch,calm,60,44247.96,1425.53,54.96,430.1,"No big event; BTC and SOL slightly down, ETH up",14
+2026-12-18 11:22,1797592944821,39,Watch,calm,60,44631.02,1442.6,55.44,434.1,"BTC and SOL down about 2.6-2.8%, no major event",14
+2026-12-18 12:22,1797596548944,36,Watch,news,60,44533.19,1440.34,55.37,434.9,"BTC and SOL down about 3%, small ETF outflows, no big event",39
+2026-12-18 13:22,1797600163012,37,Watch,news,60,44038.19,1430,54.92,431.1,"BTC and SOL slipping; BTC ETFs out, no single shock",39
+2026-12-18 14:22,1797603770745,37,Watch,risk_off,60,44173.79,1432.14,55.01,430.8,"BTC down 2.4%, SOL 3.2%; Japan rate hike, record bearish positioning",51
+2026-12-18 15:27,1797607678199,39,Watch,news,59,45230.06,1479,56.03,439.3,"BoJ rate hike, BTC dipped under $44k, bearish positioning",43
+2026-12-18 16:28,1797611283849,40,Watch,news,59,45677.39,1498.9,56.71,442.1,"BoJ rate hike, BTC dipped under $44k, record bearish positioning",41
+2026-12-18 17:28,1797614895282,40,Watch,news,60,45365.58,1488.11,56.86,440.2,"Bank of Japan hike, BTC dip, ETH fork date set",53
+2026-12-18 18:28,1797618532589,40,Watch,news,60,45890.83,1504.72,57.68,444.5,Japan rate hike and quantum chatter; coins roughly flat,39
+2026-12-18 19:29,1797622153097,40,Watch,news,60,45750.43,1498.33,57.72,443.9,"BoJ rate hike, BTC dipped under $44K then reclaimed $45K",39
+2026-12-18 20:29,1797625757182,40,Watch,news,60,45675.58,1499.71,57.53,443.6,"BoJ rate hike, BTC dipped under $44K then reclaimed $45K",36
+2026-12-18 21:33,1797629634880,40,Watch,news,60,45624.89,1500.55,57.37,442.4,"Japan rate hike digested; high BTC leverage, quantum worries",36
+2026-12-18 22:33,1797633236125,39,Watch,news,59,45621.5,1512.68,57.68,442.5,"BoJ hike, high BTC leverage, quantum chatter; coins roughly flat",43
+2026-12-18 23:34,1797636847870,40,Watch,news,60,45759.61,1517.44,57.81,443,"Japan rate hike, BTC rebound above 45K, high leverage",43
+2026-12-19 00:34,1797640450549,41,Watch,calm,60,45995.59,1531.49,58.98,446.4,"Weekend, modest gains across coins, no major fresh events",14
+2026-12-19 01:34,1797644055759,38,Watch,calm,59,46734.3,1552.92,59.27,450.5,"Weekend, all four coins up together, no major crypto event",14
+2026-12-19 02:34,1797647670399,35,Watch,news,60,46927.66,1566.06,59.47,452.3,"Weekend rebound: all four up 4-10%, Japan hiked rates",46
+2026-12-19 03:34,1797651287785,37,Watch,news,60,46917.88,1557.51,59.52,451.1,All four coins up 4-9% on a weekend; no clear cause,46
+2026-12-19 04:34,1797654891926,39,Watch,news,59,47000.01,1558.03,59.92,452.8,"All four coins up 4-9% in a day, no clear catalyst",46
+2026-12-19 05:35,1797658505056,41,Watch,news,60,47017.62,1559.14,60.13,453.2,"Broad rebound: ETH +9.3%, SOL +8.4%, BTC +5.2%, BNB +4.7% in 24h",41
+2026-12-19 06:35,1797662127881,41,Watch,calm,60,46956.59,1564.82,60.18,453.1,"Weekend, no fresh events; all four coins bounced 5-9% in 24h",17
+2026-12-19 07:39,1797665980462,38,Watch,calm,60,47193.56,1570.97,60.17,455.6,"Weekend chatter, but all four coins rebounded 5-10% in 24h",14
+2026-12-19 08:42,1797669774388,36,Watch,news,60,47127.58,1577.68,60.5,456.1,"Weekend, but all four coins jumped 5-10% in 24h",46
+2026-12-19 09:42,1797673373363,38,Watch,news,60,47024.48,1568.01,60.23,455.9,All four coins bounced 5-10% on a weekend; weekly BTC ETF outflows,46
+2026-12-19 10:47,1797677273665,40,Watch,news,60,47027.35,1566.07,60.01,455.8,All four coins up 5-9% today; weekly BTC ETF outflows,46
+2026-12-19 11:51,1797681096945,41,Watch,news,60,47257.99,1566.14,60.44,455.7,All four coins up 5-9% on a weekend; ETF flows mixed,46
+2026-12-19 12:51,1797684697380,42,Watch,news,60,47219.99,1562.87,60.29,454.9,All four coins up 5-9% on a weekend; weekly BTC ETF outflows,51
+2026-12-19 13:51,1797688298755,44,Watch,news,60,47297.14,1563.31,60.28,455.2,All four coins up 6-10% in 24h; weekly BTC ETF outflows,51
+2026-12-19 14:51,1797691912142,45,Watch,news,60,47351.05,1562.48,60.41,456.5,All four up 4-8% today; weekly BTC ETF outflows,36
+2026-12-19 15:53,1797695632423,44,Watch,calm,60,47385.95,1565.66,60.39,456.5,Weekend; coins up 4-8% but no market-wide news event,14
+2026-12-19 16:54,1797699256602,41,Watch,calm,60,47218.03,1563.6,60.24,455.6,"Weekend, all four coins up 3-6%, no major news event",12
+2026-12-19 17:54,1797702858889,38,Watch,calm,60,46818,1544.47,59.53,450.9,"Weekend, all four coins up 2-4%, no fresh events",12
+2026-12-19 20:52,1797713544687,30,Watch,calm,60,47042.95,1550.15,59.94,453.2,"Weekend, all four coins up 2-5%, no fresh market events",12
+2026-12-19 21:57,1797717423521,28,Calm,calm,59,47223.28,1562.06,60.39,454.9,"Weekend, all four coins up 2-3%, no fresh market events",10
+2026-12-19 22:57,1797721022180,26,Calm,calm,59,47182.27,1562.15,60.2,454.8,"Weekend, no fresh events; all four coins up 2.6-4.1%",12
+2026-12-19 23:57,1797724623782,25,Calm,calm,60,47103.63,1565.41,60.31,454.4,"Weekend, mostly chatter; all four coins up 2.5-4.5%",12
+2026-12-20 01:02,1797728524792,23,Calm,calm,60,47028.36,1565.68,60.28,453.9,"Weekend, modest gains, no fresh market-moving events",10
+2026-12-20 02:02,1797732125445,22,Calm,calm,60,46942.63,1561.46,59.99,452.7,"Weekend, coins flat, only chatter and minor incidents elsewhere",9
+2026-12-20 03:02,1797735725134,21,Calm,calm,59,46606.92,1549.12,59.45,449.7,"Weekend, small moves, no fresh market-wide events",11
+2026-12-20 04:02,1797739325557,20,Calm,calm,60,46467.51,1546.89,59.42,450,"Quiet Sunday, coins slightly down, only chatter and proposals",11
+2026-12-20 05:07,1797743224305,19,Calm,calm,59,46378.41,1544.34,59.35,449.8,"Weekend, small dips, no fresh market-wide event",12
+2026-12-20 06:07,1797746828198,18,Calm,calm,59,46533.72,1548.24,59.46,450.7,"Weekend, coins down about 1% together, no fresh market events",14
+2026-12-20 07:07,1797750444242,17,Calm,calm,60,46469.68,1544.44,59.47,450.4,Weekend; all four down about 1%; weekly ETF outflows,16
+2026-12-20 08:07,1797754042307,17,Calm,calm,59,46547.74,1551.74,59.71,451.1,"Weekend, all four coins down 1-2%, no fresh market-wide event",14
+2026-12-20 09:11,1797757860861,17,Calm,calm,59,46422.09,1547.4,59.59,451.2,"Weekend, coins down about 1%, no fresh market events",14
+2026-12-20 10:11,1797761467092,16,Calm,calm,59,46442.14,1550.41,59.71,451.3,"Weekend, no fresh events; coins down about 1% together",12
+2026-12-20 11:11,1797765071573,16,Calm,calm,60,46416.93,1547.05,59.71,450.9,"Sunday, coins down 0.4-1.6%, only chatter and proposals",11
+2026-12-20 12:11,1797768668115,15,Calm,calm,59,46473,1552.32,59.94,451.4,"Weekend, mild dip across all four coins, mostly chatter",11
+2026-12-20 13:13,1797772438901,15,Calm,calm,59,47135.09,1568.52,60.95,454.2,"Weekend, flat prices, only chatter and promo posts",9
+2026-12-20 14:14,1797776060153,14,Calm,calm,60,46536.35,1539.75,60.38,451,"Sunday, mostly chatter; BTC and ETH down about 1.6%",11
+2026-12-20 15:17,1797779844185,14,Calm,calm,60,46328.99,1529.78,60.14,449.1,"Weekend, all four coins down about 2%, no fresh events.",16
+2026-12-20 16:17,1797783444724,14,Calm,calm,60,46467.86,1536.61,59.81,449.9,"Weekend, coins down about 1-1.6%, no fresh market events",13
+2026-12-20 17:21,1797787309989,14,Calm,calm,60,46764.13,1547.06,60.17,451.9,"Quiet Sunday; coins within 0.6% of flat, only chatter",9
+2026-12-20 18:21,1797790912132,14,Calm,calm,60,46789.95,1545.21,60.07,451.9,"Weekend, coins flat, only chatter and quantum roadmap posts",11
+2026-12-20 19:26,1797794811897,13,Calm,calm,60,46859.2,1552.74,60.38,453.4,"Weekend, coins flat, only chatter and routine posts",9
+2026-12-20 20:26,1797798414336,13,Calm,calm,60,46848.39,1554.77,60.43,453.7,"Quiet Sunday, coins flat, only chatter and routine updates",9
+2026-12-20 21:31,1797802315250,12,Calm,calm,60,46656.15,1548.32,60.04,452.8,"Weekend, small dips, only small exploits and chatter",11
+2026-12-20 22:36,1797806213857,12,Calm,calm,60,46016.91,1523.15,58.67,447,"Weekend, all four coins down about 2%, no major event",16
+2026-12-20 23:36,1797809815205,13,Calm,calm,59,46315.47,1537.46,59.31,450.5,"Weekend, all four coins down about 1-2%, no big event",18
+2026-12-21 00:38,1797813496810,13,Calm,calm,60,46188.04,1529.85,59.15,449.7,"Quiet Asia session; all four coins slightly down, no major event",14
+2026-12-21 01:43,1797817386273,14,Calm,calm,60,45951.61,1516.9,58.85,447.2,All four coins down 1-3% together; no major scheduled event,16
+2026-12-21 02:48,1797821285974,14,Calm,calm,59,45782.95,1504.72,58.86,445.4,"Asia session Monday; all four coins slightly down, no major event",14
+2026-12-21 03:48,1797824924743,14,Calm,calm,60,45557.14,1503.4,59,444.7,"Small dip in all four; bridge hacks, weekly ETF outflows",14
+2026-12-21 04:51,1797828718773,14,Calm,calm,60,45677.69,1509.36,59.22,445.9,"Mild dip in all four coins, no big market event",14
+2026-12-21 05:56,1797832605200,14,Calm,calm,60,45759.4,1514.06,59.3,445.8,"Small dip in BTC, ETH, BNB; no real news",11
+2026-12-21 06:56,1797836197788,14,Calm,calm,59,45876.66,1518.99,59.24,447,"Monday Asia session, mild dip across coins, no fresh events",9
+2026-12-21 07:56,1797839798222,13,Calm,calm,60,45977.15,1523.98,59.18,447.4,"Small dip in all four coins, no big news event",10
+2026-12-21 08:58,1797843484956,13,Calm,calm,60,45467.74,1497.81,58.12,442.1,All four coins down 2-3.5% together; no crypto-specific event,14
+2026-12-21 09:58,1797847119637,13,Calm,calm,60,45327.37,1496.67,58.07,443.4,All four coins down 2-3%; no crypto-specific event behind it,14
+2026-12-21 11:03,1797851019794,13,Calm,news,60,45097.62,1491.1,57.82,441,"All four coins down 2-4%; ETF outflows, inflation data and options expiry ahead",49
+2026-12-21 12:03,1797854618622,19,Calm,news,60,45133.5,1496.7,57.9,441.5,"All four coins down 2-3.5%; ETF outflows, inflation data ahead",43
+2026-12-21 13:03,1797858220696,25,Calm,news,60,45119.23,1489.77,57.73,439.6,All four coins down 2.5-4.4% on ETF outflows; data ahead,46
+2026-12-21 14:04,1797861852996,29,Calm,news,60,45302.39,1492.63,57.89,439.9,"All four coins down 2.6-4.3%; ETF outflows, inflation data ahead",41
+2026-12-21 15:05,1797865522920,32,Watch,news,60,45031.14,1477.88,57.63,438.7,All four coins down 2-4% as weekend rally fades,49
+2026-12-21 16:06,1797869175307,36,Watch,news,59,45160.01,1479.06,57.68,440.4,"All four coins down 2-4%; BTC under $45k, ETF outflows",51
+2026-12-21 17:06,1797872777273,39,Watch,risk_off,60,45147.65,1483.28,57.62,440.5,"All four coins down 2.5-4.3%; BTC under $45k, ETF outflows return",46
+2026-12-21 18:06,1797876380691,41,Watch,risk_off,60,44884,1480.76,57.25,439,All four coins down 3-5% on rate fears and Iran tensions,59
+2026-12-21 19:11,1797880278858,45,Watch,risk_off,60,44831.33,1480.19,57.41,438.9,All four coins down 3-5%; BTC near $45K on rate-hike fears,59
+2026-12-21 20:12,1797883964505,48,Watch,risk_off,60,44809.08,1477.51,57.17,438.7,"All four coins down 3-6% on Iran tension, rate-hike worries",59
+2026-12-21 21:12,1797887556627,50,Rough,risk_off,60,44934.74,1476.44,57.38,438.9,All four coins down 2.7-4.6%; BTC near $45K on rate fears,51
+2026-12-21 22:12,1797891167077,50,Rough,risk_off,60,44977.48,1478.52,57.72,440.1,All four down 2-4% on Iran tensions and rate-hike worries,46
+2026-12-21 23:16,1797894973691,50,Rough,risk_off,59,45088.33,1482.63,58.03,441.4,"All four coins down 2-3.5% on Iran tension, rate-hike fears",46
+2026-12-22 00:16,1797898567550,49,Watch,risk_off,59,44995.98,1484.12,58.07,441.3,"All four coins down 2-3%; Iran tensions, rate hike worries",48
+2026-12-22 01:16,1797902168686,49,Watch,risk_off,60,44965.23,1483.35,57.68,440.6,"All four coins down 1-2%; Iran tensions, rate hike worries",45
+2026-12-22 02:21,1797906068799,49,Watch,calm,60,45113.07,1488.49,57.5,441.7,"All four coins down 1.6-2.8%, within typical moves; no big event",16
+2026-12-22 03:26,1797909967282,45,Watch,calm,60,45641.35,1506.23,58.02,446,"Quiet Asia session, small moves, only routine ETF flows and chatter",11
+2026-12-22 04:26,1797913567693,41,Watch,calm,59,45787.51,1504.17,58.07,446.1,"Quiet Asia session, small moves, only routine flows and chatter",11
+2026-12-22 05:31,1797917465945,38,Watch,news,60,44899.5,1465.36,56.94,439.1,All four coins slightly down; BTC ETF outflows of $216.6M,39
+2026-12-22 06:31,1797921068182,38,Watch,news,60,44864.6,1459.94,56.87,438.8,"All four coins down 2-4%, BTC ETF outflows, no crypto event",43
+2026-12-22 07:34,1797924882906,39,Watch,risk_off,60,44957.32,1454.71,57.01,439.1,All four coins down 2-4%; BTC ETFs lost $217M,49
+2026-12-22 08:36,1797928589065,40,Watch,calm,60,45390,1463.19,57.26,442.1,"Quiet Europe session; ETH down 2.9%, BTC ETF outflows",12
+2026-12-22 09:36,1797932190682,37,Watch,calm,60,45445.53,1469.13,57.54,443.4,"Quiet Europe session; BTC ETF outflows modest, coins flat",12
+2026-12-22 10:40,1797936032064,34,Watch,calm,60,45707.31,1481.13,57.93,446,Coins within 1% of yesterday; only chatter and routine flows,12
+2026-12-22 11:44,1797939896812,31,Watch,news,60,45453.77,1473.85,57.62,444.1,BTC ETF outflows and a Korean treasury selling; prices mostly flat.,39
+2026-12-22 12:44,1797943499346,29,Calm,calm,60,45324.32,1466.78,57.38,443,"Quiet Europe session; ETF outflows and chip-bill chatter, no major event.",12
+2026-12-22 13:49,1797947398751,31,Watch,news,60,45162.59,1465.09,57.2,441.5,BTC ETF outflows and a Korean treasury selling; prices roughly flat,39
+2026-12-22 14:51,1797951083659,33,Watch,news,60,45515.16,1478.2,57.66,444.5,"BTC near worst quarter since 2022; ETF outflows, Kraken disruption",43
+2026-12-22 15:51,1797954683954,35,Watch,risk_off,60,45617.51,1479.56,57.77,444.4,"BTC near $45K, worst quarter since 2022, ETF outflows continue",41
+2026-12-22 16:51,1797958283751,36,Watch,calm,60,45394.14,1470.35,57.46,441.9,Sideways holiday range; BTC ETF outflows and Bitmax sale are background.,12
+2026-12-22 17:51,1797961886292,37,Watch,news,60,45186.17,1466.44,57.17,441,"BTC range-bound after crash; ETF outflows, US inflation data awaited",39
+2026-12-22 18:56,1797965785555,34,Watch,calm,60,45273.96,1473.65,57.38,442.4,Sideways holiday range; ETF outflows and inflation data pending,14
+2026-12-22 20:00,1797969622066,32,Watch,calm,60,45456.54,1482.68,58.04,445.3,Sideways range into holidays; ETF outflows and Korean sale chatter,14
+2026-12-22 21:03,1797973435722,30,Watch,news,60,47107.84,1527.78,59.81,455.7,All four coins up 3-5% after crash; ETF outflows continue,43
+2026-12-22 22:08,1797977331405,33,Watch,news,60,48284.4,1560.44,61.49,465,All four coins up 5-7% after a crash; ETF outflows continue,51
+2026-12-22 23:12,1797981129774,37,Watch,news,60,48373.43,1557.11,61.12,463.3,All four coins up 5-7% after crash; BTC rally partly faded,59
+2026-12-23 00:17,1797985027567,41,Watch,news,60,47821.64,1539.01,60.23,460,All four coins up 4-6% after a BTC rally; ETF outflows continue,56
+2026-12-23 01:17,1797988628147,44,Watch,news,60,47437.93,1525.7,59.22,455.9,"Broad rebound: BTC +5.5%, ETH +2.8%, SOL +2.6%, BNB +3.4%",46
+2026-12-23 02:17,1797992227608,44,Watch,news,60,47059.46,1517.61,58.64,451.9,BTC jumped 4% on quantum notes; ETF outflows continue,46
+2026-12-23 03:17,1797995827755,45,Watch,news,60,47259.99,1523.91,58.74,450.5,BTC up 3.4%; ETH fork date set; quantum chatter,41
+2026-12-23 04:17,1797999428118,44,Watch,calm,60,47057.04,1517.58,58.48,449,Quiet Asia session; BTC up 2.6% on quantum-notes chatter,12
+2026-12-23 05:17,1798003028755,44,Watch,news,60,47185.48,1523.31,58.51,450.3,"BTC up 3.5%, ETF outflows, Ethereum fork date set",39
+2026-12-23 06:22,1798006928773,43,Watch,news,60,47244.22,1525.74,58.59,450.6,"All four coins up; BTC rebound after AI post-quantum notes, ETF outflows",53
+2026-12-23 07:22,1798010529193,45,Watch,news,60,47479.06,1529.83,59.01,452.4,"All four coins up 3-6%; Anthropic BTC post-quantum notes, ETH fork set",53
+2026-12-23 08:22,1798014174764,47,Watch,news,60,47261.6,1521.01,59.16,450.7,"All four up 2.5-5%; BTC rallied on post-quantum news, ETH fork set",46
+2026-12-23 09:27,1798018026053,47,Watch,news,60,47236.86,1520.99,58.94,451.8,"All four coins up; ETH fork date set, BTC rallied on quantum note",43
+2026-12-23 10:31,1798021900301,47,Watch,news,60,47280.07,1519.35,59.19,450.6,BTC up 4% on quantum review; ETF outflows small,46
+2026-12-23 11:35,1798025737399,46,Watch,news,60,47196.57,1517.68,59.06,450.7,"BTC rallied toward $49K on quantum review, then pared; ETF flows slightly negative",41
+2026-12-23 12:38,1798029507620,46,Watch,news,60,47357.39,1524.31,59.36,452.5,"Quantum-upgrade headlines lifted BTC; all four up, ETFs slightly out",43
+2026-12-23 13:41,1798033286749,45,Watch,news,60,46987.83,1509.52,58.65,449.5,"All four coins up; BTC spiked on quantum review, then pared",39
+2026-12-23 14:41,1798036885746,45,Watch,news,60,46405.04,1489.8,58.31,446.6,BTC up 2% on quantum review; inflation data fresh,43
+2026-12-23 15:43,1798040610466,45,Watch,news,60,46339.71,1489.27,58.19,447,"BTC spiked to $49K on quantum news, then pared; ETF outflows",43
+2026-12-23 16:44,1798044285427,45,Watch,news,60,46815.02,1504.68,58.71,449.5,"All four coins up; BTC jumped on quantum review, hot inflation",43
+2026-12-23 17:48,1798048082806,44,Watch,news,60,47052.51,1515.05,59.07,451.5,"Hot PCE, rate hike odds, BTC swung from $49K to $46K",63
+2026-12-23 18:48,1798051681306,47,Watch,news,60,46964.49,1512.67,59.62,453,"Hot PCE inflation, hike bets; coins up 2-4% after quantum rally",59
+2026-12-23 19:48,1798055324116,50,Rough,news,60,47103.31,1515.27,59.34,453.7,"Hot PCE, rate hike bets and ETF outflows; coins still up",49
+2026-12-23 20:52,1798059173250,51,Rough,news,60,47070.55,1519.57,59.25,453.8,"Hot PCE, 85% January hike odds, ETF outflows; coins flat",53
+2026-12-23 21:54,1798062871321,51,Rough,risk_off,60,46961.77,1517.52,58.81,453.3,All four coins down 2-4% after hot PCE and ETF outflows,53
+2026-12-23 22:54,1798066473462,51,Rough,risk_off,60,46950.03,1515.56,58.75,452.9,"All four coins down 3-5% after hot inflation, rate hike bets",53
+2026-12-23 23:59,1798070371923,52,Rough,news,60,47051.79,1525.91,59.2,453.9,All four coins down 1-2%; hot inflation lifts rate hike bets,53
+2026-12-24 00:59,1798073984551,52,Rough,news,60,47028.78,1525.56,58.95,452.9,"Hot inflation, rate-hike bets; coins slightly down together",38
+2026-12-24 01:59,1798077572809,51,Rough,news,60,47093.67,1530.49,59.07,453.4,"Rate-hike bets and ETF outflows, but coins move little",45
+2026-12-24 02:59,1798081172650,50,Rough,news,60,47163.59,1534.38,59.12,453.9,"Rate-hike odds and ETF outflows, but coins barely moved",41
+2026-12-24 03:59,1798084773813,49,Watch,news,60,47172.94,1529.99,59.11,453.2,"Hot inflation, rate-hike bets and ETF outflows; coins only slightly up",39
+2026-12-24 04:59,1798088378848,48,Watch,news,60,47212.62,1532.07,59.15,453.8,"Rate-hike odds and ETF outflows, but coins flat today",39
+2026-12-24 06:04,1798092275971,47,Watch,news,60,47684.58,1543.14,59.56,457.5,Rate-hike odds and December ETF outflows; coins up about 1-2%,36
+2026-12-24 07:04,1798095878245,46,Watch,calm,60,47687.8,1542.07,59.61,457.1,"Quiet Europe session, small gains, no major events",7
+2026-12-24 08:04,1798099478818,42,Watch,calm,60,47964.89,1557.92,59.97,460.5,"Quiet Europe session, coins up 1-2%, no fresh market events",9
+2026-12-24 09:09,1798103341319,38,Watch,calm,60,48089.86,1567.83,60.15,462.6,"Thursday Europe session, all four coins mildly up, no major events",10
+2026-12-24 10:10,1798107031301,35,Watch,calm,60,48233.33,1571.26,60.52,462.7,"Coins up 2-3%, trade truce extended, no crypto-specific shocks",9
+2026-12-24 11:11,1798110678604,32,Watch,calm,60,48218.91,1563.11,60.49,461.4,All four coins up 2-3%; trade truce eased tariff fears.,12
+2026-12-24 12:12,1798114361691,29,Calm,calm,60,48304.92,1562.74,60.58,462.8,Quiet Christmas Eve; all four coins up about 2-2.6%,9
+2026-12-24 13:12,1798117962163,27,Calm,calm,60,48592.19,1569.49,60.58,463.9,All four coins up 2.5-3.1% on trade truce; no crypto event,10
+2026-12-24 14:14,1798121696091,25,Calm,calm,60,48577.87,1571.88,60.66,464.4,"All four coins up 3-4%, within normal daily range; holiday chatter",12
+2026-12-24 15:16,1798125380022,24,Calm,news,60,49400.74,1583.33,61.67,468.3,"All four coins up 5-7% in 24h, rebound with trade truce",46
+2026-12-24 16:16,1798128979409,23,Calm,calm,59,49779.95,1586.16,61.81,469.6,"All four coins up 4-6%; trade truce, no crypto shock",20
+2026-12-24 17:16,1798132581567,27,Calm,news,60,49837.85,1582.58,61.42,468.6,All four coins up 4-6% on US-China trade truce; thin Christmas trading,43
+2026-12-24 18:21,1798136481072,27,Calm,calm,59,49033.45,1561.86,60.83,463.3,Christmas Eve chatter; all four coins up 2.7-4.5%,12
+2026-12-24 19:21,1798140083931,25,Calm,calm,59,48439.71,1537.67,60.01,458.9,Christmas Eve chatter; BTC up 3% on eased tensions,10
+2026-12-24 20:21,1798143685040,23,Calm,calm,60,48335.78,1535.58,59.87,457.5,"Christmas Eve chatter, coins up 1-2.5%, no major scheduled events",10
+2026-12-24 21:21,1798147286031,22,Calm,calm,60,48443.16,1543.66,60.13,458.8,"Christmas Eve chatter; all four coins up 1-3%, no real events",9
+2026-12-24 22:21,1798150886333,21,Calm,calm,60,49120.36,1562.67,61.03,463.2,Christmas Eve chatter; BTC up 3.9% on eased trade tensions,9
+2026-12-24 23:26,1798154786853,19,Calm,calm,60,49133.06,1559.29,61.07,462.8,"Christmas Eve lull; all four coins up 2-4%, no crypto event",9
+2026-12-25 00:26,1798158385825,18,Calm,calm,60,49242.82,1559.68,61.2,463.3,"Christmas holiday chatter; coins up 2-4%, no market-wide event",9
+2026-12-25 01:31,1798162283937,17,Calm,calm,60,49329.66,1562.48,61.23,463.3,"Christmas holiday, only chatter; all four coins up 2-5%",9
+2026-12-25 02:31,1798165887625,16,Calm,calm,60,49563.9,1569.15,61.55,464.5,Christmas lull; all four coins up 2-5% on easing tensions,10
+2026-12-25 03:31,1798169486690,15,Calm,calm,60,49267.56,1561.85,61.28,464.3,"Christmas, Asia session, chatter only; all four coins up 2-5%",9
+2026-12-25 04:31,1798173087898,15,Calm,calm,60,49382.25,1566.94,61.58,465.3,"Christmas chatter; all four coins up 2-4.5%, no real event",12
+2026-12-25 05:36,1798176987029,14,Calm,calm,60,49773.13,1576.45,61.75,467.8,"Christmas Friday, Asia session, only holiday chatter and routine ETF flows",9
+2026-12-25 06:36,1798180587790,14,Calm,calm,59,49761.09,1573.94,61.79,468.5,"Christmas chatter, small ETF inflows, no fresh market events",9
+2026-12-25 07:36,1798184188920,13,Calm,calm,59,49597.69,1569.98,61.53,466.3,Christmas chatter and small ETF inflows; no fresh events,6
+2026-12-25 08:36,1798187790368,12,Calm,calm,60,49822.71,1583.61,61.83,469.3,"Christmas holiday chatter, ETF inflows, no fresh market events",6
+2026-12-25 09:40,1798191654272,12,Calm,calm,60,50243.82,1595.27,62.07,470.2,"Christmas chatter, ETF inflows return, no fresh events",7
+2026-12-25 10:42,1798195321691,11,Calm,calm,60,50536.52,1618.25,62.5,474.6,"Christmas chatter, ETF inflows return, all four coins up 2.7-4.5%",10
+2026-12-25 11:44,1798199047168,11,Calm,calm,59,50338.94,1608.88,62.39,471.9,"Christmas chatter; all four coins up 2-4%, ETF inflows",9
+2026-12-25 12:47,1798202855545,11,Calm,calm,60,50279.85,1609,62.28,472.1,"Christmas chatter; coins up 2-4%, ETF inflows return",12
+2026-12-25 13:52,1798206722330,11,Calm,calm,60,49740.94,1588.49,61.63,468.5,"Christmas chatter, mild gains, ETF inflows return",10
+2026-12-25 14:53,1798210430107,11,Calm,calm,59,49516.13,1580.05,61.18,466.6,"Christmas chatter, BTC up about 1%, ETF inflows returned",7
+2026-12-25 15:56,1798214201852,10,Calm,calm,59,49363.89,1570.44,60.88,464.9,"Christmas chatter, coins flat, ETF inflows returned quietly",6
+2026-12-25 16:59,1798217987667,10,Calm,calm,59,49542.43,1578.58,61.06,467,"Christmas chatter, coins within 0.8% of yesterday, no fresh events",7
+2026-12-25 18:03,1798221825186,9,Calm,calm,60,49378.16,1570.99,60.84,465.1,"Christmas chatter, coins flat within 0.3%, ETF inflows modest",7
+2026-12-25 19:04,1798225499189,9,Calm,calm,59,49465.67,1576.05,61.04,466,"Christmas chatter, modest gains, ETF inflows returned",9
+2026-12-25 20:07,1798229275753,9,Calm,calm,60,49465.67,1577.39,60.97,465,"Christmas chatter, mild gains, ETF inflows returned; no fresh events",9
+2026-12-25 21:09,1798232974272,9,Calm,calm,59,49479.27,1575.73,60.94,465.4,"Christmas chatter; coins up 1-2%, ETF inflows returned",7
+2026-12-25 22:14,1798236840196,9,Calm,calm,59,50090.6,1600.21,61.62,468.9,"Christmas chatter; all four coins up 2-3%, ETF inflows return",12
+2026-12-25 23:18,1798240707252,9,Calm,calm,60,49969.24,1591.71,61.46,468.4,"Christmas chatter, small gains, ETF inflows back; one ETH validator story",9
+2026-12-26 00:18,1798244309369,9,Calm,calm,60,49800.85,1584.64,61.24,466.9,"Weekend after Christmas, mild gains, no major events",9
+2026-12-26 01:18,1798247910358,9,Calm,news,60,49918.01,1588.04,61.28,467.2,"Weekend lull, but Lido validator breach is fresh",36
+2026-12-26 02:23,1798251822106,9,Calm,calm,60,50046.89,1590.54,61.26,467.1,"Holiday weekend chatter; coins up slightly, one ETH validator incident.",10
+2026-12-26 03:23,1798255420228,9,Calm,calm,60,49486.56,1572.88,60.58,464.3,"Christmas weekend chatter; small moves, one ETH staking breach",9
+2026-12-26 04:28,1798259310951,9,Calm,calm,59,48839.45,1555.05,59.62,459.3,"Weekend after Christmas; mostly holiday chatter, coins down slightly.",9
+2026-12-26 05:28,1798262917788,9,Calm,calm,60,48974.8,1559.93,59.84,461.8,"Weekend; all four coins slightly down, no market-wide event",13
