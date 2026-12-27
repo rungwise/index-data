@@ -622,3 +622,26 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-26 03:23,1798255420228,9,Calm,calm,60,49486.56,1572.88,60.58,464.3,"Christmas weekend chatter; small moves, one ETH staking breach",9
 2026-12-26 04:28,1798259310951,9,Calm,calm,59,48839.45,1555.05,59.62,459.3,"Weekend after Christmas; mostly holiday chatter, coins down slightly.",9
 2026-12-26 05:28,1798262917788,9,Calm,calm,60,48974.8,1559.93,59.84,461.8,"Weekend; all four coins slightly down, no market-wide event",13
+2026-12-26 06:28,1798266514389,10,Calm,calm,59,48969.68,1559.26,59.88,462.6,Weekend holiday chatter; coins down 1-3% with no fresh events.,12
+2026-12-26 07:33,1798270416000,10,Calm,calm,60,49046.9,1560.55,59.78,463.7,"Weekend, holiday chatter, small dips; Lido breach is the one watch item",9
+2026-12-26 08:38,1798274309225,10,Calm,calm,60,49119.31,1566.52,59.95,464.5,"Weekend after Christmas; mild dip, mostly holiday chatter",9
+2026-12-26 09:42,1798278130458,10,Calm,calm,59,48999.65,1565.24,59.98,463.6,"Weekend, holiday chatter; all four coins slightly down together",14
+2026-12-26 10:42,1798281761577,11,Calm,calm,60,49026.36,1566.27,59.78,464.1,"Weekend, holiday chatter; all four coins down 2-4% together",14
+2026-12-26 11:42,1798285361527,12,Calm,calm,59,49252.22,1572.62,59.93,465.5,"Weekend after Christmas; mild dip across all four coins, no big event.",12
+2026-12-26 12:47,1798289263379,12,Calm,calm,59,49266.95,1573.2,59.94,466.3,"Weekend after Christmas, all four coins slightly down, no big event",14
+2026-12-26 13:52,1798293125867,12,Calm,calm,59,49398.6,1576.91,60.24,466.5,"Weekend, holiday chatter, coins down only slightly",6
+2026-12-26 14:55,1798296951252,11,Calm,calm,59,49364.3,1576.78,60.12,466.5,"Weekend after Christmas, only chatter, coins roughly flat",7
+2026-12-26 15:55,1798300551733,11,Calm,calm,59,49364.19,1575.36,60.07,466.6,"Weekend holiday lull, coins flat, no fresh market events",7
+2026-12-26 17:00,1798304450589,11,Calm,calm,59,49381.52,1578.11,60.18,466.3,"Weekend holiday lull; coins flat, only an ETH validator story",9
+2026-12-26 18:03,1798308190429,10,Calm,calm,59,49444.92,1580.56,60.13,467.1,"Weekend holiday lull; coins within 1.3% of flat, chatter only.",9
+2026-12-26 19:03,1798311791135,10,Calm,calm,59,49584.99,1582.44,60.38,467.5,"Quiet Christmas weekend, thin volume, coins barely moved",7
+2026-12-26 20:03,1798315397947,10,Calm,calm,60,49453.35,1580.45,60.29,467.1,"Quiet holiday weekend, small moves, one ETH staking incident",10
+2026-12-26 21:03,1798319003722,10,Calm,calm,60,49399.01,1577.53,60.24,466.7,"Holiday weekend, thin volume, mostly chatter; ETH validator story",10
+2026-12-26 22:03,1798322598590,10,Calm,calm,60,49354.74,1577.76,60.09,466.5,"Holiday weekend chatter; coins down only slightly, one ETH incident",12
+2026-12-26 23:03,1798326195216,10,Calm,calm,60,49338.34,1577.67,60.06,466.8,"Weekend holiday lull, small dips, no fresh market events",9
+2026-12-27 00:08,1798330094492,10,Calm,calm,60,49338.68,1579.7,59.96,467.5,"Quiet holiday weekend; chatter only, coins near flat to slightly down.",9
+2026-12-27 01:13,1798333993798,10,Calm,calm,59,49241.27,1577.82,59.72,466.5,"Weekend holiday lull, chatter only, BTC -1.2%, SOL -2.4%",9
+2026-12-27 02:13,1798337597222,10,Calm,calm,60,49197.97,1577.92,59.63,466.2,"Weekend after Christmas; chatter only, coins down slightly.",9
+2026-12-27 03:13,1798341198524,10,Calm,calm,60,49255.8,1577.53,59.73,466.4,"Quiet Sunday after Christmas; only chatter, coins within normal ranges.",7
+2026-12-27 04:18,1798345096575,10,Calm,calm,60,49336.17,1580.08,59.95,468.1,"Weekend after Christmas, thin volume, coins up 0.3-1.7%.",9
+2026-12-27 05:18,1798348703047,10,Calm,calm,60,49206.84,1577.44,59.89,467.6,"Weekend, thin holiday volume, coins up about 0.2-1.3%",9
