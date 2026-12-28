@@ -645,3 +645,27 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-27 03:13,1798341198524,10,Calm,calm,60,49255.8,1577.53,59.73,466.4,"Quiet Sunday after Christmas; only chatter, coins within normal ranges.",7
 2026-12-27 04:18,1798345096575,10,Calm,calm,60,49336.17,1580.08,59.95,468.1,"Weekend after Christmas, thin volume, coins up 0.3-1.7%.",9
 2026-12-27 05:18,1798348703047,10,Calm,calm,60,49206.84,1577.44,59.89,467.6,"Weekend, thin holiday volume, coins up about 0.2-1.3%",9
+2026-12-27 06:23,1798352604153,9,Calm,calm,60,49260.28,1577.94,59.94,468.1,"Quiet holiday weekend, thin volume, only chatter and small moves",6
+2026-12-27 07:23,1798356199533,9,Calm,calm,60,49607.74,1588.62,60.27,470.5,"Quiet Sunday, mild gains, only chatter and minor hacks",8
+2026-12-27 08:23,1798359799923,9,Calm,calm,60,49683.14,1595.34,60.34,470.7,"Sunday, quiet holiday chatter, all four coins up 0.7-1.7%",6
+2026-12-27 09:23,1798363400296,9,Calm,calm,60,49879.37,1600.01,60.62,470.4,"Weekend, holiday chatter, all four coins up gently.",6
+2026-12-27 10:23,1798367003155,8,Calm,calm,60,49792.07,1594.07,60.36,469.6,"Weekend, thin holiday volume, only chatter and minor security stories",6
+2026-12-27 11:23,1798370613168,8,Calm,calm,60,49762.19,1593.93,60.33,469.7,Thin holiday volume; all four coins up slightly,13
+2026-12-27 12:23,1798374205967,9,Calm,calm,60,49841,1593.19,60.36,469.6,"Weekend, thin volume, mild gains, no market-wide events.",11
+2026-12-27 13:23,1798377805890,9,Calm,calm,60,49861.61,1594.34,60.53,469.2,"Weekend, thin holiday volume, only chatter; all four coins up under 1%.",8
+2026-12-27 14:23,1798381408793,9,Calm,calm,60,49734.93,1590.96,60.33,469.5,"Weekend, thin holiday volume, all four coins up under 1%",8
+2026-12-27 15:23,1798385011576,9,Calm,calm,60,49909.03,1595.59,60.55,469.6,"Weekend, thin volume, all four coins up about 0.5-1%.",8
+2026-12-27 16:28,1798388912591,9,Calm,calm,60,49882.39,1595.58,60.63,469.2,"Sunday, thin holiday volume, only chatter; all four coins up about 1%.",8
+2026-12-27 17:33,1798392814797,9,Calm,calm,60,49921.3,1598.21,60.58,469.4,"Weekend, thin holiday volume, no fresh market events",8
+2026-12-27 18:33,1798396424230,9,Calm,calm,60,50175.98,1606.87,61.04,471.6,"Weekend, thin holiday volume, all four coins up about 1%",12
+2026-12-27 19:33,1798400015058,9,Calm,calm,60,50240.08,1610.78,61.25,472.4,"Weekend, thin holiday volume, all four coins up about 1-2%.",8
+2026-12-27 20:33,1798403615610,9,Calm,calm,60,50283.39,1609.47,61.08,471.6,"Weekend, thin holiday volume, all four coins up 1-2%.",9
+2026-12-27 21:33,1798407217045,9,Calm,calm,60,49608.55,1585.61,60.32,467.3,"Weekend, thin volume, only chatter; all four coins up about 1%.",8
+2026-12-27 22:38,1798411117501,9,Calm,calm,60,49441.7,1579.3,59.91,465.1,"Weekend, thin volume, coins up under 1%, only chatter",8
+2026-12-27 23:38,1798414718449,8,Calm,calm,60,49201.4,1575.2,59.6,463.5,"Quiet Sunday, thin holiday volume, all four coins near flat.",8
+2026-12-28 00:43,1798418619065,8,Calm,calm,60,49116.6,1574.2,59.65,464.3,"Quiet Asia session, thin holiday volume, all four coins down under 1%.",8
+2026-12-28 01:48,1798422517346,8,Calm,calm,60,48810.16,1564.13,59.38,461.8,"Thin holiday trading, small dips, no market-wide event",9
+2026-12-28 02:48,1798426118330,8,Calm,calm,59,48522.42,1558.68,59.22,460.2,"Thin holiday volume, all four coins slightly down, no major events.",11
+2026-12-28 03:48,1798429729884,9,Calm,calm,60,48629.4,1565.64,59.44,461.4,Thin holiday volume; all four coins down about 1%,15
+2026-12-28 04:48,1798433320917,10,Calm,calm,60,48313.53,1555.69,59.09,458.6,"Thin holiday volume, all four coins down 1-2%, no big event.",13
+2026-12-28 05:48,1798436920721,10,Calm,calm,60,48364.79,1555.99,59.13,459,"Thin holiday volume, all four coins down 1-2%, no major events.",12
