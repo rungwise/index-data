@@ -669,3 +669,27 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-28 03:48,1798429729884,9,Calm,calm,60,48629.4,1565.64,59.44,461.4,Thin holiday volume; all four coins down about 1%,15
 2026-12-28 04:48,1798433320917,10,Calm,calm,60,48313.53,1555.69,59.09,458.6,"Thin holiday volume, all four coins down 1-2%, no big event.",13
 2026-12-28 05:48,1798436920721,10,Calm,calm,60,48364.79,1555.99,59.13,459,"Thin holiday volume, all four coins down 1-2%, no major events.",12
+2026-12-28 06:48,1798440521994,11,Calm,calm,60,48322.64,1548.77,59.04,458,"All four coins down 2%, thin holiday volume, no scheduled events.",20
+2026-12-28 07:48,1798444133968,13,Calm,risk_off,60,47858.22,1528.15,58.27,452.8,All four down 3-4% on thin holiday volume,41
+2026-12-28 08:48,1798447733875,14,Calm,calm,58,48271.35,1536.07,58.7,455.5,All four coins down 3-4% on thin holiday volume; no crypto-specific event.,18
+2026-12-28 09:50,1798451420255,19,Calm,risk_off,60,48357.23,1537.21,58.81,456,All four coins down about 3% after holiday rally faded,36
+2026-12-28 10:55,1798455300423,23,Calm,risk_off,60,48200.33,1534.24,58.58,455.3,"All four coins down 3-4%; BTC slid back below $48,000",41
+2026-12-28 11:55,1798458911833,25,Calm,calm,57,48106.9,1529.62,58.52,454.5,All four coins down 3.5-4.4%; holiday trading thin,20
+2026-12-28 12:56,1798462580151,25,Calm,calm,60,48328.99,1535.95,58.84,456.5,"All four coins down 2.6-3.5%; thin holiday trading, no market-wide event.",18
+2026-12-28 13:59,1798466396565,24,Calm,calm,60,48620.69,1543.5,59.11,458.5,"All four down 2-3%, thin holiday volume, no scheduled events.",14
+2026-12-28 15:00,1798470008894,23,Calm,risk_off,60,48539.86,1539.67,59.01,457.9,All four coins down 2-3%; geopolitics and Strategy pause.,46
+2026-12-28 15:59,1798473598408,28,Calm,risk_off,60,48553.91,1541.23,58.89,457.6,All four coins down 2.6-3.6% on geopolitical and chip-curb worries,46
+2026-12-28 17:04,1798477489844,32,Watch,risk_off,60,48608.72,1546.51,59.16,460,All four coins down 2-3%; US strike and chip curbs weigh,46
+2026-12-28 18:04,1798481091295,35,Watch,risk_off,60,48531.32,1542.59,59.14,459,All four coins down 2.7-4.1% on geopolitics and chip curbs,49
+2026-12-28 19:05,1798484719295,37,Watch,risk_off,60,48462.71,1541.69,59.02,458.1,All four coins down 3-4% on macro worries; thin holiday trading,46
+2026-12-28 20:09,1798488598653,40,Watch,risk_off,60,48716.27,1554.52,59.5,460.1,All four coins down 2-3% on outside worries and Strategy pause,51
+2026-12-28 21:11,1798492283546,41,Watch,risk_off,60,48695.02,1558.64,59.38,460.2,"All four coins down 1.7-2.2%; Cuba strike, chip curbs, Strategy pause",39
+2026-12-28 22:15,1798496111815,41,Watch,risk_off,60,48688.89,1559.28,59.34,460.5,"All four down 1.7-2.3%; geopolitics, thin holiday trading",39
+2026-12-28 23:20,1798500009481,41,Watch,news,60,48779.88,1564.09,59.68,461.7,"Thin holiday trading, Strategy paused buying, Coinbase exploit, geopolitics",39
+2026-12-29 00:20,1798503605674,40,Watch,calm,60,48961.08,1572.15,59.9,461.8,"Small moves, thin holiday volume, some BTC headlines",16
+2026-12-29 01:19,1798507199938,38,Watch,calm,60,49099.53,1577.51,60.07,462.7,"Prices flat, only ETF flow notes and chatter; volume likely thin.",12
+2026-12-29 02:19,1798510797763,35,Watch,calm,59,48790.23,1568,59.86,461.1,"Quiet Asia session, small moves, no scheduled events.",12
+2026-12-29 03:20,1798514405767,32,Watch,calm,60,48984.02,1578.9,60.15,463.3,Thin holiday trading; all four coins up about 1-2%.,14
+2026-12-29 04:20,1798518000398,30,Watch,calm,59,49233.78,1582.81,60.2,464.3,"All four coins up 1-2%, no fresh events, thin holiday volume.",12
+2026-12-29 05:24,1798521899511,28,Calm,news,60,49160.19,1582.12,60.25,463.3,Bitcoin chain split alert is the one fresh event; coins up 1-2%.,36
+2026-12-29 06:25,1798525507964,27,Calm,calm,60,49026.77,1575.49,60.18,463,"Thin holiday trading, all four coins up about 1%.",14
