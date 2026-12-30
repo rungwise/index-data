@@ -693,3 +693,26 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-29 04:20,1798518000398,30,Watch,calm,59,49233.78,1582.81,60.2,464.3,"All four coins up 1-2%, no fresh events, thin holiday volume.",12
 2026-12-29 05:24,1798521899511,28,Calm,news,60,49160.19,1582.12,60.25,463.3,Bitcoin chain split alert is the one fresh event; coins up 1-2%.,36
 2026-12-29 06:25,1798525507964,27,Calm,calm,60,49026.77,1575.49,60.18,463,"Thin holiday trading, all four coins up about 1%.",14
+2026-12-29 07:30,1798529400158,29,Calm,news,60,48873.28,1568.75,59.98,462.2,"All four coins up 2-3%; BTC chain split flagged, thin holiday trading.",36
+2026-12-29 08:30,1798533010235,27,Calm,calm,60,48646.28,1558.94,59.81,461.8,"Thin holiday trading, modest gains, no major scheduled events",14
+2026-12-29 09:33,1798536821361,26,Calm,calm,60,48793.11,1562.66,59.93,463.4,"Quiet Tuesday; all four coins up 1-2%, small incidents only.",14
+2026-12-29 10:38,1798540692011,24,Calm,news,60,48522.17,1556.02,59.72,461.9,"Bitcoin chain split flagged; markets otherwise mildly up, thin trading",36
+2026-12-29 11:39,1798544384364,23,Calm,calm,60,48336.36,1549.84,59.58,460.2,"Quiet Europe session, small moves, only routine posts and one chain-split alert.",9
+2026-12-29 12:39,1798547987157,22,Calm,calm,60,48386.68,1550.45,59.6,459.8,"Quiet Europe session; one BTC chain split report, coins barely moving.",12
+2026-12-29 13:39,1798551588638,21,Calm,news,59,48187.7,1546.87,59.48,459.4,"Quiet tape, but ETH fork date and BTC chain split noted",36
+2026-12-29 14:39,1798555190209,24,Calm,news,60,48335.24,1552.83,59.8,460.1,Ethereum fork date set; Bitcoin chain split flagged; prices quiet,36
+2026-12-29 15:39,1798558790533,26,Calm,news,59,48377.26,1550.17,59.72,459.7,Quiet prices; ETH upgrade date set and a BTC chain split flagged.,33
+2026-12-29 16:44,1798562692313,28,Calm,calm,60,48128.21,1541.3,59.61,458,"Quiet Tuesday; coins flat, mostly chatter and year-end posts.",10
+2026-12-29 17:44,1798566299834,29,Calm,news,59,48057.11,1537.08,59.29,457.4,Rate-yield worries and an Ethereum fork date; prices only slightly moved.,33
+2026-12-29 18:50,1798570204460,30,Watch,news,60,47882.37,1531.02,58.98,456.6,"Small dips, yield worries, Ethereum upgrade date set",36
+2026-12-29 19:49,1798573791858,31,Watch,news,60,47771.6,1526.77,58.83,456.7,"Thin holiday trading, small dips, scattered exchange and ETH upgrade news",36
+2026-12-29 20:49,1798577395986,32,Watch,news,60,47956.48,1535.32,58.99,457.8,Exchange incidents and ETH upgrade news; coins down only 0.4-1.4%.,36
+2026-12-29 21:49,1798580997863,33,Watch,calm,60,48039.62,1538.29,59.14,457.8,"Quiet after-hours Tuesday; small dips, no market-wide shock",12
+2026-12-29 22:49,1798584598928,34,Watch,news,59,48120.28,1537.05,59.34,457.5,"Thin post-holiday trading, all four coins slightly down, some regulatory news.",36
+2026-12-29 23:50,1798588208943,32,Watch,calm,60,48089.72,1537.4,59.34,456.9,Thin holiday volume; all four coins down 1-2.5%,19
+2026-12-30 00:54,1798592098633,33,Watch,news,60,48140.59,1541.78,59.47,457.5,Mild dip in all four; ETF closures and Ethereum upgrade news,36
+2026-12-30 01:54,1798595699335,31,Watch,calm,60,48241.5,1541.98,59.53,457.5,"Quiet Asia session; coins slightly down, no major scheduled events",12
+2026-12-30 02:54,1798599299789,29,Calm,calm,59,48111.87,1542.48,59.29,455.6,"Asia session, all four coins down 1-2%, no major event",12
+2026-12-30 04:00,1798603203093,27,Calm,calm,60,47894.06,1539.01,59.07,454.6,All four coins slipping 2-3%; no fresh market-wide shock,14
+2026-12-30 05:05,1798607103740,26,Calm,news,60,48106.53,1549.48,59.28,456.3,"All four coins slightly down; ETF outflows, Coinbase Solana loss, Ethereum upgrade news",39
+2026-12-30 06:05,1798610702497,28,Calm,news,60,48844.67,1579.24,60.35,461,"Prices flat; Coinbase Solana exploit and Ethereum upgrade news, thin year-end volume",36
