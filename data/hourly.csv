@@ -716,3 +716,26 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-30 04:00,1798603203093,27,Calm,calm,60,47894.06,1539.01,59.07,454.6,All four coins slipping 2-3%; no fresh market-wide shock,14
 2026-12-30 05:05,1798607103740,26,Calm,news,60,48106.53,1549.48,59.28,456.3,"All four coins slightly down; ETF outflows, Coinbase Solana loss, Ethereum upgrade news",39
 2026-12-30 06:05,1798610702497,28,Calm,news,60,48844.67,1579.24,60.35,461,"Prices flat; Coinbase Solana exploit and Ethereum upgrade news, thin year-end volume",36
+2026-12-30 07:05,1798614305461,29,Calm,calm,59,48609.58,1569.22,60,458.2,"Quiet Europe session; small moves, no market-wide event",12
+2026-12-30 08:05,1798617907467,31,Watch,news,60,48624.99,1574.78,60.09,459.8,"Quiet prices, but a Coinbase Solana exploit and thin holiday volume.",36
+2026-12-30 09:05,1798621551664,29,Calm,calm,59,48807.15,1577.24,60.62,460.9,"Quiet Europe session; thin holiday volume, coins moving under 1.2%.",14
+2026-12-30 10:09,1798625382508,27,Calm,calm,60,48709.29,1575.31,60.32,460.5,Small moves; incident aftermath and mild ETF outflows only,14
+2026-12-30 11:13,1798629209347,26,Calm,calm,60,48741.5,1578.91,60.32,461.2,Prices up modestly; ETF outflows small; Coinbase Solana exploit old news,14
+2026-12-30 12:14,1798632857595,24,Calm,calm,60,48711.2,1574.11,60.33,461,"Quiet Europe session, small gains, no fresh market-wide events",12
+2026-12-30 13:14,1798636458107,23,Calm,calm,60,48629.55,1576.62,60.34,460.3,"Year-end chatter, small ETF outflows, coins up 0.1-1.8%",12
+2026-12-30 14:14,1798640075509,22,Calm,news,60,48834.43,1581.42,60.46,460.9,Fed minutes loom; hack cleanup; thin year-end trading,41
+2026-12-30 15:19,1798643942876,25,Calm,news,60,48961.25,1584.29,60.18,460.5,Fed minutes loom; BTC near worst year since 2022; thin holiday volume,36
+2026-12-30 16:19,1798647558288,27,Calm,news,60,48792.11,1573.95,59.63,459.6,Coinbase Solana exploit and Fed minutes; coins mildly up,36
+2026-12-30 17:19,1798651169356,29,Calm,news,60,48653.72,1567.26,59.41,457.4,"Fed minutes loom, holiday volume thin, moves small so far",33
+2026-12-30 18:22,1798654962480,31,Watch,news,60,48414.7,1558.63,58.83,456.1,Thin year-end trading; Fed minutes and Jan 5 CFTC deadline ahead,39
+2026-12-30 19:27,1798658862865,32,Watch,news,60,48275.25,1555.14,58.66,454.8,Fed minutes back more hikes; BTC near worst year since 2022,46
+2026-12-30 20:28,1798662523120,35,Watch,news,60,48405.35,1564.78,58.99,456.2,Fed minutes back more hikes; modest crypto moves,43
+2026-12-30 21:28,1798666124104,37,Watch,news,60,48704.2,1564.19,59.17,457.8,Fed minutes backing more hikes; coins mostly steady,46
+2026-12-30 22:33,1798670002324,38,Watch,news,60,49620.88,1587.07,59.97,462.3,BTC and ETH up about 3%; Fed minutes just out,36
+2026-12-30 23:38,1798673893348,38,Watch,news,59,49961.5,1589.78,60.25,463.3,Fed minutes and quantum-security news; BTC and ETH up 3-4%,36
+2026-12-31 00:38,1798677494978,38,Watch,news,60,50693.36,1620.97,61.02,467.5,All four coins rebounding 2-5%; Fed minutes and quantum chatter out,36
+2026-12-31 01:38,1798681095140,38,Watch,news,60,51058.15,1640.17,61.37,471.4,All four coins rebounding 3-6% after a weak year; Fed minutes out.,46
+2026-12-31 02:42,1798684930834,39,Watch,news,60,50905.46,1645.44,61.29,472.5,"All four coins up 3-7% on short squeeze, Fed minutes",45
+2026-12-31 03:42,1798688530263,40,Watch,news,60,51051.08,1645.04,61.25,476,"All four coins rallying; hawkish Fed minutes, post-quantum headlines, thin holiday volume",45
+2026-12-31 04:42,1798692145928,41,Watch,news,61,51212.88,1645.74,61.19,476.2,"All four coins rebounding 3.5-6.8%, shorts liquidated, hawkish Fed minutes",55
+2026-12-31 05:42,1798695743558,42,Watch,news,60,51278.04,1649.48,61.22,477.7,"All four coins rallying; BTC shorts liquidated, hawkish Fed minutes",45
