@@ -739,3 +739,27 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2026-12-31 03:42,1798688530263,40,Watch,news,60,51051.08,1645.04,61.25,476,"All four coins rallying; hawkish Fed minutes, post-quantum headlines, thin holiday volume",45
 2026-12-31 04:42,1798692145928,41,Watch,news,61,51212.88,1645.74,61.19,476.2,"All four coins rebounding 3.5-6.8%, shorts liquidated, hawkish Fed minutes",55
 2026-12-31 05:42,1798695743558,42,Watch,news,60,51278.04,1649.48,61.22,477.7,"All four coins rallying; BTC shorts liquidated, hawkish Fed minutes",45
+2026-12-31 06:42,1798699334748,43,Watch,news,60,51195.02,1648.22,61.41,476.3,"Broad year-end rally, hawkish Fed minutes, post-quantum security headlines",45
+2026-12-31 07:47,1798703234503,43,Watch,news,60,51281.59,1649.22,61.24,476.8,All four coins rebounding; hawkish Fed minutes and $350M BTC short squeeze.,40
+2026-12-31 08:47,1798706854627,43,Watch,news,60,51090.02,1639,60.95,475.2,"Broad rebound after hawkish Fed minutes; shorts liquidated, year-end",38
+2026-12-31 09:47,1798710455312,43,Watch,news,60,50837.62,1633.53,60.53,473.5,Coins up 3-4% after short squeeze; quantum and Fed news,40
+2026-12-31 10:47,1798714055720,42,Watch,news,60,50973.58,1634.9,60.85,474.9,"Broad rebound: all four up, BTC +4.6%; thin holiday trading",40
+2026-12-31 11:52,1798717964672,42,Watch,news,60,51083.07,1641.92,61.4,474.9,Broad short-squeeze rebound after hawkish Fed minutes; holiday trading thin,45
+2026-12-31 12:58,1798721882526,43,Watch,news,60,51007.3,1639.91,62.46,474.8,"Broad rebound after short squeeze, hawkish Fed minutes, thin year-end",45
+2026-12-31 14:02,1798725774943,43,Watch,news,60,51002,1643.31,62.72,473.6,"All four coins up 3-4.5%; thin year-end trading, hawkish Fed minutes",40
+2026-12-31 15:05,1798729546000,43,Watch,news,60,50738.41,1636.51,61.48,470.8,"All four coins up 2-3%; shorts squeezed, hawkish Fed minutes.",35
+2026-12-31 16:05,1798733156422,42,Watch,news,60,49583.55,1607.17,59.69,464.1,"Holiday-thin trading; BTC rally, Fed minutes, quantum news",35
+2026-12-31 17:05,1798736756826,41,Watch,calm,60,49046.01,1582.81,59.25,460.9,"Thin year-end trading; BTC spiked earlier, now steadier.",17
+2026-12-31 18:10,1798740639928,40,Watch,news,60,49153.91,1582.51,59.41,461.5,Quantum-security news and Fed minutes; all four coins up about 1-2%.,35
+2026-12-31 19:10,1798744240580,40,Watch,news,60,49187.55,1582.64,59.22,461.1,"Rebound after Fed minutes; volatility high, thin year-end trading",35
+2026-12-31 20:15,1798748149431,39,Watch,news,60,49255,1587.34,59.36,460.4,"Thin year-end trading, BTC rebound, quantum-security worries.",30
+2026-12-31 21:17,1798751839063,39,Watch,news,60,49261.59,1588.93,59.64,461,"All four up 1-2%; thin holiday trading, quantum worries in the news",35
+2026-12-31 22:22,1798755740315,38,Watch,calm,60,49652.94,1607.56,60.33,464.3,"Year-end, thin volume; prices flat, no fresh market-wide event.",11
+2026-12-31 23:22,1798759350778,35,Watch,calm,60,49301.04,1596.59,59.75,462.9,Thin year-end volume; BTC swung to 51K then eased,16
+2027-01-01 00:22,1798762943624,33,Watch,news,60,49419.75,1601.04,60,464.3,"Quiet holiday tape, but a BN254 warning and quantum news linger.",35
+2027-01-01 01:22,1798766543316,34,Watch,risk_off,60,49187.33,1590.92,59.65,463.3,All four coins down 2-4% on thin holiday trading.,48
+2027-01-01 02:22,1798770154127,35,Watch,news,60,49293.34,1592.64,59.76,463.4,All four down 2-3% on thin holiday; ETH curve warning,40
+2027-01-01 03:27,1798774053330,36,Watch,news,60,49330,1595.5,60.07,465.9,"Thin holiday; all four down 2-3%, ETH cryptography warning",35
+2027-01-01 04:27,1798777655950,36,Watch,calm,60,49218.91,1591.78,59.91,465,Thin holiday trading; all four coins down 2-4%,17
+2027-01-01 05:32,1798781554489,36,Watch,news,60,49157.14,1593.36,59.97,463,"All four coins down 2-4%, holiday thin, unverified ETH crypto warning",40
+2027-01-01 06:32,1798785153761,36,Watch,news,60,49388.1,1603.76,60.11,463.6,All four coins down; thin holiday; ETH cryptography warning,35
