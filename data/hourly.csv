@@ -763,3 +763,26 @@ time_utc,unix_ms,index,band,mode,news_items,btc_usdt,eth_usdt,sol_usdt,bnb_usdt,
 2027-01-01 04:27,1798777655950,36,Watch,calm,60,49218.91,1591.78,59.91,465,Thin holiday trading; all four coins down 2-4%,17
 2027-01-01 05:32,1798781554489,36,Watch,news,60,49157.14,1593.36,59.97,463,"All four coins down 2-4%, holiday thin, unverified ETH crypto warning",40
 2027-01-01 06:32,1798785153761,36,Watch,news,60,49388.1,1603.76,60.11,463.6,All four coins down; thin holiday; ETH cryptography warning,35
+2027-01-01 07:37,1798789041823,36,Watch,calm,60,49346.67,1597.37,60.06,461.9,Thin holiday trading; all four coins down 2-4%,17
+2027-01-01 08:37,1798792642053,36,Watch,news,60,49408.68,1602.66,60.28,463,"Four coins down 1-3%, quantum worries, thin holiday trading",35
+2027-01-01 09:37,1798796234694,36,Watch,news,60,49531.82,1608.85,60.43,463.8,"Relay exploit, BTC and BNB down 2-3%, thin holiday trading",38
+2027-01-01 10:37,1798799838681,35,Watch,news,60,49503.49,1615.08,60.73,463.6,"Holiday trading, BTC down 2.6%, a $10.9M Relay exploit",35
+2027-01-01 11:37,1798803435857,36,Watch,news,60,49534.05,1615.28,60.83,463.6,"BTC down 3.1%, exploit and cryptography worries, thin holiday trading",40
+2027-01-01 12:42,1798807334597,37,Watch,risk_off,60,49439.63,1616.66,60.79,463.5,All four coins down 1.5-3.1%; Relay exploit and thin holiday trading,40
+2027-01-01 13:42,1798810945316,38,Watch,news,60,49550.11,1624.44,61.07,465.5,Thin holiday volume; BTC and SOL down about 2.6%,35
+2027-01-01 14:42,1798814544666,38,Watch,risk_off,60,49000.98,1610.96,60.49,462.4,All four coins down 2-4%; Bitcoin ETFs ended year in outflows,38
+2027-01-01 15:42,1798818137492,37,Watch,calm,60,49012.7,1615.8,60.48,462.5,"Holiday Friday, thin trading, BTC down 2.2%, no fresh events.",13
+2027-01-01 16:45,1798821959376,35,Watch,calm,60,49074.61,1613.86,60.66,463.3,"Holiday, thin trading; SOL and ETH up about 2%",15
+2027-01-01 17:50,1798825850786,32,Watch,calm,60,49256.42,1622.56,61.04,465.6,"Holiday chatter, no fresh events; ETH and SOL up modestly",11
+2027-01-01 18:50,1798829449976,30,Watch,calm,60,49081.24,1616.85,60.78,464.4,"Holiday session, thin volume; ETH and SOL up about 2-3%.",11
+2027-01-01 19:51,1798833061049,28,Calm,calm,60,49123.01,1612.83,60.89,464.1,"Holiday trading is thin; moves small, quantum worries continue",13
+2027-01-01 20:51,1798836661192,26,Calm,calm,60,48955.16,1608.93,60.66,463.4,"Thin holiday trading, small moves, no fresh market events",13
+2027-01-01 21:50,1798840254077,25,Calm,risk_off,60,47633.02,1564.4,59.14,452.3,"BTC down 3.8%, long liquidations, ETF outflow year ends",45
+2027-01-01 22:51,1798843863704,28,Calm,risk_off,60,47601.7,1565.27,59.04,451.2,"All four falling, BTC down 4.2%, longs liquidated",38
+2027-01-01 23:51,1798847466723,30,Watch,risk_off,60,47404.41,1551.76,58.63,450.1,All four coins down 2-4%; liquidations and bridge hack,40
+2027-01-02 00:50,1798851057089,32,Watch,risk_off,59,46881.9,1537.14,57.57,445.4,"All four coins down 3.6-4.7%, liquidations and bridge loss, weekend",55
+2027-01-02 01:55,1798854958754,37,Watch,risk_off,60,47185.44,1547.95,58.18,448.4,"All four coins down 2-4%, Bitcoin below $48,000 after liquidations",58
+2027-01-02 03:00,1798858859240,42,Watch,risk_off,60,47212.98,1544.66,57.93,448.5,"All four coins down 3-4%; Iran strikes hit BTC, liquidations",62
+2027-01-02 04:05,1798862759254,45,Watch,risk_off,60,47201.63,1541.74,57.89,448.4,All four coins down 3-4% after US-Israel strikes on Iran,56
+2027-01-02 05:10,1798866657083,48,Watch,risk_off,59,47015.62,1532.77,57.66,446.9,All four coins down 3-4% after U.S.-Israel strikes on Iran,59
+2027-01-02 06:11,1798870265387,50,Rough,risk_off,60,46961.06,1529.34,57.53,446.6,All four coins down 3.5-4.6%; Iran strikes drive it.,51
